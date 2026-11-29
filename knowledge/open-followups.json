@@ -97,13 +97,6 @@
     "subject": "website-conversion-findings",
     "follow_up": "When Website Engineering proposes a Meta Contact event for WhatsApp enquiry clicks, campaign-strategist and media-buyer review it before it goes live."
   },
-  "KL-2026-10-21-HEARTBEAT-TGSTATESTALE": {
-    "id": "KL-2026-10-21-HEARTBEAT-TGSTATESTALE",
-    "date": "2026-10-21",
-    "type": "observation",
-    "subject": "telegram_approvals_state.json carries stale not_executed status for plans actually executed through other paths",
-    "follow_up": "Next interactive session: investigate why telegram_approvals_state.json status field is not updated to executed/resolved for plans built+activated through later separate EXEC entries rather than a single direct listener dispatch. Not urgent, no live/money impact, pure state-file hygiene - no dated re-check needed."
-  },
   "KL-2026-10-22-CS-LEADQUALITY-STANDINGCHECKS": {
     "id": "KL-2026-10-22-CS-LEADQUALITY-STANDINGCHECKS",
     "date": "2026-10-22",
@@ -377,18 +370,11 @@
     "subject": "Both the Nov-11 approved heartbeat-timeout fix and the Nov-18 approved stuck-claim-requeue fix are still not live 13 and 7 days later respectively - the running telegram_approval_listener.py process has not restarted since before either commit, and nobody has been told since Nov 18",
     "follow_up": "Needs a manual restart of telegram_approval_listener.py on the droplet (or any other event that causes the watchdog to restart it) to pick up the already-committed Nov-18 fix - that restart will then automatically re-queue and finally apply the still-pending Nov-11 heartbeat-timeout fix too. No new Telegram approval needed for either; escalated to Suraj via plain FYI this cycle. Separately worth raising at the next monthly self-audit: should a deploy to telegram_approval_listener.py auto-trigger its own restart, given this is now the second time a real approved fix has sat invisibly undeployed for a week-plus."
   },
-  "KL-2026-11-28-HEARTBEAT-DAILYCHECK": {
-    "id": "KL-2026-11-28-HEARTBEAT-DAILYCHECK",
-    "date": "2026-11-28",
-    "type": "observation",
-    "subject": "Daily heartbeat (2026-11-28) - account clean across every targeted check; Bottle Green Solo pause confirmed holding; Media Library 0+0 unreviewed; stalled-content/rollback-window/new-launch sweeps turn up nothing new; real finding - 6 Telegram approval requests from 2026-11-23/25 expired unresolved (never executed), now dead even if tapped",
-    "follow_up": "Notify Suraj plainly via Telegram that 6 approval requests from 2026-11-23/25 expired unanswered and are now dead (won't execute on a late tap) - list the 6 ids/subjects and ask whether he wants any freshly re-validated and resent, or dropped. No live action pending otherwise. Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: the thin-sample CTR-dip recheck folded into the 2026-11-30 weekly review, or confirmation the droplet disk-space issue has cleared."
-  },
-  "KL-2026-11-29-CS-LOOMIEREIGENGAGED-POSTPAUSE-CTRPLACEMENT-WATCH": {
-    "id": "KL-2026-11-29-CS-LOOMIEREIGENGAGED-POSTPAUSE-CTRPLACEMENT-WATCH",
+  "KL-2026-11-29-HEARTBEAT-DAILYCHECK": {
+    "id": "KL-2026-11-29-HEARTBEAT-DAILYCHECK",
     "date": "2026-11-29",
-    "type": "decision",
-    "subject": "Loomiere IG Engaged 365D and Followers adset (52564357579980) - 5-day CTR decline (4.19 pct to 1.08 pct, 11-24 to 11-28) plus rising Facebook (2.6 pct to 9.4 pct) and WhatsApp Status (1.1-1.2 pct to about 2.1 pct) share - independent read is WATCH, no live change, continuation of an already-open thread plus a plausible mechanical side-effect of the 11-27 Bottle Green Solo pause, not a new creative/quality problem",
-    "follow_up": "At the 2026-11-30 weekly review (already scheduled to recheck the 11-25 thin-sample watch), pull this ad sets CTR and Facebook/WhatsApp Status share for a slightly longer post-pause window (ideally 4-5+ days after 11-27, i.e. through about 12-01/12-02, not just the first 1-2 unsettled days) alongside the account-wide CTR/ROAS cross-check already due then. If CTR and placement mix have recovered toward pre-decline norms (Facebook back under roughly 5 pct, WhatsApp Status back near flat 1-1.2 pct, CTR back toward the 2-4 pct-plus range seen 11-24/25), close this as transient post-pause auction resettling, consistent with the known mechanical effect of removing one ad from a fixed-budget mix. If it has not recovered and has decoupled from the broader account-wide pattern, treat that as a genuine new per-ad-set finding at that point - note there is no obvious targeting fix available (placements are already Instagram-only), so the live lever at that point would most likely be on the creative/ad mix among the 5 remaining ads, not a targeting edit, and should go through the usual ad-level review rather than a placement re-edit."
+    "type": "observation",
+    "subject": "Daily heartbeat (2026-11-29) - account clean across every targeted check except one new CTR/placement drift on Loomiere IG Engaged, independently read by campaign-strategist as noise/continuation of the already-open post-Diwali CTR-reversion watch, not pause-caused - WATCH only, no live change; Media Library 0+0 unreviewed; stalled-content, new-ad-watch, rollback-window, and new-launch sweeps turn up nothing new",
+    "follow_up": "No live action pending. Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: the thin-sample CTR-dip AND Loomiere IG Engaged placement-drift recheck both folded into the 2026-11-30 weekly review (longer post-pause window needed before either is a real finding), confirmation the droplet disk-space issue has cleared (still 504MB free/95%% full as of today, unchanged), or Burgundy Scalloped Solos fair-chance spend gate clearing meaningfully past its current ~4%% (Rs280.54 of ~Rs7,029). The 6 expired Telegram approvals flagged 2026-11-28 remain open awaiting Surajs reply - do not re-notify unless he responds or the picture changes."
   }
 }
