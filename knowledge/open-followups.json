@@ -404,5 +404,12 @@
     "type": "decision",
     "subject": "Routine comment-reply batch (8 items) - 6 price/availability WhatsApp redirects and 2 founder thank-yous, across the 3 newest own posts with comments since the 2026-11-23 batch",
     "follow_up": "Ready for marketing-lead to send via Telegram for approval (scripts/send-telegram-approval.sh)."
+  },
+  "KL-2026-11-30-dmredirect-postescalation-recurrence5": {
+    "id": "KL-2026-11-30-dmredirect-postescalation-recurrence5",
+    "date": "2026-11-30",
+    "type": "observation",
+    "subject": "Staff DM-redirect WhatsApp-only-policy violation - 5th confirmed post-escalation recurrence",
+    "follow_up": "Recommend surfacing to Suraj directly as a plain FYI again, noting this is now the 5th recurrence - repeated logging alone has not changed the behavior across 4 prior recurrences. Continue the standing watch next cycle for a 6th recurrence."
   }
 }
