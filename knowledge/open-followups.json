@@ -349,6 +349,13 @@
     "subject": "SS3e budget verdict - HOLD, 4th consecutive review; first positive 30-day ROAS reading in 6 reviews noted explicitly, but one uptick against a flat 90-day baseline is not yet trusted as a broken decline streak, and November closes the month clearly behind target on both legs",
     "follow_up": "Next review (and the monthly strategic review around 12-01/02): (1) re-spread November's shortfall into December's target per SS3e; (2) re-check whether the 30-day ROAS reading holds flat or improves again - if so, treat the gate as genuinely open and combine with the behind-target case to propose an increase then; (3) get a fresh account-wide cost-per-serious/cost-per-order read, not just the two single-ad-set reconfirmations this cycle, before the next budget call."
   },
+  "KL-2026-11-30-CS-CONTENT-DISPOSITIONS": {
+    "id": "KL-2026-11-30-CS-CONTENT-DISPOSITIONS",
+    "date": "2026-11-30",
+    "type": "decision",
+    "subject": "Five-way disposition call on social-community-manager's weekly content handoff (KL-2026-11-30-CS-HANDOFF) - 2 UGC items and 8 own-content items (7 effective candidates); this run is headless/unattended, so the vision-based brand-fit check and the Shopify SKU-ID step both explicitly deferred to the next interactive session rather than guessed",
+    "follow_up": "Next interactive session: (1) creative-copywriter - identify SKUs for items 1,2,5,6,8 and the green-gown duo via Shopify/Stitchflow, then apply the default-TEST-once-identified pattern; confirm whether item 7's Reel genuinely shows KA-100826-006 before fast-tracking it as a solo ad. (2) campaign-strategist (interactive) - view actual frames of the makeupbyhardikamandhan Reel's thumbnail/cover and decide HOLD vs a recommendation to manually capture it, instead of leaving this as a repeated unresolved flag. Separately, plain FYI to Suraj (not a campaign-strategist action): the deep-green-gown duplicate Reel posting, the 5th dmredirect wording recurrence, and the ambiguous zaarafabricstore comment pattern are social-community-manager's own findings outside this role's remit - routing them through as noted, not duplicating a decision on them here."
+  },
   "KL-2026-11-30-CS-CTRWATCH-CLOSE": {
     "id": "KL-2026-11-30-CS-CTRWATCH-CLOSE",
     "date": "2026-11-30",
@@ -362,13 +369,6 @@
     "type": "decision",
     "subject": "Winners/fair-chance sweep (winners/latest.json, generated 2026-11-29) - no raises this cycle (nothing clears the 5-test winner bar), 2 new genuine pause candidates actioned beyond today's other re-proposed items, 2 held one more cycle for gradual pacing",
     "follow_up": "media-buyer: validate and prepare pause plans for (1) Profile Visits | India adset (52538161512180, full adset pause, -Rs100/day, campaign goes dormant as a side effect) and (2) First Love | A Glass Neckline, Fully Hand Embroidered. | Interest Stack ad (52556519208180, ad-level only, no budget change) - independent re-check of live state/budget math per standard practice, then Suraj Telegram approval. Next review: re-check Gun Metal Grey and Champagne Gold Neutral Text Test ads for pause absent a material change; gradual pacing, not both at once with items (1)/(2)."
-  },
-  "KL-2026-11-30-CS-HANDOFF": {
-    "id": "KL-2026-11-30-CS-HANDOFF",
-    "date": "2026-11-30",
-    "type": "observation",
-    "subject": "Handoff to campaign-strategist (Monday full-account weekly review, 2026-11-30) - 8 new own-content items for the five-way disposition call, 2 UGC items flagged unexecutable (no file), 3 UGC items awareness-only (vendor cross-tag), disk/infra blackout and duplicate-posting notes",
-    "follow_up": "Awaiting campaign-strategist five-way disposition call on all 8 own-content items (7 effective candidates after merging the green-gown duplicate). creative-copywriter: product-ID needed on all unconfirmed items; confirm whether item 7 is genuinely KA-100826-006 before fast-tracking it."
   },
   "KL-2026-11-30-LQ-LOOMIEREIGENGAGED-POSTPAUSE-WEEKLYREAD": {
     "id": "KL-2026-11-30-LQ-LOOMIEREIGENGAGED-POSTPAUSE-WEEKLYREAD",
