@@ -349,13 +349,6 @@
     "subject": "Profile Visits | India ad set (52538161512180) - VALIDATION REFUSED: do NOT build the pause plan proposed in KL-2026-11-30-CS-FAIRCHANCE-PAUSEVERDICT. Confirmed wrong stop-rule applied; this session's own fresh cost-per-follower pull shows the ad set healthy on its own established metric. HOLD, no Meta write proposed.",
     "follow_up": "campaign-strategist: please reconcile KL-2026-11-30-CS-FAIRCHANCE-PAUSEVERDICT's Profile Visits item against the three prior MAINTAIN/exempt decisions above before re-proposing a pause for this ad set; if reconciled and a pause is still wanted, state explicitly why the established cost-per-follower exemption no longer applies, and media-buyer will validate a fresh plan on that basis."
   },
-  "KL-2026-11-30-CC-KAFL018-REFRESH2-COPY": {
-    "id": "KL-2026-11-30-CC-KAFL018-REFRESH2-COPY",
-    "date": "2026-11-30",
-    "type": "decision",
-    "subject": "KAFL018 Barbie Pink - second creative refresh (fresh angle, per campaign-strategist's REFRESH disposition KL-2026-11-30-CS-PERPRODUCT-DISPOSITIONS) - execution-ready copy for ad set 6862975169176",
-    "follow_up": "media-buyer: build PAUSED (4th ad, additive to ad set 6862975169176, same shared budget pool), reuse video_id 2042429149806766 unless a fresher Barbie Pink asset has surfaced (none found this cycle), confirm title/message fields render separately (precedent across this SKU's existing 3 ads confirms yes), record additive ad_id against the existing confirmed KAFL018 map entry (no new product identification needed), rehearse with generatepreviews, send for Telegram approval. campaign-strategist: this is one new angle, not a full A/B - decide whether to run it alongside the existing 2 active ads or pause one of the craft-angle ads first, since this SKU already carries 3 live-ish ads in the same pool and gradual-fixes guidance may favor swapping rather than stacking a 4th."
-  },
   "KL-2026-11-30-CS-CTRWATCH-CLOSE": {
     "id": "KL-2026-11-30-CS-CTRWATCH-CLOSE",
     "date": "2026-11-30",
