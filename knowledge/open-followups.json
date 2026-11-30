@@ -384,6 +384,13 @@
     "subject": "First Love | Metallic Blue (KAFL014) Test ad set (52559142430580) - weekly review reconfirms 0% serious-or-better at a larger sample (n=92 lifetime, 80 mature), same zero-signal picture as the 2026-11-23 pause plan (KL-2026-11-23-012048), which remains unactioned/unapproved",
     "follow_up": "Measurement only - campaign-strategist decides whether to re-propose the pause given it expired unactioned; no new evidence here changes the case either way. If re-proposed, this entry is the fresh confirming read to cite instead of re-pulling."
   },
+  "KL-2026-11-30-PA-CTRWATCH-RESOLVED": {
+    "id": "KL-2026-11-30-PA-CTRWATCH-RESOLVED",
+    "date": "2026-11-30",
+    "type": "outcome",
+    "subject": "Account-wide CTR spike/reversion (KL-2026-11-21-CS-CTRREVERSAL-OBSERVATION) and thin-sample CTR-dip watch (KL-2026-11-25-CS-THINSAMPLE-CTRDIP-WATCH) - weekly-review recheck: account has stabilised, Golden Muse recovered, Metallic Blue noisy-but-moot, Loomiere IG Engaged the one real exception",
+    "follow_up": "campaign-strategist: re-ask the SS3e budget HOLD fresh given the first 30-day ROAS uptick in 6 reviews - this does not on its own justify an increase (one reading, still 52 percent below 90-day level) but is the first positive data point in over a month. Loomiere IG Engaged post-pause CTR/placement watch stays open one more cycle - re-pull through roughly 2026-12-01/02 for the fuller window KL-2026-11-29-CS-LOOMIEREIGENGAGED-POSTPAUSE-CTRPLACEMENT-WATCH actually asked for."
+  },
   "KL-2026-11-30-SCM-DISKSPACE-CONTINUED": {
     "id": "KL-2026-11-30-SCM-DISKSPACE-CONTINUED",
     "date": "2026-11-30",
