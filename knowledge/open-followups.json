@@ -342,6 +342,13 @@
     "subject": "Both the Nov-11 approved heartbeat-timeout fix and the Nov-18 approved stuck-claim-requeue fix are still not live 13 and 7 days later respectively - the running telegram_approval_listener.py process has not restarted since before either commit, and nobody has been told since Nov 18",
     "follow_up": "Needs a manual restart of telegram_approval_listener.py on the droplet (or any other event that causes the watchdog to restart it) to pick up the already-committed Nov-18 fix - that restart will then automatically re-queue and finally apply the still-pending Nov-11 heartbeat-timeout fix too. No new Telegram approval needed for either; escalated to Suraj via plain FYI this cycle. Separately worth raising at the next monthly self-audit: should a deploy to telegram_approval_listener.py auto-trigger its own restart, given this is now the second time a real approved fix has sat invisibly undeployed for a week-plus."
   },
+  "KL-2026-11-30-013615": {
+    "id": "KL-2026-11-30-013615",
+    "date": "2026-11-30",
+    "type": "decision",
+    "subject": "Profile Visits | India ad set (52538161512180) - VALIDATION REFUSED: do NOT build the pause plan proposed in KL-2026-11-30-CS-FAIRCHANCE-PAUSEVERDICT. Confirmed wrong stop-rule applied; this session's own fresh cost-per-follower pull shows the ad set healthy on its own established metric. HOLD, no Meta write proposed.",
+    "follow_up": "campaign-strategist: please reconcile KL-2026-11-30-CS-FAIRCHANCE-PAUSEVERDICT's Profile Visits item against the three prior MAINTAIN/exempt decisions above before re-proposing a pause for this ad set; if reconciled and a pause is still wanted, state explicitly why the established cost-per-follower exemption no longer applies, and media-buyer will validate a fresh plan on that basis."
+  },
   "KL-2026-11-30-CS-CONTENT-DISPOSITIONS": {
     "id": "KL-2026-11-30-CS-CONTENT-DISPOSITIONS",
     "date": "2026-11-30",
