@@ -349,19 +349,19 @@
     "subject": "Handoff to campaign-strategist (Monday full-account weekly review, 2026-11-30) - 8 new own-content items for the five-way disposition call, 2 UGC items flagged unexecutable (no file), 3 UGC items awareness-only (vendor cross-tag), disk/infra blackout and duplicate-posting notes",
     "follow_up": "Awaiting campaign-strategist five-way disposition call on all 8 own-content items (7 effective candidates after merging the green-gown duplicate). creative-copywriter: product-ID needed on all unconfirmed items; confirm whether item 7 is genuinely KA-100826-006 before fast-tracking it."
   },
+  "KL-2026-11-30-CS-STALEPLANS-REPROPOSE": {
+    "id": "KL-2026-11-30-CS-STALEPLANS-REPROPOSE",
+    "date": "2026-11-30",
+    "type": "decision",
+    "subject": "Five 2026-11-23 validated plans that expired unactioned (KL-2026-11-30-PA-STALEPLANS-FRESHCHECK) - re-propose all 5 fresh, unchanged in substance; separately correct the Canada-replacement framing that wrongly assumed the Bloom Soiree pause had already happened",
+    "follow_up": "marketing-lead: resend all 5 plans fresh via scripts/send-telegram-approval.sh this cycle (same plan ids, no rebuild needed - media-buyer's own pre-execution fresh-GET step already guards against stale assumptions at send/execute time). creative-copywriter/media-buyer: do NOT build a Canada replacement ad assuming the Bloom Soiree slot is open until plan (3) above is confirmed executed."
+  },
   "KL-2026-11-30-LQ-LOOMIEREIGENGAGED-POSTPAUSE-WEEKLYREAD": {
     "id": "KL-2026-11-30-LQ-LOOMIEREIGENGAGED-POSTPAUSE-WEEKLYREAD",
     "date": "2026-11-30",
     "type": "observation",
     "subject": "Loomiere IG Engaged 365D & Followers ad set (52564357579980) - lead-quality side of the post-pause watch (KL-2026-11-29-CS-LOOMIEREIGENGAGED-POSTPAUSE-CTRPLACEMENTWATCH): enquiry volume and quality in the last 7 days is too thin to read, no placement-driven quality signal visible",
     "follow_up": "No action from this read - n=6/week is far too thin for any quality verdict. If campaign-strategist wants a quality cross-check once the Meta-side placement drift either recovers or persists past the next window, re-pull with a longer --recent-hours span (e.g. 14-21 days) to get past single-digit sample sizes."
-  },
-  "KL-2026-11-30-LQ-METALLICBLUE-RECONFIRM-ZEROSERIOUS": {
-    "id": "KL-2026-11-30-LQ-METALLICBLUE-RECONFIRM-ZEROSERIOUS",
-    "date": "2026-11-30",
-    "type": "observation",
-    "subject": "First Love | Metallic Blue (KAFL014) Test ad set (52559142430580) - weekly review reconfirms 0% serious-or-better at a larger sample (n=92 lifetime, 80 mature), same zero-signal picture as the 2026-11-23 pause plan (KL-2026-11-23-012048), which remains unactioned/unapproved",
-    "follow_up": "Measurement only - campaign-strategist decides whether to re-propose the pause given it expired unactioned; no new evidence here changes the case either way. If re-proposed, this entry is the fresh confirming read to cite instead of re-pulling."
   },
   "KL-2026-11-30-PA-CTRWATCH-RESOLVED": {
     "id": "KL-2026-11-30-PA-CTRWATCH-RESOLVED",
@@ -383,13 +383,6 @@
     "type": "observation",
     "subject": "Per-product spend-vs-orders sweep (creative-product-map confirmed SKUs) - a long list of confirmed SKUs with real 60-day spend and zero FY2026-27 Stitchflow orders, split into mature-creative and too-early-Loomiere-launch buckets",
     "follow_up": "campaign-strategist: weigh each mature-creative SKU above (refresh the creative, reduce its spend share, or leave it) - same severity as the geography/creative-currency findings, not a call for performance-analyst to make. The Loomiere-launch bucket needs no action yet (genuinely too early) but is worth re-checking at the next monthly-cadence per-product sweep once these SKUs have a full FY month behind them."
-  },
-  "KL-2026-11-30-PA-STALEPLANS-FRESHCHECK": {
-    "id": "KL-2026-11-30-PA-STALEPLANS-FRESHCHECK",
-    "date": "2026-11-30",
-    "type": "observation",
-    "subject": "Five 2026-11-23 validated pause/build plans that expired unactioned - fresh live-state check confirms all five are still exactly as they were, continuing to spend/sit unbuilt",
-    "follow_up": "campaign-strategist/marketing-lead: decide whether to re-validate and resend each of the 5 plans fresh (the underlying cases for the 2 pause-candidate ad sets and 2 Canada ad pauses are unchanged or slightly stronger given continued spend; the Loomiere build plan is also still valid) or drop them - this is Surajs call per the 2026-11-29 flag, not decided here. Separately, correct the KL-2026-11-23-CC-CANADA-REPLACEMENT-DIRECTIONAL framing (it assumed the Bloom Soiree pause already happened) before anyone builds a replacement ad against a slot that is not actually open."
   },
   "KL-2026-11-30-SCM-DISKSPACE-CONTINUED": {
     "id": "KL-2026-11-30-SCM-DISKSPACE-CONTINUED",
