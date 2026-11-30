@@ -300,13 +300,6 @@
     "subject": "Profile Visits | India (52538161512180) 2nd creative - angle confirmed genuinely distinct, but HOLD: no real video asset identified for the brief, not buildable yet",
     "follow_up": "social-community-manager/creative-copywriter: source or film a real atelier/embellishment-in-progress video clip (hands on fabric, zari/cutdana work, worktable) before this brief can be built - no such asset currently exists in the Media Library, Instagram feed, or Stories as checked this cycle. Once a real clip exists, the copy/CTA/angle work above is already validated and ready to build against it (VIEW_INSTAGRAM_PROFILE CTA, video_data format with no link_description field, new ad inside existing ad set 52538161512180, no budget change)."
   },
-  "KL-2026-11-23-CC-CANADA-REPLACEMENT-DIRECTIONAL": {
-    "id": "KL-2026-11-23-CC-CANADA-REPLACEMENT-DIRECTIONAL",
-    "date": "2026-11-23",
-    "type": "decision",
-    "subject": "Canada Engaged 365D & Followers - directional replacement note for the gap left by the Bloom Soiree pause (KL-2026-11-23-CS-STALECREATIVE-DISPOSITIONS), lower priority, partial treatment only this cycle",
-    "follow_up": "media-buyer or next interactive creative-copywriter session: confirm the live object_story_spec/CTA mechanics actually available for the Canada Engaged 365D & Followers (INSTAGRAM_DIRECT) ad set, then adapt the Bottle Green or Lavender solo copy's garment-description sentence to whatever CTA/greeting pattern that destination actually supports; build as a new PAUSED ad replacing the gap left by the Bloom Soiree pause, Suraj build-tap before activating."
-  },
   "KL-2026-11-23-CC-OWNCONTENT5-DEFERRED": {
     "id": "KL-2026-11-23-CC-OWNCONTENT5-DEFERRED",
     "date": "2026-11-23",
@@ -390,6 +383,13 @@
     "type": "outcome",
     "subject": "Account-wide CTR spike/reversion (KL-2026-11-21-CS-CTRREVERSAL-OBSERVATION) and thin-sample CTR-dip watch (KL-2026-11-25-CS-THINSAMPLE-CTRDIP-WATCH) - weekly-review recheck: account has stabilised, Golden Muse recovered, Metallic Blue noisy-but-moot, Loomiere IG Engaged the one real exception",
     "follow_up": "campaign-strategist: re-ask the SS3e budget HOLD fresh given the first 30-day ROAS uptick in 6 reviews - this does not on its own justify an increase (one reading, still 52 percent below 90-day level) but is the first positive data point in over a month. Loomiere IG Engaged post-pause CTR/placement watch stays open one more cycle - re-pull through roughly 2026-12-01/02 for the fuller window KL-2026-11-29-CS-LOOMIEREIGENGAGED-POSTPAUSE-CTRPLACEMENT-WATCH actually asked for."
+  },
+  "KL-2026-11-30-PA-STALEPLANS-FRESHCHECK": {
+    "id": "KL-2026-11-30-PA-STALEPLANS-FRESHCHECK",
+    "date": "2026-11-30",
+    "type": "observation",
+    "subject": "Five 2026-11-23 validated pause/build plans that expired unactioned - fresh live-state check confirms all five are still exactly as they were, continuing to spend/sit unbuilt",
+    "follow_up": "campaign-strategist/marketing-lead: decide whether to re-validate and resend each of the 5 plans fresh (the underlying cases for the 2 pause-candidate ad sets and 2 Canada ad pauses are unchanged or slightly stronger given continued spend; the Loomiere build plan is also still valid) or drop them - this is Surajs call per the 2026-11-29 flag, not decided here. Separately, correct the KL-2026-11-23-CC-CANADA-REPLACEMENT-DIRECTIONAL framing (it assumed the Bloom Soiree pause already happened) before anyone builds a replacement ad against a slot that is not actually open."
   },
   "KL-2026-11-30-SCM-DISKSPACE-CONTINUED": {
     "id": "KL-2026-11-30-SCM-DISKSPACE-CONTINUED",
