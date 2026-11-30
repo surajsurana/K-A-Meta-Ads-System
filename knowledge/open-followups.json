@@ -83,13 +83,6 @@
     "subject": "Dashboard (live_server.py) product-mapped ad-status verification has been 100% broken since 2026-09-23/28 - a leftover SYNC_TEST_00000 test id poisons every batch Meta call",
     "follow_up": "Next interactive session (not this headless run - live_server.py/template.html are out of this runs fix scope, deployed by hand via scp, not git-tracked): fix load_confirmed_product_map()/get_ads_running_grid_html in live_server.py so an unlink (empty-products confirmed entry) actually removes the prior sku->ad_ids key instead of being silently absorbed, and/or validate candidate ids look like real numeric Meta object ids before batching them into the ids= GET - then clean up or correct the stale SYNC_TEST_00000 lines (47-48) in knowledge/creative-product-map.jsonl so this test probe never reaches a live batch call again. Until fixed, every product-mapped ads live effective_status on the Ads Running tab is running on a cache that has never once successfully populated since 2026-09-28."
   },
-  "KL-2026-10-15-PA-KAFL027-ZEROORDERRESOLVED": {
-    "id": "KL-2026-10-15-PA-KAFL027-ZEROORDERRESOLVED",
-    "date": "2026-10-15",
-    "type": "outcome",
-    "subject": "KAFL027 Maroon Corset With Fishcut Lehenga zero-order-despite-spend finding RESOLVED - real Rs330,000 order landed 2026-10-10, days after the approved creative refresh ad 52559623294780 began staggered activation",
-    "follow_up": "Continue standing 60-day tracking for KAFL027. One order is not yet a confirmed trend - if a second real order appears over the next few weeks while the refresh ad continues running, that would be a stronger confirming signal worth a campaign-strategist disposition maintain/scale; if no further orders appear, this remains a single data point, not proof the refresh fixed the pattern."
-  },
   "KL-2026-10-20-SEO-CONVERSION-FINDINGS": {
     "id": "KL-2026-10-20-SEO-CONVERSION-FINDINGS",
     "date": "2026-10-20",
@@ -383,6 +376,13 @@
     "type": "outcome",
     "subject": "Frozen Blue (KAFL017) re-trigger check (KL-2026-11-23-CS-FROZENBLUE-HOLD-CONTINUES) - the account-wide 30-day ROAS gate ticked up but has not cleanly broken; separately, the Frozen Blue ad itself has had zero spend for over two months",
     "follow_up": "campaign-strategist: the re-trigger gate has not cleanly broken (one uptick, not two reviews running), so the HOLD most likely continues, but flag the uptick plainly as the first positive reading in 6 reviews. Separately worth a plain note to whoever framed the HOLD as being about Frozen Blues own performance: the ad itself has been fully paused (not just budget-constrained) since 2026-09-23, so any future re-trigger decision should be framed as whether to reactivate a dormant ad set, not resume an active one."
+  },
+  "KL-2026-11-30-PA-PERPRODUCT-ZEROORDERS": {
+    "id": "KL-2026-11-30-PA-PERPRODUCT-ZEROORDERS",
+    "date": "2026-11-30",
+    "type": "observation",
+    "subject": "Per-product spend-vs-orders sweep (creative-product-map confirmed SKUs) - a long list of confirmed SKUs with real 60-day spend and zero FY2026-27 Stitchflow orders, split into mature-creative and too-early-Loomiere-launch buckets",
+    "follow_up": "campaign-strategist: weigh each mature-creative SKU above (refresh the creative, reduce its spend share, or leave it) - same severity as the geography/creative-currency findings, not a call for performance-analyst to make. The Loomiere-launch bucket needs no action yet (genuinely too early) but is worth re-checking at the next monthly-cadence per-product sweep once these SKUs have a full FY month behind them."
   },
   "KL-2026-11-30-PA-STALEPLANS-FRESHCHECK": {
     "id": "KL-2026-11-30-PA-STALEPLANS-FRESHCHECK",
