@@ -397,5 +397,12 @@
     "type": "observation",
     "subject": "Droplet root disk still at 95% full (524M free) - instagram_collect.py has now saved ZERO new Media Library items every single night since at least 2026-11-02, unresolved through this entire reporting window (KL-2026-11-25-HEARTBEAT-DISKSPACE, KL-2026-11-26-HEARTBEAT-DISKSPACE-RECHECK)",
     "follow_up": "Still outside social-community-manager scope to fix (disk cleanup/provisioning). Recommend this be escalated as a standing, unresolved infra issue with real data-loss consequences (not just a performance nuisance) - approaching a month of total Story/tagged-content blackout via this channel. Next check should reconfirm whether disk was freed; if the collector resumes, a backlog of any still-recoverable (non-Story) tagged/hashtag content older than the blackout window should be checked for late arrivals."
+  },
+  "KL-2026-11-30-comment-batch": {
+    "id": "KL-2026-11-30-comment-batch",
+    "date": "2026-11-30",
+    "type": "decision",
+    "subject": "Routine comment-reply batch (8 items) - 6 price/availability WhatsApp redirects and 2 founder thank-yous, across the 3 newest own posts with comments since the 2026-11-23 batch",
+    "follow_up": "Ready for marketing-lead to send via Telegram for approval (scripts/send-telegram-approval.sh)."
   }
 }
