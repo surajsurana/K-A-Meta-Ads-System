@@ -370,6 +370,13 @@
     "subject": "Both the Nov-11 approved heartbeat-timeout fix and the Nov-18 approved stuck-claim-requeue fix are still not live 13 and 7 days later respectively - the running telegram_approval_listener.py process has not restarted since before either commit, and nobody has been told since Nov 18",
     "follow_up": "Needs a manual restart of telegram_approval_listener.py on the droplet (or any other event that causes the watchdog to restart it) to pick up the already-committed Nov-18 fix - that restart will then automatically re-queue and finally apply the still-pending Nov-11 heartbeat-timeout fix too. No new Telegram approval needed for either; escalated to Suraj via plain FYI this cycle. Separately worth raising at the next monthly self-audit: should a deploy to telegram_approval_listener.py auto-trigger its own restart, given this is now the second time a real approved fix has sat invisibly undeployed for a week-plus."
   },
+  "KL-2026-11-30-CS-HANDOFF": {
+    "id": "KL-2026-11-30-CS-HANDOFF",
+    "date": "2026-11-30",
+    "type": "observation",
+    "subject": "Handoff to campaign-strategist (Monday full-account weekly review, 2026-11-30) - 8 new own-content items for the five-way disposition call, 2 UGC items flagged unexecutable (no file), 3 UGC items awareness-only (vendor cross-tag), disk/infra blackout and duplicate-posting notes",
+    "follow_up": "Awaiting campaign-strategist five-way disposition call on all 8 own-content items (7 effective candidates after merging the green-gown duplicate). creative-copywriter: product-ID needed on all unconfirmed items; confirm whether item 7 is genuinely KA-100826-006 before fast-tracking it."
+  },
   "KL-2026-11-30-LQ-LOOMIEREIGENGAGED-POSTPAUSE-WEEKLYREAD": {
     "id": "KL-2026-11-30-LQ-LOOMIEREIGENGAGED-POSTPAUSE-WEEKLYREAD",
     "date": "2026-11-30",
@@ -383,19 +390,5 @@
     "type": "observation",
     "subject": "First Love | Metallic Blue (KAFL014) Test ad set (52559142430580) - weekly review reconfirms 0% serious-or-better at a larger sample (n=92 lifetime, 80 mature), same zero-signal picture as the 2026-11-23 pause plan (KL-2026-11-23-012048), which remains unactioned/unapproved",
     "follow_up": "Measurement only - campaign-strategist decides whether to re-propose the pause given it expired unactioned; no new evidence here changes the case either way. If re-proposed, this entry is the fresh confirming read to cite instead of re-pulling."
-  },
-  "KL-2026-11-30-duplicate-reel-posting": {
-    "id": "KL-2026-11-30-duplicate-reel-posting",
-    "date": "2026-11-30",
-    "type": "observation",
-    "subject": "Likely accidental duplicate Reel posting - same deep-green-gown shoot posted twice, 2 minutes apart, 2026-11-27",
-    "follow_up": "Recommend surfacing to Suraj directly as a plain FYI - no urgent action needed (both have engagement already), but worth deciding whether to delete one copy to avoid a duplicate permanently sitting on the grid. Not something this role can or should resolve unilaterally (no delete capability in scope)."
-  },
-  "KL-2026-11-30-ugc-tags": {
-    "id": "KL-2026-11-30-ugc-tags",
-    "date": "2026-11-30",
-    "type": "observation",
-    "subject": "Monday full-account weekly review (2026-11-30) UGC-tags sweep - 5 new tagged items since the 2026-11-23 boundary (18420407059087566), 2 genuine credited UGC (both unexecutable, no file), 3 recurring jewelry-vendor cross-tags (no K&A credit)",
-    "follow_up": "makeupbyhardikamandhan Reel: flagged to Suraj as needing manual capture if wanted (no video_url via Graph API). noorpainters Reel: no action, too little garment visibility even disregarding the file restriction. akoirah_jewellery x3: no action, recurring vendor cross-tag. Next sweep boundary: 18134493631747859 (2026-11-29T07:00:04)."
   }
 }
