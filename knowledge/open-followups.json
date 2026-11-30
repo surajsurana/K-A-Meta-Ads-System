@@ -370,12 +370,12 @@
     "subject": "Both the Nov-11 approved heartbeat-timeout fix and the Nov-18 approved stuck-claim-requeue fix are still not live 13 and 7 days later respectively - the running telegram_approval_listener.py process has not restarted since before either commit, and nobody has been told since Nov 18",
     "follow_up": "Needs a manual restart of telegram_approval_listener.py on the droplet (or any other event that causes the watchdog to restart it) to pick up the already-committed Nov-18 fix - that restart will then automatically re-queue and finally apply the still-pending Nov-11 heartbeat-timeout fix too. No new Telegram approval needed for either; escalated to Suraj via plain FYI this cycle. Separately worth raising at the next monthly self-audit: should a deploy to telegram_approval_listener.py auto-trigger its own restart, given this is now the second time a real approved fix has sat invisibly undeployed for a week-plus."
   },
-  "KL-2026-11-29-HEARTBEAT-DAILYCHECK": {
-    "id": "KL-2026-11-29-HEARTBEAT-DAILYCHECK",
-    "date": "2026-11-29",
+  "KL-2026-11-30-LQ-LOOMIEREIGENGAGED-POSTPAUSE-WEEKLYREAD": {
+    "id": "KL-2026-11-30-LQ-LOOMIEREIGENGAGED-POSTPAUSE-WEEKLYREAD",
+    "date": "2026-11-30",
     "type": "observation",
-    "subject": "Daily heartbeat (2026-11-29) - account clean across every targeted check except one new CTR/placement drift on Loomiere IG Engaged, independently read by campaign-strategist as noise/continuation of the already-open post-Diwali CTR-reversion watch, not pause-caused - WATCH only, no live change; Media Library 0+0 unreviewed; stalled-content, new-ad-watch, rollback-window, and new-launch sweeps turn up nothing new",
-    "follow_up": "No live action pending. Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: the thin-sample CTR-dip AND Loomiere IG Engaged placement-drift recheck both folded into the 2026-11-30 weekly review (longer post-pause window needed before either is a real finding), confirmation the droplet disk-space issue has cleared (still 504MB free/95%% full as of today, unchanged), or Burgundy Scalloped Solos fair-chance spend gate clearing meaningfully past its current ~4%% (Rs280.54 of ~Rs7,029). The 6 expired Telegram approvals flagged 2026-11-28 remain open awaiting Surajs reply - do not re-notify unless he responds or the picture changes."
+    "subject": "Loomiere IG Engaged 365D & Followers ad set (52564357579980) - lead-quality side of the post-pause watch (KL-2026-11-29-CS-LOOMIEREIGENGAGED-POSTPAUSE-CTRPLACEMENTWATCH): enquiry volume and quality in the last 7 days is too thin to read, no placement-driven quality signal visible",
+    "follow_up": "No action from this read - n=6/week is far too thin for any quality verdict. If campaign-strategist wants a quality cross-check once the Meta-side placement drift either recovers or persists past the next window, re-pull with a longer --recent-hours span (e.g. 14-21 days) to get past single-digit sample sizes."
   },
   "KL-2026-11-30-LQ-METALLICBLUE-RECONFIRM-ZEROSERIOUS": {
     "id": "KL-2026-11-30-LQ-METALLICBLUE-RECONFIRM-ZEROSERIOUS",
