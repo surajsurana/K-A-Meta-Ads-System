@@ -314,13 +314,6 @@
     "subject": "UGC batch (a,b,c,e) from KL-2026-11-23-CS-CONTENT-DISPOSITIONS - TEST copy briefs, descriptive-only (no SKU named), product-ID deferred to next interactive session",
     "follow_up": "Next interactive session (creative-copywriter): run Shopify search_products/get-product + Stitchflow cross-check for all 4 items (c and e first per priority), or send the Telegram photo-confirmation check (scripts/send-product-id-check.sh) if uncertain - this needs Meta/Instagram Graph API access to pull the real source photo too, which this dispatch also lacked. media-buyer: build all 4 as PAUSED TEST ads using the copy above once creative assets are sourced; do not block the build on product-ID per standing policy, but do not record a creative-product-map entry with a guessed SKU - leave products: [] until a real identification exists, same pattern as the 2026-11-08 Loomiere gold-peplum/gold-sweetheart entries."
   },
-  "KL-2026-11-23-CS-FROZENBLUE-HOLD-CONTINUES": {
-    "id": "KL-2026-11-23-CS-FROZENBLUE-HOLD-CONTINUES",
-    "date": "2026-11-23",
-    "type": "outcome",
-    "subject": "Frozen Blue (KAFL017) re-trigger check - HOLD continues, re-trigger condition NOT met (ROAS decline deepened, not broken)",
-    "follow_up": "Next review: re-check whether the 30-day ROAS decline streak has broken. If yes, and ceiling headroom exists or Suraj approves a raise, re-propose Frozen Blue as a fresh ask. If the decline continues or deepens, this HOLD simply continues without a fresh Telegram ask."
-  },
   "KL-2026-11-23-CS-GEO-AUSTRALIA-UK-DISPOSITION": {
     "id": "KL-2026-11-23-CS-GEO-AUSTRALIA-UK-DISPOSITION",
     "date": "2026-11-23",
@@ -383,6 +376,13 @@
     "type": "outcome",
     "subject": "Account-wide CTR spike/reversion (KL-2026-11-21-CS-CTRREVERSAL-OBSERVATION) and thin-sample CTR-dip watch (KL-2026-11-25-CS-THINSAMPLE-CTRDIP-WATCH) - weekly-review recheck: account has stabilised, Golden Muse recovered, Metallic Blue noisy-but-moot, Loomiere IG Engaged the one real exception",
     "follow_up": "campaign-strategist: re-ask the SS3e budget HOLD fresh given the first 30-day ROAS uptick in 6 reviews - this does not on its own justify an increase (one reading, still 52 percent below 90-day level) but is the first positive data point in over a month. Loomiere IG Engaged post-pause CTR/placement watch stays open one more cycle - re-pull through roughly 2026-12-01/02 for the fuller window KL-2026-11-29-CS-LOOMIEREIGENGAGED-POSTPAUSE-CTRPLACEMENT-WATCH actually asked for."
+  },
+  "KL-2026-11-30-PA-FROZENBLUE-30DRETRIGGER": {
+    "id": "KL-2026-11-30-PA-FROZENBLUE-30DRETRIGGER",
+    "date": "2026-11-30",
+    "type": "outcome",
+    "subject": "Frozen Blue (KAFL017) re-trigger check (KL-2026-11-23-CS-FROZENBLUE-HOLD-CONTINUES) - the account-wide 30-day ROAS gate ticked up but has not cleanly broken; separately, the Frozen Blue ad itself has had zero spend for over two months",
+    "follow_up": "campaign-strategist: the re-trigger gate has not cleanly broken (one uptick, not two reviews running), so the HOLD most likely continues, but flag the uptick plainly as the first positive reading in 6 reviews. Separately worth a plain note to whoever framed the HOLD as being about Frozen Blues own performance: the ad itself has been fully paused (not just budget-constrained) since 2026-09-23, so any future re-trigger decision should be framed as whether to reactivate a dormant ad set, not resume an active one."
   },
   "KL-2026-11-30-PA-STALEPLANS-FRESHCHECK": {
     "id": "KL-2026-11-30-PA-STALEPLANS-FRESHCHECK",
