@@ -384,11 +384,11 @@
     "subject": "Staff DM-redirect WhatsApp-only-policy violation - 5th confirmed post-escalation recurrence",
     "follow_up": "Recommend surfacing to Suraj directly as a plain FYI again, noting this is now the 5th recurrence - repeated logging alone has not changed the behavior across 4 prior recurrences. Continue the standing watch next cycle for a 6th recurrence."
   },
-  "KL-2026-12-01-CS-NEWADWATCH-THREE": {
-    "id": "KL-2026-12-01-CS-NEWADWATCH-THREE",
+  "KL-2026-12-01-CS-9THDEC-CTRDECLINE-WATCH": {
+    "id": "KL-2026-12-01-CS-9THDEC-CTRDECLINE-WATCH",
     "date": "2026-12-01",
-    "type": "outcome",
-    "subject": "Three new ads built+activated 2026-11-30 (Bronze Muse/Deep Purple duo, Electric Blue Bandhani, KAFL018 Barbie Pink refresh #2) - day-1 watch: KEEP RUNNING all three, none near fair-chance gate",
-    "follow_up": "Re-check KAFL018 Barbie Pink 2nd refresh (52572796989980) cost/conv and lead-quality once it has 3-4 days of spend/a larger conversation sample (by about 2026-12-03/04) - if the gap to sibling average persists at a meaningful sample size (not n=3), that becomes a real signal worth a disposition call. Also re-check the Bronze Muse/Deep Purple duo split at the same horizon to see if one ad is pulling ahead (expected) vs one being fully starved (would need a look)."
+    "type": "decision",
+    "subject": "India | Whatsapp | 9th Dec 25 (6862975169176) - CTR decline 1.16pct to 0.61pct over 7 days (11-24 to 11-30), impressions jump to 11,767 on 11-30 - DISPOSITION: WATCH, no live change, not yet escalated",
+    "follow_up": "Re-check by about 2026-12-04/05 (3-4 days clear of the 11-30 new-ad launch noise): (a) fresh GET on adset 6862975169176 targeting to confirm excluded_custom_audiences is still intact and no new overlap has appeared; (b) CTR/impressions for 12-02 through 12-04 isolated from the 11-30 new-ad-launch day; (c) cost-per-serious-or-better/enquiry trend over that window vs the 50.0pct junk/3.4pct serious baseline logged today. If CTR has not recovered toward the 1.0-1.2pct-plus range by then and the overlap exclusion is confirmed intact, treat it as genuine adset-level softening needing a creative-mix look (not a targeting edit, since placements are already restricted) - escalate at that point rather than before."
   }
 }
