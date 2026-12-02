@@ -377,13 +377,6 @@
     "subject": "India | Whatsapp | 9th Dec 25 (6862975169176) - CTR decline 1.16pct to 0.61pct over 7 days (11-24 to 11-30), impressions jump to 11,767 on 11-30 - DISPOSITION: WATCH, no live change, not yet escalated",
     "follow_up": "Re-check by about 2026-12-04/05 (3-4 days clear of the 11-30 new-ad launch noise): (a) fresh GET on adset 6862975169176 targeting to confirm excluded_custom_audiences is still intact and no new overlap has appeared; (b) CTR/impressions for 12-02 through 12-04 isolated from the 11-30 new-ad-launch day; (c) cost-per-serious-or-better/enquiry trend over that window vs the 50.0pct junk/3.4pct serious baseline logged today. If CTR has not recovered toward the 1.0-1.2pct-plus range by then and the overlap exclusion is confirmed intact, treat it as genuine adset-level softening needing a creative-mix look (not a targeting edit, since placements are already restricted) - escalate at that point rather than before."
   },
-  "KL-2026-12-01-CS-LOOMIEREIGENGAGED-CTRWATCH-EXTEND": {
-    "id": "KL-2026-12-01-CS-LOOMIEREIGENGAGED-CTRWATCH-EXTEND",
-    "date": "2026-12-01",
-    "type": "decision",
-    "subject": "Loomiere IG Engaged 365D & Followers (52564357579980) - CTR 4.19-5.40pct early week to 1.08-2.74pct late week, frequency 1.30 to 1.54 (+18.5pct) over 7 days - DISPOSITION: EXTEND the already-open watch (KL-2026-11-29-CS-LOOMIEREIGENGAGED-POSTPAUSE-CTRPLACEMENT-WATCH), do not escalate, do not close",
-    "follow_up": "By about 2026-12-04/05 (3-4 clear days past the 11-30 new-ad landings): reread CTR trend and frequency for this adset. If CTR has stabilized/recovered (back toward 2-4pct-plus) and frequency has plateaued (not still climbing past roughly 1.7-1.8x), close this as resettling noise from two stacked ad-mix changes (pause + 2 new ads). If CTR is still falling and frequency keeps climbing, treat it as genuine softening at that point and consider a creative-mix review among the now-7-ad set (not a targeting edit) - escalate then, not before."
-  },
   "KL-2026-12-02-CS-ADDTOCARTBUDGETWEIGH-HOLD": {
     "id": "KL-2026-12-02-CS-ADDTOCARTBUDGETWEIGH-HOLD",
     "date": "2026-12-02",
@@ -397,6 +390,13 @@
     "type": "decision",
     "subject": "January 2027 budget readiness (KL-2026-12-02-PA-JANSEASONALITY-BUDGETREADINESS-FLAG): too early to propose a step-up today - naming it a named watch-item for the next 1-2 weekly reviews, with a hard checkpoint by the 2026-12-14 weekly review given Januarys lead time; flagging that a future increase should weight higher-AOV lines given Novembers value miss",
     "follow_up": "Next weekly review (~2026-12-07): re-check 30-day ROAS against its 90-day level - if it holds flat or improves a second consecutive time, propose a January-readiness step-up then (with the standard four-part budget statement) weighted toward higher-AOV lines. Hard checkpoint by the 2026-12-14 review: regardless of the ROAS readings state at that point, explicitly raise the January lead-time tradeoff with Suraj rather than let the HOLD continue silently past the point where a step-up could still land with proper runway before January 1."
+  },
+  "KL-2026-12-02-CS-LOOMIEREIGENGAGED-RECORDCORRECTION-LEVERCONFIRMED": {
+    "id": "KL-2026-12-02-CS-LOOMIEREIGENGAGED-RECORDCORRECTION-LEVERCONFIRMED",
+    "date": "2026-12-02",
+    "type": "decision",
+    "subject": "Loomiere IG Engaged 365D & Followers (52564357579980) - record correction: placements were never actually set Instagram-only; a real unused targeting lever exists - DISPOSITION: no live edit today, keep existing watch and its 2026-12-04/05 recheck window, correct the lever claim for future reference",
+    "follow_up": "At the already-scheduled 2026-12-04/05 recheck (per KL-2026-12-01-CS-LOOMIEREIGENGAGED-CTRWATCH-EXTEND): reread CTR and frequency. If both have stabilized/recovered, close the watch as resettling noise from the pause+two-new-ads stack - no placement edit needed, the ad set is performing well. If CTR resumes falling and/or frequency keeps climbing past about 1.7-1.8x, the Instagram-only placement edit on this ad set is now a correctly-available lever (it was NOT already applied, unlike the record previously stated) - but per guardrail 15/16, only pull it if channel analysis at that point shows Facebook/WhatsApp Status taps on this ad set are clearly worse on enquiry quality than Instagram taps, not on CTR/share alone, and apply it as its own gradual, single-ad-set step. No live Meta change is being requested now; this is for the next pipeline step (performance-analyst at the 12-04/05 recheck, then media-buyer if the quality evidence supports it) to pick up."
   },
   "KL-2026-12-02-CS-PLATFORMINTEL-WHATSAPPSEQUENCES-THREADS": {
     "id": "KL-2026-12-02-CS-PLATFORMINTEL-WHATSAPPSEQUENCES-THREADS",
