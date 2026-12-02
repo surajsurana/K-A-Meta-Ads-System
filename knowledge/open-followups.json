@@ -405,6 +405,13 @@
     "subject": "Monthly platform-intelligence review (since last review 2026-11-04) - two findings clear the does-this-matter bar: WhatsApp automated reply sequences now a first-class ad-objective feature (quality-filtering opportunity, needs AISI/WATI coordination before any test), and Threads now a default Advantage+ Placements destination (repeat of the undetected-Facebook-drift pattern, needs a fresh placement check)",
     "follow_up": "performance-analyst: next weekly or daily channel-analysis pull should explicitly check whether any K&A ad set currently uses Advantage+ Placements (vs manually-restricted placements) and, if so, pull a placement breakdown for any Threads spend/impressions/conversations - extend guardrail 16s standing Instagram/Facebook/WhatsApp-Status watch to include Threads if any is found. campaign-strategist/Suraj: WhatsApp automated reply sequences are a real opportunity worth a small scoped test later, but only after confirming with AISI/WATI how it would interact with staff_replied/prefill-only labelling - not proposing a build yet."
   },
+  "KL-2026-12-02-CS-WHATSAPPCREATIVECURRENCY-DISPOSITIONS": {
+    "id": "KL-2026-12-02-CS-WHATSAPPCREATIVECURRENCY-DISPOSITIONS",
+    "date": "2026-12-02",
+    "type": "decision",
+    "subject": "Response to this cycles WhatsApp creative-currency sweep (KL-2026-12-02-PA-WHATSAPP-CREATIVECURRENCY-SWEEP): brief fresh creative into Interest Stack and Broad Advantage+ (additive, no removal of existing ads); Metallic Blue Test idle-budget finding does not match the logs own record and needs a live-state reconciliation before any new disposition, not a new pause plan from me",
+    "follow_up": "creative-copywriter: brief one new additive ad for Interest Stack (52535906794980, keep Three Expressions live) and at least one new additive ad for Broad Advantage+ (52535906903180), identifying the exact product/SKU per the standing product-mapping step; media-buyer builds PAUSED, checks, then activates per the one-tap sequencing rule. media-buyer/marketing-lead: before acting on performance-analysts idle-budget framing for Metallic Blue Test, run a fresh live GET on ad set 52559142430580 to resolve the status conflict against the logs own executed-pause record; if it shows genuinely still ACTIVE despite the logged execution, treat that as a data-integrity issue requiring investigation (not a new business decision) and re-apply the pause. Separately flag to performance-analyst that future WhatsApp creative-currency sweeps should filter on effective_status=ACTIVE at the ad-set level, not just presence of a daily_budget value, to avoid re-surfacing an already-paused ad set as live."
+  },
   "KL-2026-12-02-PA-JANSEASONALITY-BUDGETREADINESS-FLAG": {
     "id": "KL-2026-12-02-PA-JANSEASONALITY-BUDGETREADINESS-FLAG",
     "date": "2026-12-02",
@@ -418,13 +425,6 @@
     "type": "decision",
     "subject": "Suggested January 2027 sales target: CONFIRM FY-derived 90 orders / Rs67.5 lakh, unchanged (confirmation-only, no Meta change) - January's own standalone confirmation, same treatment December got on 2026-11-04",
     "follow_up": "Next monthly review: compare Decembers actual against its target once available; re-run the re-spread check with December's final actual added, and give February its own standalone confirmation at that point following the same pattern."
-  },
-  "KL-2026-12-02-PA-WHATSAPP-CREATIVECURRENCY-SWEEP": {
-    "id": "KL-2026-12-02-PA-WHATSAPP-CREATIVECURRENCY-SWEEP",
-    "date": "2026-12-02",
-    "type": "observation",
-    "subject": "WhatsApp creative-currency sweep (8 active destination_type:WHATSAPP ad sets, 25 active ads): Loomiere ad set has the freshest creative in the account; two First Love ad sets (Interest Stack, Broad Advantage+) are running on the oldest creative in the account - up to 135 days with zero refresh - despite Suraj's 2026-11-17 direction to prioritize First Love for bridal season",
-    "follow_up": "campaign-strategist: weigh whether Interest Stack (single ad, 135 days old, cheapest CPO) and Broad Advantage+ (up to 135 days old, already weak on quality) warrant a creative refresh now that First Love is the explicit budget priority - same severity/routing as any other content-currency finding, not a decision made here. Also flag the Metallic Blue Test ad set (52559142430580) running Rs150/day with zero active ads - either needs a new ad or its budget is not actually being used."
   },
   "KL-2026-12-02-SELFAUDIT-FAIRCHANCEFIELD": {
     "id": "KL-2026-12-02-SELFAUDIT-FAIRCHANCEFIELD",
