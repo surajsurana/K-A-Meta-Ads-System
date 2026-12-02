@@ -328,13 +328,6 @@
     "subject": "DOB coverage continues its unbroken growth streak - 10.2% (75/734), up from 9.7%/70/718 on 2026-11-16; known-DOB age profile and Meta's own age-bracket delivery continue to converge",
     "follow_up": "No action needed - continue the standing weekly re-check. Coverage growth remains too small/recent to shift weight meaningfully toward actual-age analysis over Meta's own bracket data; re-assess if/when coverage clears a higher share."
   },
-  "KL-2026-11-25-HEARTBEAT-DAILYCHECK": {
-    "id": "KL-2026-11-25-HEARTBEAT-DAILYCHECK",
-    "date": "2026-11-25",
-    "type": "observation",
-    "subject": "Daily heartbeat (2026-11-25) - account clean (account_status ACTIVE, no disapprovals, 100% female/22-55/Instagram-dominant delivery on all 13 active ad sets); Media Library 0+0 unreviewed but found a real infra gap (droplet disk space silently dropping Instagram-collector items since ~11-04); one thin-sample three-ad-set CTR dip independently read by campaign-strategist as post-Diwali reversion noise, WATCH only; stalled-content, new-ad-watch catch-up, rollback-window, and new-launch-content sweeps all turn up nothing new",
-    "follow_up": "No live action pending. Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Uttar Pradesh geo-exclusion rollback window close (2026-11-26), Bottle Green Solo/Burgundy Scalloped exception window (2026-11-27), the thin-sample CTR-dip recheck folded into the 2026-11-30 weekly review, or confirmation that the droplet disk-space issue has actually been cleared (re-check df -h and the instagram-collect-cron.log next cycle; re-escalate if 'skipped for low disk' entries are still appearing)."
-  },
   "KL-2026-11-25-WEEKLYSELFCHECK-LISTENERNOTRESTARTED": {
     "id": "KL-2026-11-25-WEEKLYSELFCHECK-LISTENERNOTRESTARTED",
     "date": "2026-11-25",
@@ -425,6 +418,13 @@
     "type": "decision",
     "subject": "Response to this cycles WhatsApp creative-currency sweep (KL-2026-12-02-PA-WHATSAPP-CREATIVECURRENCY-SWEEP): brief fresh creative into Interest Stack and Broad Advantage+ (additive, no removal of existing ads); Metallic Blue Test idle-budget finding does not match the logs own record and needs a live-state reconciliation before any new disposition, not a new pause plan from me",
     "follow_up": "creative-copywriter: brief one new additive ad for Interest Stack (52535906794980, keep Three Expressions live) and at least one new additive ad for Broad Advantage+ (52535906903180), identifying the exact product/SKU per the standing product-mapping step; media-buyer builds PAUSED, checks, then activates per the one-tap sequencing rule. media-buyer/marketing-lead: before acting on performance-analysts idle-budget framing for Metallic Blue Test, run a fresh live GET on ad set 52559142430580 to resolve the status conflict against the logs own executed-pause record; if it shows genuinely still ACTIVE despite the logged execution, treat that as a data-integrity issue requiring investigation (not a new business decision) and re-apply the pause. Separately flag to performance-analyst that future WhatsApp creative-currency sweeps should filter on effective_status=ACTIVE at the ad-set level, not just presence of a daily_budget value, to avoid re-surfacing an already-paused ad set as live."
+  },
+  "KL-2026-12-02-HEARTBEAT-DISKSPACE-STILLBROKEN": {
+    "id": "KL-2026-12-02-HEARTBEAT-DISKSPACE-STILLBROKEN",
+    "date": "2026-12-02",
+    "type": "observation",
+    "subject": "Droplet disk-space issue (KL-2026-11-25-HEARTBEAT-DAILYCHECK) re-checked per its own follow_up - still broken, 7 days later, re-escalating as instructed",
+    "follow_up": "This is an infrastructure/droplet-capacity issue outside any Meta Ads specialist agent's remit to fix - needs a human (Suraj or whoever manages the droplet) to either free disk space (check other projects sharing this droplet) or provision more. Re-check again next heartbeat; if still unresolved after another several days, consider whether this needs a more visible/urgent notification channel than a repeated log entry."
   },
   "KL-2026-12-02-SELFAUDIT-FAIRCHANCEFIELD": {
     "id": "KL-2026-12-02-SELFAUDIT-FAIRCHANCEFIELD",
