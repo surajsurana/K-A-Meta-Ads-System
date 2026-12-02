@@ -412,19 +412,19 @@
     "subject": "Reconciliation of KL-2026-11-30-CS-FAIRCHANCE-PAUSEVERDICT Profile Visits | India item against KL-2026-11-09/11-16/11-23 and media-buyer refusal KL-2026-11-30-013615 - VERDICT: withdraw the pause, MAINTAIN, cost-per-follower exemption still holds",
     "follow_up": "media-buyer: nothing to build - this closes the open reconciliation loop, no fresh pause plan follows. Suggest flagging to whoever maintains scripts/winners_report.py that it should either exclude non-WhatsApp-destination ad sets from its fair_chance verdict entirely, or tag them exempt at generation time, so this methodology mismatch stops recurring on every cycle a human/agent forgets to cross-check objective before reading the raw verdict."
   },
-  "KL-2026-12-02-HEARTBEAT-DISKSPACE-STILLBROKEN": {
-    "id": "KL-2026-12-02-HEARTBEAT-DISKSPACE-STILLBROKEN",
-    "date": "2026-12-02",
-    "type": "observation",
-    "subject": "Droplet disk-space issue (KL-2026-11-25-HEARTBEAT-DAILYCHECK) re-checked per its own follow_up - still broken, 7 days later, re-escalating as instructed",
-    "follow_up": "This is an infrastructure/droplet-capacity issue outside any Meta Ads specialist agent's remit to fix - needs a human (Suraj or whoever manages the droplet) to either free disk space (check other projects sharing this droplet) or provision more. Re-check again next heartbeat; if still unresolved after another several days, consider whether this needs a more visible/urgent notification channel than a repeated log entry."
-  },
   "KL-2026-12-02-MB-METALLICBLUE-RECONCILED-STILLPAUSED": {
     "id": "KL-2026-12-02-MB-METALLICBLUE-RECONCILED-STILLPAUSED",
     "date": "2026-12-02",
     "type": "observation",
     "subject": "Metallic Blue Test ad set (52559142430580) status conflict resolved via fresh live GET - confirmed PAUSED, matching executed pause record; performance-analysts sweep reading was stale/filter-gap, not a real revert",
     "follow_up": "performance-analyst: filter future WhatsApp/active ad set sweeps on effective_status=ACTIVE at the ad-set level (not campaign-level status or mere presence of a daily_budget field) to avoid re-surfacing already-paused ad sets like this one as live/idle-spend."
+  },
+  "KL-2026-12-02-SCM-DISKSPACE-ROOTCAUSE-MONTHLOSS": {
+    "id": "KL-2026-12-02-SCM-DISKSPACE-ROOTCAUSE-MONTHLOSS",
+    "date": "2026-12-02",
+    "type": "observation",
+    "subject": "Disk-space issue (KL-2026-11-25-HEARTBEAT-DAILYCHECK, re-escalated today KL-2026-12-02-HEARTBEAT-DISKSPACE-STILLBROKEN) - root cause confirmed, far worse than previously known: started 2026-11-02 not 11-25, and is a PERMANENT no-retry data loss, not a delay",
+    "follow_up": "Needs two separate fixes, both outside what this unattended run can do: (1) a human must free disk space on the droplet now - every day this continues is more permanently-lost content, not just delayed content; (2) next interactive session should harden scripts/instagram_collect.py itself so a low-disk skip is not a silent permanent loss - e.g. persist skipped ig_media_ids to a pending-retry list that survives past the 3-day LOOKBACK window instead of relying on the item still being within scope next run, so a future disk-space incident degrades to delayed instead of lost. Escalating to Suraj directly this cycle given the severity upgrade (confirmed 30-day span, confirmed permanent, not delayed)."
   },
   "KL-2026-12-02-SELFAUDIT-FAIRCHANCEFIELD": {
     "id": "KL-2026-12-02-SELFAUDIT-FAIRCHANCEFIELD",
