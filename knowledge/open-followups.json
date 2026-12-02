@@ -405,6 +405,13 @@
     "subject": "Add to Cart 90-day retargeting WhatsApp consult ad set - HOLD on a budget increase this cycle; wait for the already pre-committed ~2026-12-04 clean-window check rather than act on figures that read as the same stale reading already assessed on 2026-10-22",
     "follow_up": "Next weekly review on or after 2026-12-04: pull a fresh lead_quality_report.py read for ad set 52547119740980 (confirm n has actually grown past 56 and the 90-day Add to Cart audience pool is clean of pre-5-Sep contamination), then decide whether a reactivation at a small test budget (e.g. Rs100-150/day) is warranted given the strong label mix - subject to the standard four-part budget statement and ceiling check at that time."
   },
+  "KL-2026-12-02-CS-JANREADINESS-TOOEARLYWATCHITEM": {
+    "id": "KL-2026-12-02-CS-JANREADINESS-TOOEARLYWATCHITEM",
+    "date": "2026-12-02",
+    "type": "decision",
+    "subject": "January 2027 budget readiness (KL-2026-12-02-PA-JANSEASONALITY-BUDGETREADINESS-FLAG): too early to propose a step-up today - naming it a named watch-item for the next 1-2 weekly reviews, with a hard checkpoint by the 2026-12-14 weekly review given Januarys lead time; flagging that a future increase should weight higher-AOV lines given Novembers value miss",
+    "follow_up": "Next weekly review (~2026-12-07): re-check 30-day ROAS against its 90-day level - if it holds flat or improves a second consecutive time, propose a January-readiness step-up then (with the standard four-part budget statement) weighted toward higher-AOV lines. Hard checkpoint by the 2026-12-14 review: regardless of the ROAS readings state at that point, explicitly raise the January lead-time tradeoff with Suraj rather than let the HOLD continue silently past the point where a step-up could still land with proper runway before January 1."
+  },
   "KL-2026-12-02-CS-PLATFORMINTEL-WHATSAPPSEQUENCES-THREADS": {
     "id": "KL-2026-12-02-CS-PLATFORMINTEL-WHATSAPPSEQUENCES-THREADS",
     "date": "2026-12-02",
@@ -418,20 +425,6 @@
     "type": "decision",
     "subject": "Response to this cycles WhatsApp creative-currency sweep (KL-2026-12-02-PA-WHATSAPP-CREATIVECURRENCY-SWEEP): brief fresh creative into Interest Stack and Broad Advantage+ (additive, no removal of existing ads); Metallic Blue Test idle-budget finding does not match the logs own record and needs a live-state reconciliation before any new disposition, not a new pause plan from me",
     "follow_up": "creative-copywriter: brief one new additive ad for Interest Stack (52535906794980, keep Three Expressions live) and at least one new additive ad for Broad Advantage+ (52535906903180), identifying the exact product/SKU per the standing product-mapping step; media-buyer builds PAUSED, checks, then activates per the one-tap sequencing rule. media-buyer/marketing-lead: before acting on performance-analysts idle-budget framing for Metallic Blue Test, run a fresh live GET on ad set 52559142430580 to resolve the status conflict against the logs own executed-pause record; if it shows genuinely still ACTIVE despite the logged execution, treat that as a data-integrity issue requiring investigation (not a new business decision) and re-apply the pause. Separately flag to performance-analyst that future WhatsApp creative-currency sweeps should filter on effective_status=ACTIVE at the ad-set level, not just presence of a daily_budget value, to avoid re-surfacing an already-paused ad set as live."
-  },
-  "KL-2026-12-02-PA-JANSEASONALITY-BUDGETREADINESS-FLAG": {
-    "id": "KL-2026-12-02-PA-JANSEASONALITY-BUDGETREADINESS-FLAG",
-    "date": "2026-12-02",
-    "type": "observation",
-    "subject": "January 2027 flagged strong in the account's own seasonality table (~90-order target, the single biggest monthly ask in the FY plan) while the budget verdict has sat on HOLD for 4 consecutive weekly reviews - flagging readiness timing to campaign-strategist, not deciding the budget call",
-    "follow_up": "campaign-strategist: weigh, at the next weekly budget-call review, whether the approaching strong-seasonality month changes the calculus on the ROAS-gated HOLD streak, or whether the gate should simply continue to be re-asked fresh as usual."
-  },
-  "KL-2026-12-02-PA-SALESTARGET-2027-01": {
-    "id": "KL-2026-12-02-PA-SALESTARGET-2027-01",
-    "date": "2026-12-02",
-    "type": "decision",
-    "subject": "Suggested January 2027 sales target: CONFIRM FY-derived 90 orders / Rs67.5 lakh, unchanged (confirmation-only, no Meta change) - January's own standalone confirmation, same treatment December got on 2026-11-04",
-    "follow_up": "Next monthly review: compare Decembers actual against its target once available; re-run the re-spread check with December's final actual added, and give February its own standalone confirmation at that point following the same pattern."
   },
   "KL-2026-12-02-SELFAUDIT-FAIRCHANCEFIELD": {
     "id": "KL-2026-12-02-SELFAUDIT-FAIRCHANCEFIELD",
