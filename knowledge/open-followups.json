@@ -397,5 +397,12 @@
     "type": "decision",
     "subject": "Loomiere IG Engaged 365D & Followers (52564357579980) - CTR 4.19-5.40pct early week to 1.08-2.74pct late week, frequency 1.30 to 1.54 (+18.5pct) over 7 days - DISPOSITION: EXTEND the already-open watch (KL-2026-11-29-CS-LOOMIEREIGENGAGED-POSTPAUSE-CTRPLACEMENT-WATCH), do not escalate, do not close",
     "follow_up": "By about 2026-12-04/05 (3-4 clear days past the 11-30 new-ad landings): reread CTR trend and frequency for this adset. If CTR has stabilized/recovered (back toward 2-4pct-plus) and frequency has plateaued (not still climbing past roughly 1.7-1.8x), close this as resettling noise from two stacked ad-mix changes (pause + 2 new ads). If CTR is still falling and frequency keeps climbing, treat it as genuine softening at that point and consider a creative-mix review among the now-7-ad set (not a targeting edit) - escalate then, not before."
+  },
+  "KL-2026-12-02-SELFAUDIT-FAIRCHANCEFIELD": {
+    "id": "KL-2026-12-02-SELFAUDIT-FAIRCHANCEFIELD",
+    "date": "2026-12-02",
+    "type": "decision",
+    "subject": "System self-audit finding: neither docs/architecture.md section 3f nor campaign-strategist.md ever states that a pause-candidate verdict lives in winners/latest.json's nested fair_chance.verdict field, not the top-level verdict field - already caused one real review cycle to under-report pause candidates as zero",
+    "follow_up": "Awaiting Suraj approval via Telegram (scripts/send-telegram-approval.sh) for the proposed fix: (1) docs/architecture.md section 3f, add after the Pausing: only after a fair chance sentence: \"In winners/latest.json, a pause-candidate verdict lives in each ad/ad set's own fair_chance.verdict sub-object, never the top-level verdict field (which only ever holds winner/promising/too early/no) - checking only the top-level field silently reports zero pause candidates even when real ones exist (confirmed live 2026-11-23, KL-2026-11-23-PA-WINNERS-PAUSECANDIDATES-FAIRCHANCE).\" (2) .claude/agents/campaign-strategist.md, in the Winners and fair-chance pauses section, after \"Propose a performance pause only for a pause candidate (fair chance used), a few per step.\" add: \"Read this from each ad/ad sets own fair_chance.verdict field in winners/latest.json, not the top-level verdict field - the top-level field never says pause candidate (architecture.md section 3f).\" Once approved, an interactive session applies the exact wording to both files."
   }
 }
