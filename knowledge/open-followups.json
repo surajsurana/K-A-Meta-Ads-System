@@ -335,13 +335,6 @@
     "subject": "Both the Nov-11 approved heartbeat-timeout fix and the Nov-18 approved stuck-claim-requeue fix are still not live 13 and 7 days later respectively - the running telegram_approval_listener.py process has not restarted since before either commit, and nobody has been told since Nov 18",
     "follow_up": "Needs a manual restart of telegram_approval_listener.py on the droplet (or any other event that causes the watchdog to restart it) to pick up the already-committed Nov-18 fix - that restart will then automatically re-queue and finally apply the still-pending Nov-11 heartbeat-timeout fix too. No new Telegram approval needed for either; escalated to Suraj via plain FYI this cycle. Separately worth raising at the next monthly self-audit: should a deploy to telegram_approval_listener.py auto-trigger its own restart, given this is now the second time a real approved fix has sat invisibly undeployed for a week-plus."
   },
-  "KL-2026-11-30-013615": {
-    "id": "KL-2026-11-30-013615",
-    "date": "2026-11-30",
-    "type": "decision",
-    "subject": "Profile Visits | India ad set (52538161512180) - VALIDATION REFUSED: do NOT build the pause plan proposed in KL-2026-11-30-CS-FAIRCHANCE-PAUSEVERDICT. Confirmed wrong stop-rule applied; this session's own fresh cost-per-follower pull shows the ad set healthy on its own established metric. HOLD, no Meta write proposed.",
-    "follow_up": "campaign-strategist: please reconcile KL-2026-11-30-CS-FAIRCHANCE-PAUSEVERDICT's Profile Visits item against the three prior MAINTAIN/exempt decisions above before re-proposing a pause for this ad set; if reconciled and a pause is still wanted, state explicitly why the established cost-per-follower exemption no longer applies, and media-buyer will validate a fresh plan on that basis."
-  },
   "KL-2026-11-30-CS-CTRWATCH-CLOSE": {
     "id": "KL-2026-11-30-CS-CTRWATCH-CLOSE",
     "date": "2026-11-30",
@@ -411,6 +404,13 @@
     "type": "observation",
     "subject": "Monthly platform-intelligence review (since last review 2026-11-04) - two findings clear the does-this-matter bar: WhatsApp automated reply sequences now a first-class ad-objective feature (quality-filtering opportunity, needs AISI/WATI coordination before any test), and Threads now a default Advantage+ Placements destination (repeat of the undetected-Facebook-drift pattern, needs a fresh placement check)",
     "follow_up": "performance-analyst: next weekly or daily channel-analysis pull should explicitly check whether any K&A ad set currently uses Advantage+ Placements (vs manually-restricted placements) and, if so, pull a placement breakdown for any Threads spend/impressions/conversations - extend guardrail 16s standing Instagram/Facebook/WhatsApp-Status watch to include Threads if any is found. campaign-strategist/Suraj: WhatsApp automated reply sequences are a real opportunity worth a small scoped test later, but only after confirming with AISI/WATI how it would interact with staff_replied/prefill-only labelling - not proposing a build yet."
+  },
+  "KL-2026-12-02-CS-PROFILEVISITS-RECONCILED-MAINTAIN": {
+    "id": "KL-2026-12-02-CS-PROFILEVISITS-RECONCILED-MAINTAIN",
+    "date": "2026-12-02",
+    "type": "decision",
+    "subject": "Reconciliation of KL-2026-11-30-CS-FAIRCHANCE-PAUSEVERDICT Profile Visits | India item against KL-2026-11-09/11-16/11-23 and media-buyer refusal KL-2026-11-30-013615 - VERDICT: withdraw the pause, MAINTAIN, cost-per-follower exemption still holds",
+    "follow_up": "media-buyer: nothing to build - this closes the open reconciliation loop, no fresh pause plan follows. Suggest flagging to whoever maintains scripts/winners_report.py that it should either exclude non-WhatsApp-destination ad sets from its fair_chance verdict entirely, or tag them exempt at generation time, so this methodology mismatch stops recurring on every cycle a human/agent forgets to cross-check objective before reading the raw verdict."
   },
   "KL-2026-12-02-HEARTBEAT-DISKSPACE-STILLBROKEN": {
     "id": "KL-2026-12-02-HEARTBEAT-DISKSPACE-STILLBROKEN",
