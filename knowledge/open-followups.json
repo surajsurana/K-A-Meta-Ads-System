@@ -405,18 +405,11 @@
     "subject": "System self-audit finding: neither docs/architecture.md section 3f nor campaign-strategist.md ever states that a pause-candidate verdict lives in winners/latest.json's nested fair_chance.verdict field, not the top-level verdict field - already caused one real review cycle to under-report pause candidates as zero",
     "follow_up": "Awaiting Suraj approval via Telegram (scripts/send-telegram-approval.sh) for the proposed fix: (1) docs/architecture.md section 3f, add after the Pausing: only after a fair chance sentence: \"In winners/latest.json, a pause-candidate verdict lives in each ad/ad set's own fair_chance.verdict sub-object, never the top-level verdict field (which only ever holds winner/promising/too early/no) - checking only the top-level field silently reports zero pause candidates even when real ones exist (confirmed live 2026-11-23, KL-2026-11-23-PA-WINNERS-PAUSECANDIDATES-FAIRCHANCE).\" (2) .claude/agents/campaign-strategist.md, in the Winners and fair-chance pauses section, after \"Propose a performance pause only for a pause candidate (fair chance used), a few per step.\" add: \"Read this from each ad/ad sets own fair_chance.verdict field in winners/latest.json, not the top-level verdict field - the top-level field never says pause candidate (architecture.md section 3f).\" Once approved, an interactive session applies the exact wording to both files."
   },
-  "KL-2026-12-03-CS-NEWADWATCH-DAY3-4": {
-    "id": "KL-2026-12-03-CS-NEWADWATCH-DAY3-4",
-    "date": "2026-12-03",
-    "type": "outcome",
-    "subject": "Three ads live since 2026-11-30 (Bronze Muse/Deep Purple duo, Electric Blue Bandhani, KAFL018 Barbie Pink refresh #2) - day-3/4 watch: KEEP RUNNING all three; none eligible for a fair-chance pause yet (<7 days per SS3f); Electric Blue Bandhani flagged as an early-warning watch item, not a pause",
-    "follow_up": "Next heartbeat/weekly review: check Electric Blue Bandhani (ad 52572794731380) by name at the 7-day mark (approx 2026-12-06/07) - if still at 0-1 conversations against a spend level where adset-blend rates would predict 2+, read it against SS3f fair-chance pause criteria (7 days active, >=3x country normal cost or 0-1 serious enquiries) rather than letting it resurface generically. Also revisit adset 52564357579980s 7-ad crowding at the next weekly review once the 3 thin older solo ads (Launch Reel, Metallic Lavender Solo, Burgundy Scalloped Solo) have had their own fair chance."
-  },
-  "KL-2026-12-03-PA-ADSEDGE-STALEFILTER": {
-    "id": "KL-2026-12-03-PA-ADSEDGE-STALEFILTER",
+  "KL-2026-12-03-HEARTBEAT-DAILYCHECK": {
+    "id": "KL-2026-12-03-HEARTBEAT-DAILYCHECK",
     "date": "2026-12-03",
     "type": "observation",
-    "subject": "Account-level /act_.../ads list call returned stale effective_status for 5 ads and silently omitted 3 genuinely active ones, during todays daily heartbeat ad-health pull",
-    "follow_up": "Future performance-analyst ad-health pulls (disapproved/WITH_ISSUES check, new-ad watch) should pull the account-level /ads edge WITHOUT the effective_status querystring filter (paginate the full list if needed) and filter effective_status client-side, same fix already prescribed for the WhatsApp-sweep ad-set-level issue on 2026-12-02 - now confirmed to also apply at the ad level, not just the ad-set level."
+    "subject": "Daily heartbeat (2026-12-03) - account clean (account_status ACTIVE, 0 disapprovals, 100% female/22-55-compliant delivery, within budget ceiling); Media Library 0+0 unreviewed; new-ad watch on 3 ads activated 11-30 resolved KEEP RUNNING across the board, one (Electric Blue Bandhani) flagged as a named early-warning watch for its 7-day mark; disk-space infra issue re-verified still broken and now measurably worse",
+    "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Loomiere IG Engaged CTR/placement-lever recheck (2026-12-04/05), India Whatsapp 9th Dec CTR decline recheck (2026-12-04/05), Add to Cart budget-weigh clean-window check (2026-12-04), Electric Blue Bandhani 7-day fair-chance check (~2026-12-06/07), or January-readiness budget hard checkpoint (2026-12-14). Disk-space issue needs direct Suraj action before the next heartbeat, independent of any dated recheck - re-verify df -h and instagram-collect-cron.log next cycle regardless of whether it has been addressed, and treat a further worsening (not just continuation) as grounds for re-escalating again."
   }
 }
