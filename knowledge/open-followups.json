@@ -404,5 +404,12 @@
     "type": "decision",
     "subject": "System self-audit finding: neither docs/architecture.md section 3f nor campaign-strategist.md ever states that a pause-candidate verdict lives in winners/latest.json's nested fair_chance.verdict field, not the top-level verdict field - already caused one real review cycle to under-report pause candidates as zero",
     "follow_up": "Awaiting Suraj approval via Telegram (scripts/send-telegram-approval.sh) for the proposed fix: (1) docs/architecture.md section 3f, add after the Pausing: only after a fair chance sentence: \"In winners/latest.json, a pause-candidate verdict lives in each ad/ad set's own fair_chance.verdict sub-object, never the top-level verdict field (which only ever holds winner/promising/too early/no) - checking only the top-level field silently reports zero pause candidates even when real ones exist (confirmed live 2026-11-23, KL-2026-11-23-PA-WINNERS-PAUSECANDIDATES-FAIRCHANCE).\" (2) .claude/agents/campaign-strategist.md, in the Winners and fair-chance pauses section, after \"Propose a performance pause only for a pause candidate (fair chance used), a few per step.\" add: \"Read this from each ad/ad sets own fair_chance.verdict field in winners/latest.json, not the top-level verdict field - the top-level field never says pause candidate (architecture.md section 3f).\" Once approved, an interactive session applies the exact wording to both files."
+  },
+  "KL-2026-12-03-PA-ADSEDGE-STALEFILTER": {
+    "id": "KL-2026-12-03-PA-ADSEDGE-STALEFILTER",
+    "date": "2026-12-03",
+    "type": "observation",
+    "subject": "Account-level /act_.../ads list call returned stale effective_status for 5 ads and silently omitted 3 genuinely active ones, during todays daily heartbeat ad-health pull",
+    "follow_up": "Future performance-analyst ad-health pulls (disapproved/WITH_ISSUES check, new-ad watch) should pull the account-level /ads edge WITHOUT the effective_status querystring filter (paginate the full list if needed) and filter effective_status client-side, same fix already prescribed for the WhatsApp-sweep ad-set-level issue on 2026-12-02 - now confirmed to also apply at the ad level, not just the ad-set level."
   }
 }
