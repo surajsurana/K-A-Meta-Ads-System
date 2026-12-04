@@ -146,13 +146,6 @@
     "subject": "media-buyer incorrectly asserted the Loomiere ad set does not exist in the live account during the Australia/UK Geo Test paused-build activation sweep",
     "follow_up": "No live action needed - the two activation plans sent this cycle remain correct. Worth watching for a recurrence of this specific failure mode (an agent concluding an object does not exist without a fresh live GET on the exact id, or without checking linked_to for a superseding entry) in future media-buyer dispatches; escalate if it recurs."
   },
-  "KL-2026-10-28-CS-CHAMPAGNENEUTRAL-POOLCOMPOSITION-RECHECK": {
-    "id": "KL-2026-10-28-CS-CHAMPAGNENEUTRAL-POOLCOMPOSITION-RECHECK",
-    "date": "2026-10-28",
-    "type": "decision",
-    "subject": "Champagne Gold Neutral Text Test (ad 52559623981980) in 'India | Whatsapp | 9th Dec 25' pool (6862975169176) - fresh read against the now-current pool composition since the 2026-10-22 KAFL018 revert: KEEP, no pause - the sustained ~3x cost-per-conversation gap does not hold once weighted by enquiry quality",
-    "follow_up": "Re-check with a larger since-10-22 sample (target ~20-30 enquiries per ad in this pool) and once the staff_replied/AISI labelling break clears, to confirm the quality-weighted read holds at larger n; if Champagne's serious-rate advantage reverses with more data, revisit the pause question then."
-  },
   "KL-2026-10-29-PA-SALESTARGET-2026-10-RECHECK": {
     "id": "KL-2026-10-29-PA-SALESTARGET-2026-10-RECHECK",
     "date": "2026-10-29",
@@ -405,12 +398,12 @@
     "subject": "Daily heartbeat (2026-12-03) - account clean (account_status ACTIVE, 0 disapprovals, 100% female/22-55-compliant delivery, within budget ceiling); Media Library 0+0 unreviewed; new-ad watch on 3 ads activated 11-30 resolved KEEP RUNNING across the board, one (Electric Blue Bandhani) flagged as a named early-warning watch for its 7-day mark; disk-space infra issue re-verified still broken and now measurably worse",
     "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Loomiere IG Engaged CTR/placement-lever recheck (2026-12-04/05), India Whatsapp 9th Dec CTR decline recheck (2026-12-04/05), Add to Cart budget-weigh clean-window check (2026-12-04), Electric Blue Bandhani 7-day fair-chance check (~2026-12-06/07), or January-readiness budget hard checkpoint (2026-12-14). Disk-space issue needs direct Suraj action before the next heartbeat, independent of any dated recheck - re-verify df -h and instagram-collect-cron.log next cycle regardless of whether it has been addressed, and treat a further worsening (not just continuation) as grounds for re-escalating again."
   },
-  "KL-2026-12-04-CS-9THDEC-PAUSE-CHAMPAGNEGOLD": {
-    "id": "KL-2026-12-04-CS-9THDEC-PAUSE-CHAMPAGNEGOLD",
+  "KL-2026-12-04-MB-CHAMPAGNEGOLD-PAUSEPLAN": {
+    "id": "KL-2026-12-04-MB-CHAMPAGNEGOLD-PAUSEPLAN",
     "date": "2026-12-04",
     "type": "decision",
-    "subject": "India | Whatsapp | 9th Dec 25 (6862975169176) - ad-level CTR split cross-checked against winners_report.py 90-day enquiry-quality data: CTR ranking reversed by real economics. VERDICT: pause Champagne Gold Corset+Lehenga only; do not touch Meet the Cutout/Gun Metal despite weak CTR; do not brief creative-copywriter",
-    "follow_up": "media-buyer: validate and prepare a plan to pause ad 52559623981980 (Champagne Gold Corset+Lehenga) only, within ad set 6862975169176; route via send-telegram-approval.sh for Suraj approval. No budget-amount change (ad-level pause within an existing ad set budget), so the four-part budget disclosure does not apply, but confirm ad-set budget structure (ABO vs CBO) as part of validation. Separately, watch (no action yet): (a) Barbie Pink Refresh 1 (52562108793580) - re-check quality once it crosses its Rs8,070 fair-chance spend threshold (currently Rs5,846); if junk/cost still fail the normal at that point despite strong CTR, treat as a real quality concern on the sets apparent top performer, not a blip; (b) Barbie Pink Refresh 2 (52572796989980) 7-day fair-chance checkpoint ~12-06/07 already tracked in KL-2026-12-04-CS-NEWADWATCH-DAY4-5. No creative-copywriter brief at this time."
+    "subject": "WhatsApp India | Champagne Gold Corset+Lehenga | Neutral Text Test (ad 52559623981980), ad set India | Whatsapp | 9th Dec 25 (6862975169176), campaign Whatsapp Message | 29th Nov 2025 (6858349204776) - VALIDATED pause plan, ad-level only",
+    "follow_up": "marketing-lead: execute this plan verbatim (pause ad 52559623981980 only, no budget field touched anywhere), run the 4 verification GETs listed, and append a linked type:change entry. If any verification GET does not match the stated expectation, stop and report back rather than proceeding."
   },
   "KL-2026-12-04-PA-9THDEC-ADLEVEL-CTR": {
     "id": "KL-2026-12-04-PA-9THDEC-ADLEVEL-CTR",
