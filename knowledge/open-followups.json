@@ -328,13 +328,6 @@
     "subject": "Both the Nov-11 approved heartbeat-timeout fix and the Nov-18 approved stuck-claim-requeue fix are still not live 13 and 7 days later respectively - the running telegram_approval_listener.py process has not restarted since before either commit, and nobody has been told since Nov 18",
     "follow_up": "Needs a manual restart of telegram_approval_listener.py on the droplet (or any other event that causes the watchdog to restart it) to pick up the already-committed Nov-18 fix - that restart will then automatically re-queue and finally apply the still-pending Nov-11 heartbeat-timeout fix too. No new Telegram approval needed for either; escalated to Suraj via plain FYI this cycle. Separately worth raising at the next monthly self-audit: should a deploy to telegram_approval_listener.py auto-trigger its own restart, given this is now the second time a real approved fix has sat invisibly undeployed for a week-plus."
   },
-  "KL-2026-11-30-CS-CTRWATCH-CLOSE": {
-    "id": "KL-2026-11-30-CS-CTRWATCH-CLOSE",
-    "date": "2026-11-30",
-    "type": "outcome",
-    "subject": "Closing KL-2026-11-25-CS-THINSAMPLE-CTRDIP-WATCH (all three legs resolved); continuing KL-2026-11-29-CS-LOOMIEREIGENGAGED-POSTPAUSE-CTRPLACEMENT-WATCH one more cycle per its own stated criteria",
-    "follow_up": "performance-analyst: re-pull Loomiere IG Engaged's CTR and Facebook/WhatsApp Status placement share for 2026-11-30 through about 12-02 at the next review - if recovered toward the stated bar, close as transient post-pause auction resettling; if not, treat as a genuine decoupled finding needing an ad-mix-level look (no targeting lever available, placements already Instagram-only)."
-  },
   "KL-2026-11-30-LQ-LOOMIEREIGENGAGED-POSTPAUSE-WEEKLYREAD": {
     "id": "KL-2026-11-30-LQ-LOOMIEREIGENGAGED-POSTPAUSE-WEEKLYREAD",
     "date": "2026-11-30",
@@ -398,18 +391,11 @@
     "subject": "Daily heartbeat (2026-12-03) - account clean (account_status ACTIVE, 0 disapprovals, 100% female/22-55-compliant delivery, within budget ceiling); Media Library 0+0 unreviewed; new-ad watch on 3 ads activated 11-30 resolved KEEP RUNNING across the board, one (Electric Blue Bandhani) flagged as a named early-warning watch for its 7-day mark; disk-space infra issue re-verified still broken and now measurably worse",
     "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Loomiere IG Engaged CTR/placement-lever recheck (2026-12-04/05), India Whatsapp 9th Dec CTR decline recheck (2026-12-04/05), Add to Cart budget-weigh clean-window check (2026-12-04), Electric Blue Bandhani 7-day fair-chance check (~2026-12-06/07), or January-readiness budget hard checkpoint (2026-12-14). Disk-space issue needs direct Suraj action before the next heartbeat, independent of any dated recheck - re-verify df -h and instagram-collect-cron.log next cycle regardless of whether it has been addressed, and treat a further worsening (not just continuation) as grounds for re-escalating again."
   },
-  "KL-2026-12-04-MB-CHAMPAGNEGOLD-PAUSEPLAN": {
-    "id": "KL-2026-12-04-MB-CHAMPAGNEGOLD-PAUSEPLAN",
-    "date": "2026-12-04",
-    "type": "decision",
-    "subject": "WhatsApp India | Champagne Gold Corset+Lehenga | Neutral Text Test (ad 52559623981980), ad set India | Whatsapp | 9th Dec 25 (6862975169176), campaign Whatsapp Message | 29th Nov 2025 (6858349204776) - VALIDATED pause plan, ad-level only",
-    "follow_up": "marketing-lead: execute this plan verbatim (pause ad 52559623981980 only, no budget field touched anywhere), run the 4 verification GETs listed, and append a linked type:change entry. If any verification GET does not match the stated expectation, stop and report back rather than proceeding."
-  },
-  "KL-2026-12-04-PA-9THDEC-ADLEVEL-CTR": {
-    "id": "KL-2026-12-04-PA-9THDEC-ADLEVEL-CTR",
+  "KL-2026-12-04-HEARTBEAT-DAILYCHECK": {
+    "id": "KL-2026-12-04-HEARTBEAT-DAILYCHECK",
     "date": "2026-12-04",
     "type": "observation",
-    "subject": "India | Whatsapp | 9th Dec 25 (6862975169176) - ad-level CTR split requested by campaign-strategist: dip is NOT concentrated in the newest ad - it runs opposite to the learning-window hypothesis",
-    "follow_up": "campaign-strategist: decide whether this established-ad-concentrated softening (Champagne Gold Corset, Meet the Cutout, Gun Metal all below the 1.0-1.2pct bar across both full days) warrants the creative-copywriter brief as planned, now that the data shows it is NOT a Barbie-Pink-refresh-2 learning-window artifact - both Barbie Pink ads are the set's strongest performers."
+    "subject": "Daily heartbeat (2026-12-04) - account clean (account_status ACTIVE, 0 disapprovals, 100% female/22-55-compliant/Instagram-dominant delivery); Media Library 0+0 unreviewed; India Whatsapp 9th Dec CTR-decline watch escalated per its own rule and resolved to a single-ad fair-chance pause (Champagne Gold Corset+Lehenga) sent for approval; Loomiere IG Engaged CTR/placement watch closed clean; new-ad watch continues on all 3 ads from 11-30; disk-space infra issue re-verified still broken, slightly improved not worsened",
+    "follow_up": "Awaiting Suraj approve/reject/hold on KL-2026-12-04-MB-CHAMPAGNEGOLD-PAUSEPLAN via Telegram. Continue each other named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Electric Blue Bandhani and KAFL018 Barbie Pink refresh 2 7-day fair-chance checks (~2026-12-06/07), Barbie Pink refresh 1 fair-chance spend-threshold crossing (currently Rs5,846 of Rs8,070), Add to Cart budget-weigh clean-window check (explicitly deferred to the next weekly review, not this heartbeat), or January-readiness budget hard checkpoint (2026-12-14). Disk-space issue needs direct Suraj action - re-verify df -h and instagram-collect-cron.log next cycle regardless of whether addressed, and treat any further worsening (not just continuation) as grounds for re-escalating again."
   }
 }
