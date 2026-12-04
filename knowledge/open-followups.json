@@ -405,11 +405,11 @@
     "subject": "Daily heartbeat (2026-12-03) - account clean (account_status ACTIVE, 0 disapprovals, 100% female/22-55-compliant delivery, within budget ceiling); Media Library 0+0 unreviewed; new-ad watch on 3 ads activated 11-30 resolved KEEP RUNNING across the board, one (Electric Blue Bandhani) flagged as a named early-warning watch for its 7-day mark; disk-space infra issue re-verified still broken and now measurably worse",
     "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Loomiere IG Engaged CTR/placement-lever recheck (2026-12-04/05), India Whatsapp 9th Dec CTR decline recheck (2026-12-04/05), Add to Cart budget-weigh clean-window check (2026-12-04), Electric Blue Bandhani 7-day fair-chance check (~2026-12-06/07), or January-readiness budget hard checkpoint (2026-12-14). Disk-space issue needs direct Suraj action before the next heartbeat, independent of any dated recheck - re-verify df -h and instagram-collect-cron.log next cycle regardless of whether it has been addressed, and treat a further worsening (not just continuation) as grounds for re-escalating again."
   },
-  "KL-2026-12-04-CS-NEWADWATCH-DAY4-5": {
-    "id": "KL-2026-12-04-CS-NEWADWATCH-DAY4-5",
+  "KL-2026-12-04-PA-9THDEC-ADLEVEL-CTR": {
+    "id": "KL-2026-12-04-PA-9THDEC-ADLEVEL-CTR",
     "date": "2026-12-04",
-    "type": "outcome",
-    "subject": "Three ads live since 2026-11-30, day 4-5 watch: KEEP RUNNING all three (none at the 7-day fair-chance minimum, no hard trigger); KAFL018 Barbie Pink refresh 2 upgraded to a named watch item alongside Electric Blue Bandhani for the 12-06/07 7-day check",
-    "follow_up": "At the 7-day fair-chance mark (~2026-12-06/07), review both Electric Blue Bandhani (0 conversions) and KAFL018 Barbie Pink refresh 2 (persistent ~2x cost/conv gap vs its closest sibling, refresh 1) by name against SS3f fair-chance pause criteria, alongside the ad-level CTR breakdown requested in KL-2026-12-04-CS-9THDEC-CTR-ESCALATE for the latter."
+    "type": "observation",
+    "subject": "India | Whatsapp | 9th Dec 25 (6862975169176) - ad-level CTR split requested by campaign-strategist: dip is NOT concentrated in the newest ad - it runs opposite to the learning-window hypothesis",
+    "follow_up": "campaign-strategist: decide whether this established-ad-concentrated softening (Champagne Gold Corset, Meet the Cutout, Gun Metal all below the 1.0-1.2pct bar across both full days) warrants the creative-copywriter brief as planned, now that the data shows it is NOT a Barbie-Pink-refresh-2 learning-window artifact - both Barbie Pink ads are the set's strongest performers."
   }
 }
