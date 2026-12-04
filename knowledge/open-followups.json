@@ -370,13 +370,6 @@
     "subject": "Staff DM-redirect WhatsApp-only-policy violation - 5th confirmed post-escalation recurrence",
     "follow_up": "Recommend surfacing to Suraj directly as a plain FYI again, noting this is now the 5th recurrence - repeated logging alone has not changed the behavior across 4 prior recurrences. Continue the standing watch next cycle for a 6th recurrence."
   },
-  "KL-2026-12-01-CS-9THDEC-CTRDECLINE-WATCH": {
-    "id": "KL-2026-12-01-CS-9THDEC-CTRDECLINE-WATCH",
-    "date": "2026-12-01",
-    "type": "decision",
-    "subject": "India | Whatsapp | 9th Dec 25 (6862975169176) - CTR decline 1.16pct to 0.61pct over 7 days (11-24 to 11-30), impressions jump to 11,767 on 11-30 - DISPOSITION: WATCH, no live change, not yet escalated",
-    "follow_up": "Re-check by about 2026-12-04/05 (3-4 days clear of the 11-30 new-ad launch noise): (a) fresh GET on adset 6862975169176 targeting to confirm excluded_custom_audiences is still intact and no new overlap has appeared; (b) CTR/impressions for 12-02 through 12-04 isolated from the 11-30 new-ad-launch day; (c) cost-per-serious-or-better/enquiry trend over that window vs the 50.0pct junk/3.4pct serious baseline logged today. If CTR has not recovered toward the 1.0-1.2pct-plus range by then and the overlap exclusion is confirmed intact, treat it as genuine adset-level softening needing a creative-mix look (not a targeting edit, since placements are already restricted) - escalate at that point rather than before."
-  },
   "KL-2026-12-02-CS-ADDTOCARTBUDGETWEIGH-HOLD": {
     "id": "KL-2026-12-02-CS-ADDTOCARTBUDGETWEIGH-HOLD",
     "date": "2026-12-02",
@@ -411,5 +404,12 @@
     "type": "observation",
     "subject": "Daily heartbeat (2026-12-03) - account clean (account_status ACTIVE, 0 disapprovals, 100% female/22-55-compliant delivery, within budget ceiling); Media Library 0+0 unreviewed; new-ad watch on 3 ads activated 11-30 resolved KEEP RUNNING across the board, one (Electric Blue Bandhani) flagged as a named early-warning watch for its 7-day mark; disk-space infra issue re-verified still broken and now measurably worse",
     "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Loomiere IG Engaged CTR/placement-lever recheck (2026-12-04/05), India Whatsapp 9th Dec CTR decline recheck (2026-12-04/05), Add to Cart budget-weigh clean-window check (2026-12-04), Electric Blue Bandhani 7-day fair-chance check (~2026-12-06/07), or January-readiness budget hard checkpoint (2026-12-14). Disk-space issue needs direct Suraj action before the next heartbeat, independent of any dated recheck - re-verify df -h and instagram-collect-cron.log next cycle regardless of whether it has been addressed, and treat a further worsening (not just continuation) as grounds for re-escalating again."
+  },
+  "KL-2026-12-04-CS-9THDEC-CTR-ESCALATE": {
+    "id": "KL-2026-12-04-CS-9THDEC-CTR-ESCALATE",
+    "date": "2026-12-04",
+    "type": "decision",
+    "subject": "India | Whatsapp | 9th Dec 25 (6862975169176) - CTR decline ESCALATED: both stated trigger conditions from KL-2026-12-01 now met - genuine adset-level softening suspected, requesting ad-level CTR split before any creative-copywriter brief",
+    "follow_up": "performance-analyst: pull ad-level CTR for all 5 ads in 6862975169176 (Champagne Gold Corset, Meet the Cutout, KAFL018 Barbie Pink refresh 1, Gun Metal, KAFL018 Barbie Pink refresh 2) over 12-02 to 12-04. If the dip is concentrated in Barbie Pink refresh 2 (still inside its own learning/fair-chance window, see KL-2026-12-04-CS-NEWADWATCH-DAY4-5), fold this into that ads 7-day review (~12-06/07) rather than a separate creative-copywriter brief. If the dip is spread across the 4 established ads too, brief creative-copywriter for a fresh WhatsApp-destination creative/angle for this adset (India bridal-appointment framing, visually distinct from the current Champagne Gold/Meet the Cutout/Gun Metal mix) to test alongside the existing lineup - route through media-buyer validation and Telegram approval before anything is built."
   }
 }
