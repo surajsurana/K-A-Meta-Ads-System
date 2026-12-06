@@ -397,5 +397,12 @@
     "type": "observation",
     "subject": "Day-7 fair-chance checkpoint for the three ads live since 2026-11-30 - two still too thin for a verdict, one now readable; separately Barbie Pink refresh 1 junk_pct trend reverses on a larger sample",
     "follow_up": "Continue the day-7+ watch: Bronze Muse and Electric Blue remain unreadable on quality until enquiry volume actually grows (0-2 enquiries after 7 days on live ads with real spend is itself worth noting to campaign-strategist as a delivery/volume question, separate from quality). Barbie Pink refresh 2 needs several more serious-or-better enquiries before its 16.7% rate (n=6) means anything. Re-check Barbie Pink refresh 1's 14-day junk_pct again in 2-3 days to confirm the reversal holds rather than bouncing back up."
+  },
+  "KL-2026-12-06-PA-HEARTBEAT-ANOMALYPULL": {
+    "id": "KL-2026-12-06-PA-HEARTBEAT-ANOMALYPULL",
+    "date": "2026-12-06",
+    "type": "observation",
+    "subject": "Daily heartbeat targeted anomaly pull (2026-12-06) - account clean across all 8 checks; new-ad watch day 6/7 all three still too early (no pause candidate); Barbie Pink refresh 1 fair-chance threshold still not crossed, junk_pct reversed/improved to 50.0% (below India normal)",
+    "follow_up": "Winners_report nightly cron (00:40 IST) should show all three new ads at days_active=7 tomorrow morning (2026-12-07) - that is the real fair-chance day-7 checkpoint; re-derive weak/verdict fresh then, do not assume todays day-6 fair chance not used still holds. Barbie Pink refresh 1 fair-chance spend threshold (Rs6,407 of Rs8,565) will likely cross within 1-2 days at current pace - recheck and re-derive weak/verdict fresh once crossed."
   }
 }
