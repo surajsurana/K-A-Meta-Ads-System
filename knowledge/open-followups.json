@@ -405,6 +405,13 @@
     "subject": "Two already-flagged test candidates both strengthened further this cycle: Red Fishcut Corset ad gained its first tracked order; the Payalia/Rafaey Frozen Blue combined signal (KL-2026-10-22-CS-LEADQUALITY-FROZENBLUE-SIGNAL) got cheaper and more serious-heavy, though both ad sets remain fully paused and the test was never built",
     "follow_up": "campaign-strategist to decide whether the still-unbuilt Frozen Blue/Payalia test candidate is now worth prioritizing given the stronger numbers; no action needed on Red Fishcut, which stays in its ad set at its own already-confirmed-healthy standing."
   },
+  "KL-2026-12-07-PA-PLACEMENTCHECK-FBSTATUSCOLLAPSE": {
+    "id": "KL-2026-12-07-PA-PLACEMENTCHECK-FBSTATUSCOLLAPSE",
+    "date": "2026-12-07",
+    "type": "observation",
+    "subject": "Weekly placement check vs KL-2026-10-21-PA-PLACEMENT-SPLIT baseline - Facebook and WhatsApp Status spend share collapsed to near-zero; Threads still shows 0% actual delivery despite the 2026-12-02 platform-intelligence flag",
+    "follow_up": "Re-check Threads delivery share again at the next monthly platform-intelligence review or whenever Threads spend first appears above a trace amount - no action needed until then."
+  },
   "KL-2026-12-07-PA-WEEKLYREVIEW-BROADADVWINNER": {
     "id": "KL-2026-12-07-PA-WEEKLYREVIEW-BROADADVWINNER",
     "date": "2026-12-07",
