@@ -391,6 +391,13 @@
     "subject": "First Love | Broad Advantage+ | India (52535906903180) - first clean winner verdict (all 5 winners-report tests pass) - PROPOSE +20% raise 1000->1200/day per SS3f, within existing ceiling headroom, no ceiling change needed",
     "follow_up": "media-buyer: validate and prepare the exact execution plan (ad set 52535906903180, 1000->1200/day, tag winner-raise) for Surajs single tap. Next raise on this ad set not eligible for 7 days per SS3f."
   },
+  "KL-2026-12-07-CS-FOLLOWTHROUGH-GAP-THREEBUILDS": {
+    "id": "KL-2026-12-07-CS-FOLLOWTHROUGH-GAP-THREEBUILDS",
+    "date": "2026-12-07",
+    "type": "decision",
+    "subject": "Three approved-but-unbuilt creative items flagged this cycle by performance-analyst - RE-ROUTE all three to media-buyer/creative-copywriter now rather than letting them age further: Profile Visits 2nd creative (approved 2026-11-23, 14 days outstanding), Interest Stack + Broad Advantage+ refreshes (approved 2026-12-02, 5 days outstanding)",
+    "follow_up": "creative-copywriter: brief Teal Halter Corset for Broad Advantage+ and Red Quilted Shawl-Collar Corset for Interest Stack (product-ID + Stitchflow cross-check per section 3d), plus the already-specified Profile Visits 2nd variant. media-buyer: build all three as PAUSED new ads in their existing ad sets, same daily_budget envelopes, for the standard build-review/Surajs-tap."
+  },
   "KL-2026-12-07-CS-FROZENBLUE-RETRIGGER-MET-REPROPOSE": {
     "id": "KL-2026-12-07-CS-FROZENBLUE-RETRIGGER-MET-REPROPOSE",
     "date": "2026-12-07",
