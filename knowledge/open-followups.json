@@ -404,5 +404,12 @@
     "type": "observation",
     "subject": "Two already-flagged test candidates both strengthened further this cycle: Red Fishcut Corset ad gained its first tracked order; the Payalia/Rafaey Frozen Blue combined signal (KL-2026-10-22-CS-LEADQUALITY-FROZENBLUE-SIGNAL) got cheaper and more serious-heavy, though both ad sets remain fully paused and the test was never built",
     "follow_up": "campaign-strategist to decide whether the still-unbuilt Frozen Blue/Payalia test candidate is now worth prioritizing given the stronger numbers; no action needed on Red Fishcut, which stays in its ad set at its own already-confirmed-healthy standing."
+  },
+  "KL-2026-12-07-ugc-tags": {
+    "id": "KL-2026-12-07-ugc-tags",
+    "date": "2026-12-07",
+    "type": "observation",
+    "subject": "Unattended weekly review (2026-12-07, window 2026-11-30 to 2026-12-06) - UGC tags sweep, real boundary was 2026-11-16 (not 11-09, earlier grep missed KL-2026-11-12/11-16 entries due to a JSON-spacing quirk) - 3-week backlog of ~24 new tagged items triaged, no previous sweep ran in that gap",
+    "follow_up": "Next sweep boundary: nothing newer than 18126768071003097 (makeup_by_jyoti_datta, 2026-12-06T08:10:24) found as of 2026-12-07. Worth checking why no weekly social-community-manager sweep ran between 2026-11-16 and 2026-12-07 - scheduling/dispatch gap outside this roles own scope to fix."
   }
 }
