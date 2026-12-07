@@ -384,6 +384,13 @@
     "subject": "Daily heartbeat (2026-12-06) - account clean (account_status ACTIVE, 0 disapprovals, 100% female/22-55-compliant/Instagram-dominant delivery, within budget ceiling); Media Library 0+0 unreviewed; new-ad watch on 3 ads from 11-30 all fair_chance.verdict=\"fair chance not used\" (too early, winners snapshot still shows days_active=6); Barbie Pink refresh 1 fair-chance threshold NOT crossed (74.8%); 9th Dec CTR dip resolved; disk-space/collector backlog both improved slightly, no re-escalation needed",
     "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: the real day-7 fair_chance.verdict close on the 3 new ads from 11-30 once tomorrows 00:40 IST winners snapshot rolls to days_active=7 (2026-12-07), Barbie Pink refresh 1 fair-chance spend-threshold crossing (currently Rs6,407 of Rs8,565, 1-2 days out at pace), the Bronze Muse/Deep Purple/Electric Blue Bandhani zero-24h-enquiry volume question if it persists another cycle, or the January-readiness budget hard checkpoint (2026-12-14). Disk-space: continue re-verifying df -h and instagram-collect-cron.log next cycle regardless of today's improvement; escalate again only on a further worsening beyond todays 453M/95%."
   },
+  "KL-2026-12-07-CS-HANDOFF": {
+    "id": "KL-2026-12-07-CS-HANDOFF",
+    "date": "2026-12-07",
+    "type": "observation",
+    "subject": "Handoff to campaign-strategist (unattended weekly review, 2026-12-07) - 10 UGC items + 6 own-content SKUs flagged for the five-way disposition call; nothing decided here",
+    "follow_up": "Awaiting campaign-strategist five-way disposition call on all items listed. This is a discovery/analysis-only run (per task scope) - no repost or ad-use plans were drafted or executed."
+  },
   "KL-2026-12-07-LQ-ADDTOCART-WEEKLYCHECK": {
     "id": "KL-2026-12-07-LQ-ADDTOCART-WEEKLYCHECK",
     "date": "2026-12-07",
@@ -432,19 +439,5 @@
     "type": "observation",
     "subject": "Unattended weekly review (2026-12-07) - comment sweep across all 23 own posts since the 2026-11-12 boundary (17 with new activity) found 40 unanswered routine price/availability comments, 1 ambiguous comment flagged individually, and confirmed the 2026-11-16 batch plan (3 comments) was never executed",
     "follow_up": "marketing-lead must re-GET each comment id + its replies edge immediately before executing (recurring staff-reply-race pattern on this account) and must get the batch shown to the user before executing per hard rule 3. The 2026-11-16 plan non-execution is worth a direct look - either the approval never reached marketing-lead or something blocked it; recommend checking why before assuming this weeks batch will execute cleanly either."
-  },
-  "KL-2026-12-07-own-content": {
-    "id": "KL-2026-12-07-own-content",
-    "date": "2026-12-07",
-    "type": "observation",
-    "subject": "Unattended weekly review (2026-12-07) - own-content ad-sourcing sweep, 16 new K&A posts since the 2026-11-15 boundary, most SKUs already confirmed/in-rotation via the Loomiere pipeline, 6 genuinely uncatalogued SKUs flagged as new ad candidates, 1 likely accidental duplicate post found",
-    "follow_up": "Next sweep boundary: nothing newer than 17962294941055952 (2026-12-05T17:48:41) found as of 2026-12-07. Worth flagging the accidental duplicate Reel pair (18414261871089418 / 18040025012890191) to whoever manages the account directly, separate from the ad-sourcing question - the low-engagement duplicate (18040025012890191) could be deleted if truly accidental, but thats a judgment call outside this roles scope to make unilaterally."
-  },
-  "KL-2026-12-07-ugc-tags": {
-    "id": "KL-2026-12-07-ugc-tags",
-    "date": "2026-12-07",
-    "type": "observation",
-    "subject": "Unattended weekly review (2026-12-07, window 2026-11-30 to 2026-12-06) - UGC tags sweep, real boundary was 2026-11-16 (not 11-09, earlier grep missed KL-2026-11-12/11-16 entries due to a JSON-spacing quirk) - 3-week backlog of ~24 new tagged items triaged, no previous sweep ran in that gap",
-    "follow_up": "Next sweep boundary: nothing newer than 18126768071003097 (makeup_by_jyoti_datta, 2026-12-06T08:10:24) found as of 2026-12-07. Worth checking why no weekly social-community-manager sweep ran between 2026-11-16 and 2026-12-07 - scheduling/dispatch gap outside this roles own scope to fix."
   }
 }
