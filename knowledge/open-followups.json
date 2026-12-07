@@ -216,13 +216,6 @@
     "subject": "30-day blended ROAS 32.1x (Oct6-Nov4 2026), down from the 39.55x baseline logged 2026-10-29; 90-day 36.4x essentially unchanged (36.24x prior); same 30 days last year approx 46.8x on Rs0.945L spend",
     "follow_up": "Next review: third 30-day reading needed before any ROAS-based cut consideration under SS3e two-reviews-in-a-row rule."
   },
-  "KL-2026-11-07-CS-COLDPROSPECTINGCANADA-WATCH": {
-    "id": "KL-2026-11-07-CS-COLDPROSPECTINGCANADA-WATCH",
-    "date": "2026-11-07",
-    "type": "decision",
-    "subject": "First Love | Cold Prospecting | Canada (52558954063980) Facebook share tripling - no fix yet, watch another cycle, the guardrail-16 channel-analysis-by-quality follow-through genuinely cannot be done yet on this ad set (sample too thin)",
-    "follow_up": "Re-check Cold Prospecting Canadas Facebook-tap enquiry count and junk/serious mix at the next weekly review, or sooner if spend keeps climbing; only consider an Instagram-only placement edit once there is actual quality data on the Facebook-tap rows to compare against Instagram-tap."
-  },
   "KL-2026-11-09-011429": {
     "id": "KL-2026-11-09-011429",
     "date": "2026-11-09",
@@ -397,5 +390,12 @@
     "type": "observation",
     "subject": "Add to Cart 90D | Whatsapp Consult Test ad set (52547119740980) - answering KL-2026-12-02-CS-ADDTOCARTBUDGETWEIGH-HOLD's explicit 2026-12-04+ follow-up: n has NOT grown past 56, because the ad set has remained ADSET_PAUSED the entire time, not because the audience read is stale",
     "follow_up": "campaign-strategist to decide this cycle whether a small-budget reactivation (e.g. Rs100-150/day) is worth testing now that the pre-5-Sep contamination window has long passed, given the strong label mix at the last-known n=56; next lead-quality read on this ad set should come only after any reactivation, since no further change is possible while it stays paused."
+  },
+  "KL-2026-12-07-LQ-COLDPROSPECTINGCANADA-FBCHECK": {
+    "id": "KL-2026-12-07-LQ-COLDPROSPECTINGCANADA-FBCHECK",
+    "date": "2026-12-07",
+    "type": "observation",
+    "subject": "First Love | Cold Prospecting | Canada ad set (52558954063980) - answering the standing KL-2026-11-07-CS-COLDPROSPECTINGCANADA-WATCH follow-up: still zero Facebook-tap enquiry rows a month later, n grew only 4 to 5",
+    "follow_up": "Continue watching at the next weekly review - re-run this same tap-source check once enquiry volume is meaningfully higher (ideally once a Facebook-tap row actually appears) before attempting any placement comparison or edit."
   }
 }
