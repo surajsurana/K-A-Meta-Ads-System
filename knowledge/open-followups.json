@@ -377,6 +377,13 @@
     "subject": "Daily heartbeat (2026-12-06) - account clean (account_status ACTIVE, 0 disapprovals, 100% female/22-55-compliant/Instagram-dominant delivery, within budget ceiling); Media Library 0+0 unreviewed; new-ad watch on 3 ads from 11-30 all fair_chance.verdict=\"fair chance not used\" (too early, winners snapshot still shows days_active=6); Barbie Pink refresh 1 fair-chance threshold NOT crossed (74.8%); 9th Dec CTR dip resolved; disk-space/collector backlog both improved slightly, no re-escalation needed",
     "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: the real day-7 fair_chance.verdict close on the 3 new ads from 11-30 once tomorrows 00:40 IST winners snapshot rolls to days_active=7 (2026-12-07), Barbie Pink refresh 1 fair-chance spend-threshold crossing (currently Rs6,407 of Rs8,565, 1-2 days out at pace), the Bronze Muse/Deep Purple/Electric Blue Bandhani zero-24h-enquiry volume question if it persists another cycle, or the January-readiness budget hard checkpoint (2026-12-14). Disk-space: continue re-verifying df -h and instagram-collect-cron.log next cycle regardless of today's improvement; escalate again only on a further worsening beyond todays 453M/95%."
   },
+  "KL-2026-12-07-CC-FROZENBLUE-KAFL017-TEST-BRIEF": {
+    "id": "KL-2026-12-07-CC-FROZENBLUE-KAFL017-TEST-BRIEF",
+    "date": "2026-12-07",
+    "type": "decision",
+    "subject": "First Love | Frozen Blue (KAFL017) Test | India - new ad-set build, execution-ready copy; product already confirmed (no new identification needed); flagging a real naming-collision risk between this test and the unrelated 'Payalia Frozen Blue' ad",
+    "follow_up": "media-buyer: build 'First Love | Frozen Blue (KAFL017) Test | India' as a new ad set (budget per campaign-strategist's Rs1,500/day proposal and ceiling approval), one ad reusing video_id 920856347751786 with the copy above; before build, re-verify live that video_id 920856347751786 is still ready/published and that KAFL017 is still is_active/in stock (neither re-confirmed this session, no Stitchflow access) - do not assume the 2026-10-30 figures still hold. No new creative-product-map.jsonl entry needed (already confirmed). Separately: correct any downstream framing that treats 'Payalia Frozen Blue' and this KAFL017 test as the same creative/product - they are not."
+  },
   "KL-2026-12-07-CC-INTERESTSTACK-REDQUILTED-BRIEF": {
     "id": "KL-2026-12-07-CC-INTERESTSTACK-REDQUILTED-BRIEF",
     "date": "2026-12-07",
