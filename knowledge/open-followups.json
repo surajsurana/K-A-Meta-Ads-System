@@ -356,13 +356,6 @@
     "subject": "Staff DM-redirect WhatsApp-only-policy violation - 5th confirmed post-escalation recurrence",
     "follow_up": "Recommend surfacing to Suraj directly as a plain FYI again, noting this is now the 5th recurrence - repeated logging alone has not changed the behavior across 4 prior recurrences. Continue the standing watch next cycle for a 6th recurrence."
   },
-  "KL-2026-12-02-CS-ADDTOCARTBUDGETWEIGH-HOLD": {
-    "id": "KL-2026-12-02-CS-ADDTOCARTBUDGETWEIGH-HOLD",
-    "date": "2026-12-02",
-    "type": "decision",
-    "subject": "Add to Cart 90-day retargeting WhatsApp consult ad set - HOLD on a budget increase this cycle; wait for the already pre-committed ~2026-12-04 clean-window check rather than act on figures that read as the same stale reading already assessed on 2026-10-22",
-    "follow_up": "Next weekly review on or after 2026-12-04: pull a fresh lead_quality_report.py read for ad set 52547119740980 (confirm n has actually grown past 56 and the 90-day Add to Cart audience pool is clean of pre-5-Sep contamination), then decide whether a reactivation at a small test budget (e.g. Rs100-150/day) is warranted given the strong label mix - subject to the standard four-part budget statement and ceiling check at that time."
-  },
   "KL-2026-12-02-CS-JANREADINESS-TOOEARLYWATCHITEM": {
     "id": "KL-2026-12-02-CS-JANREADINESS-TOOEARLYWATCHITEM",
     "date": "2026-12-02",
@@ -397,5 +390,12 @@
     "type": "observation",
     "subject": "Daily heartbeat (2026-12-06) - account clean (account_status ACTIVE, 0 disapprovals, 100% female/22-55-compliant/Instagram-dominant delivery, within budget ceiling); Media Library 0+0 unreviewed; new-ad watch on 3 ads from 11-30 all fair_chance.verdict=\"fair chance not used\" (too early, winners snapshot still shows days_active=6); Barbie Pink refresh 1 fair-chance threshold NOT crossed (74.8%); 9th Dec CTR dip resolved; disk-space/collector backlog both improved slightly, no re-escalation needed",
     "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: the real day-7 fair_chance.verdict close on the 3 new ads from 11-30 once tomorrows 00:40 IST winners snapshot rolls to days_active=7 (2026-12-07), Barbie Pink refresh 1 fair-chance spend-threshold crossing (currently Rs6,407 of Rs8,565, 1-2 days out at pace), the Bronze Muse/Deep Purple/Electric Blue Bandhani zero-24h-enquiry volume question if it persists another cycle, or the January-readiness budget hard checkpoint (2026-12-14). Disk-space: continue re-verifying df -h and instagram-collect-cron.log next cycle regardless of today's improvement; escalate again only on a further worsening beyond todays 453M/95%."
+  },
+  "KL-2026-12-07-LQ-ADDTOCART-WEEKLYCHECK": {
+    "id": "KL-2026-12-07-LQ-ADDTOCART-WEEKLYCHECK",
+    "date": "2026-12-07",
+    "type": "observation",
+    "subject": "Add to Cart 90D | Whatsapp Consult Test ad set (52547119740980) - answering KL-2026-12-02-CS-ADDTOCARTBUDGETWEIGH-HOLD's explicit 2026-12-04+ follow-up: n has NOT grown past 56, because the ad set has remained ADSET_PAUSED the entire time, not because the audience read is stale",
+    "follow_up": "campaign-strategist to decide this cycle whether a small-budget reactivation (e.g. Rs100-150/day) is worth testing now that the pre-5-Sep contamination window has long passed, given the strong label mix at the last-known n=56; next lead-quality read on this ad set should come only after any reactivation, since no further change is possible while it stays paused."
   }
 }
