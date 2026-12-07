@@ -363,13 +363,6 @@
     "subject": "Daily heartbeat (2026-12-03) - account clean (account_status ACTIVE, 0 disapprovals, 100% female/22-55-compliant delivery, within budget ceiling); Media Library 0+0 unreviewed; new-ad watch on 3 ads activated 11-30 resolved KEEP RUNNING across the board, one (Electric Blue Bandhani) flagged as a named early-warning watch for its 7-day mark; disk-space infra issue re-verified still broken and now measurably worse",
     "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Loomiere IG Engaged CTR/placement-lever recheck (2026-12-04/05), India Whatsapp 9th Dec CTR decline recheck (2026-12-04/05), Add to Cart budget-weigh clean-window check (2026-12-04), Electric Blue Bandhani 7-day fair-chance check (~2026-12-06/07), or January-readiness budget hard checkpoint (2026-12-14). Disk-space issue needs direct Suraj action before the next heartbeat, independent of any dated recheck - re-verify df -h and instagram-collect-cron.log next cycle regardless of whether it has been addressed, and treat a further worsening (not just continuation) as grounds for re-escalating again."
   },
-  "KL-2026-12-06-HEARTBEAT-DAILYCHECK": {
-    "id": "KL-2026-12-06-HEARTBEAT-DAILYCHECK",
-    "date": "2026-12-06",
-    "type": "observation",
-    "subject": "Daily heartbeat (2026-12-06) - account clean (account_status ACTIVE, 0 disapprovals, 100% female/22-55-compliant/Instagram-dominant delivery, within budget ceiling); Media Library 0+0 unreviewed; new-ad watch on 3 ads from 11-30 all fair_chance.verdict=\"fair chance not used\" (too early, winners snapshot still shows days_active=6); Barbie Pink refresh 1 fair-chance threshold NOT crossed (74.8%); 9th Dec CTR dip resolved; disk-space/collector backlog both improved slightly, no re-escalation needed",
-    "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: the real day-7 fair_chance.verdict close on the 3 new ads from 11-30 once tomorrows 00:40 IST winners snapshot rolls to days_active=7 (2026-12-07), Barbie Pink refresh 1 fair-chance spend-threshold crossing (currently Rs6,407 of Rs8,565, 1-2 days out at pace), the Bronze Muse/Deep Purple/Electric Blue Bandhani zero-24h-enquiry volume question if it persists another cycle, or the January-readiness budget hard checkpoint (2026-12-14). Disk-space: continue re-verifying df -h and instagram-collect-cron.log next cycle regardless of today's improvement; escalate again only on a further worsening beyond todays 453M/95%."
-  },
   "KL-2026-12-07-012503": {
     "id": "KL-2026-12-07-012503",
     "date": "2026-12-07",
@@ -398,19 +391,19 @@
     "subject": "16th May 26 | Awareness campaign - both ad sets already paused, propose fully pausing the empty campaign shell for account tidiness - no budget impact",
     "follow_up": "media-buyer: validate and prepare a trivial pause-campaign-object plan for 16th May 26 | Awareness, bundled with this cycles other execution plans."
   },
-  "KL-2026-12-07-CS-DAY7FAIRCHANCE-NEWADWATCH": {
-    "id": "KL-2026-12-07-CS-DAY7FAIRCHANCE-NEWADWATCH",
-    "date": "2026-12-07",
-    "type": "outcome",
-    "subject": "Day-7 fair-chance checkpoint (2026-12-07) for 3 ads built 2026-11-30, plus Barbie Pink Refresh 1 verdict-vs-spend-gate reconciliation - all four keep running, zero pause candidates",
-    "follow_up": "Re-check all three new ads in 2-3 days once they've accumulated more spend toward the Rs8,538 fair-chance gate (currently 2.4%/2.6%/10.9% of the way). Watch Barbie Pink Refresh 1's 7-day lead-quality window next cycle - if it stays at 0 serious while older serious enquiries age out of the 90-day window, cost_per_serious_90d will rise and weak could flip to true, which would then start its own chance_used clock (already long past 7 days active and past the spend gate at 78.4% and climbing)."
-  },
   "KL-2026-12-07-CS-GEODEMO-DISPOSITIONS": {
     "id": "KL-2026-12-07-CS-GEODEMO-DISPOSITIONS",
     "date": "2026-12-07",
     "type": "decision",
     "subject": "Geographic and demographic dispositions, weekly review 2026-12-07 - no new geo/demo change triggered; all MAINTAIN, two standing items reaffirmed with fresh numbers",
     "follow_up": "Re-check Langley/BC trigger (Cold Prospecting Canada/USA clearing the 10-serious-per-90d floor) at each weekly review; re-check DOB-coverage trend at the next monthly strategic review."
+  },
+  "KL-2026-12-07-HEARTBEAT-DAILYCHECK": {
+    "id": "KL-2026-12-07-HEARTBEAT-DAILYCHECK",
+    "date": "2026-12-07",
+    "type": "observation",
+    "subject": "Daily heartbeat (2026-12-07) - account clean (account_status ACTIVE, 0 disapprovals, 100% female/22-55-compliant/Instagram-dominant delivery, within budget ceiling at Rs5,626 of Rs6,500); Media Library 0+0 unreviewed; new-ad watch day-7 close on all 3 ads from 11-30 (Bronze Muse & Deep Purple Duo, Electric Blue Bandhani, 4th KAFL018 Barbie Pink) resolved KEEP RUNNING across the board (fair_chance.verdict = 'fair chance not used' on all three, too early for a real read); Barbie Pink Refresh 1's fair-chance spend gate (78.4% of threshold) vs its already-'ok' verdict sub-field reconciled by campaign-strategist as working-as-designed, also KEEP RUNNING; stalled-content sweep (4 needs_session UGC/own-content items still blocked on Suraj's product/SKU input) and rollback-window sweep (no type:change entries 2026-11-27 to 2026-12-02 carry stated rollback criteria) both unchanged from prior cycles; no active launch-budget window today so the new-launch-content check did not apply",
+    "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Bronze Muse & Deep Purple Duo / Electric Blue Bandhani's next enquiry-volume read (both still thin on real leads), Barbie Pink Refresh 1's literal fair-chance spend gate finally crossing (currently 78.4%, 1-2 days out), the two pending Telegram approvals from this morning's weekly review (ceiling raise KL-2026-12-07-012502, Frozen Blue build KL-2026-12-07-012503) if Suraj acts on them, or the January-readiness budget hard checkpoint (2026-12-14)."
   },
   "KL-2026-12-07-LQ-ADDTOCART-WEEKLYCHECK": {
     "id": "KL-2026-12-07-LQ-ADDTOCART-WEEKLYCHECK",
