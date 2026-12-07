@@ -405,6 +405,13 @@
     "subject": "Two already-flagged test candidates both strengthened further this cycle: Red Fishcut Corset ad gained its first tracked order; the Payalia/Rafaey Frozen Blue combined signal (KL-2026-10-22-CS-LEADQUALITY-FROZENBLUE-SIGNAL) got cheaper and more serious-heavy, though both ad sets remain fully paused and the test was never built",
     "follow_up": "campaign-strategist to decide whether the still-unbuilt Frozen Blue/Payalia test candidate is now worth prioritizing given the stronger numbers; no action needed on Red Fishcut, which stays in its ad set at its own already-confirmed-healthy standing."
   },
+  "KL-2026-12-07-own-content": {
+    "id": "KL-2026-12-07-own-content",
+    "date": "2026-12-07",
+    "type": "observation",
+    "subject": "Unattended weekly review (2026-12-07) - own-content ad-sourcing sweep, 16 new K&A posts since the 2026-11-15 boundary, most SKUs already confirmed/in-rotation via the Loomiere pipeline, 6 genuinely uncatalogued SKUs flagged as new ad candidates, 1 likely accidental duplicate post found",
+    "follow_up": "Next sweep boundary: nothing newer than 17962294941055952 (2026-12-05T17:48:41) found as of 2026-12-07. Worth flagging the accidental duplicate Reel pair (18414261871089418 / 18040025012890191) to whoever manages the account directly, separate from the ad-sourcing question - the low-engagement duplicate (18040025012890191) could be deleted if truly accidental, but thats a judgment call outside this roles scope to make unilaterally."
+  },
   "KL-2026-12-07-ugc-tags": {
     "id": "KL-2026-12-07-ugc-tags",
     "date": "2026-12-07",
