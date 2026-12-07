@@ -384,12 +384,12 @@
     "subject": "Daily heartbeat (2026-12-06) - account clean (account_status ACTIVE, 0 disapprovals, 100% female/22-55-compliant/Instagram-dominant delivery, within budget ceiling); Media Library 0+0 unreviewed; new-ad watch on 3 ads from 11-30 all fair_chance.verdict=\"fair chance not used\" (too early, winners snapshot still shows days_active=6); Barbie Pink refresh 1 fair-chance threshold NOT crossed (74.8%); 9th Dec CTR dip resolved; disk-space/collector backlog both improved slightly, no re-escalation needed",
     "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: the real day-7 fair_chance.verdict close on the 3 new ads from 11-30 once tomorrows 00:40 IST winners snapshot rolls to days_active=7 (2026-12-07), Barbie Pink refresh 1 fair-chance spend-threshold crossing (currently Rs6,407 of Rs8,565, 1-2 days out at pace), the Bronze Muse/Deep Purple/Electric Blue Bandhani zero-24h-enquiry volume question if it persists another cycle, or the January-readiness budget hard checkpoint (2026-12-14). Disk-space: continue re-verifying df -h and instagram-collect-cron.log next cycle regardless of today's improvement; escalate again only on a further worsening beyond todays 453M/95%."
   },
-  "KL-2026-12-07-CS-BROADADVPLUS-WINNERRAISE": {
-    "id": "KL-2026-12-07-CS-BROADADVPLUS-WINNERRAISE",
+  "KL-2026-12-07-CS-BUDGETCHECK": {
+    "id": "KL-2026-12-07-CS-BUDGETCHECK",
     "date": "2026-12-07",
     "type": "decision",
-    "subject": "First Love | Broad Advantage+ | India (52535906903180) - first clean winner verdict (all 5 winners-report tests pass) - PROPOSE +20% raise 1000->1200/day per SS3f, within existing ceiling headroom, no ceiling change needed",
-    "follow_up": "media-buyer: validate and prepare the exact execution plan (ad set 52535906903180, 1000->1200/day, tag winner-raise) for Surajs single tap. Next raise on this ad set not eligible for 7 days per SS3f."
+    "subject": "Portfolio budget allocation check, weekly review 2026-12-07 - current/proposed/resulting/within-ceiling, per section 3a guardrail 10, plus this cycles section 3e ceiling verdict",
+    "follow_up": "media-buyer independently re-verifies both the live committed total and the ceiling value fresh before preparing either execution plan, per standing hard rule 6."
   },
   "KL-2026-12-07-CS-CONTENT-DISPOSITIONS": {
     "id": "KL-2026-12-07-CS-CONTENT-DISPOSITIONS",
@@ -397,13 +397,6 @@
     "type": "decision",
     "subject": "Content routing for this cycles handoff (KL-2026-12-07-ugc-tags, KL-2026-12-07-own-content, KL-2026-12-07-comment-batch) - 10 UGC items, 7 own-content SKUs, 1 duplicate-post housekeeping note, comment backlog; this is an unattended headless run so the required visual/aesthetic read cannot happen this cycle - stated plainly, not guessed",
     "follow_up": "Next interactive session: pull frames (GET media-id with fields=thumbnail_url and the thumbnails edge, 2-3 frames each, not just the auto cover) for the 7 HOLD-pending-visual-review UGC items plus the NATASHA carousel-slide check, form an explicit brand-fit read against docs/brand-brief.md for each, and send each as a tappable type:decision with the direct Instagram permalink per the standing mechanism - prioritise @saniyashadadpuri (confirmed usable file) first."
-  },
-  "KL-2026-12-07-CS-FROZENBLUE-RETRIGGER-MET-REPROPOSE": {
-    "id": "KL-2026-12-07-CS-FROZENBLUE-RETRIGGER-MET-REPROPOSE",
-    "date": "2026-12-07",
-    "type": "decision",
-    "subject": "Frozen Blue (KAFL017) HOLD re-trigger condition MET this cycle (2nd consecutive 30-day ROAS increase, 14.78x->19.72x) - RE-PROPOSE the held 2026-10-30 test as a fresh ask, combined with the SS3e behind-target budget case; this is also this cycles answer to the standing SS3e ceiling question",
-    "follow_up": "Send as type:decision Telegram approval (ceiling change + new test, bundled as in the original 10-30 ask). On APPROVE: social-community-manager/creative-copywriter reconfirm footage and KAFL017 stock freshly (not assumed from 10-30); media-buyer independently re-verifies live totals and ceiling before the exact build+ceiling-change plan. Budget: propose Rs6,500 -> Rs7,350/day because December is ~11% behind target on both legs, account-wide cost per serious enquiry is healthy, and the 30-day ROAS gate opened for a 2nd consecutive review (30-day ROAS 19.72x, normal 31.12x)."
   },
   "KL-2026-12-07-CS-GEODEMO-DISPOSITIONS": {
     "id": "KL-2026-12-07-CS-GEODEMO-DISPOSITIONS",
