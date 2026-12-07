@@ -384,12 +384,12 @@
     "subject": "Daily heartbeat (2026-12-06) - account clean (account_status ACTIVE, 0 disapprovals, 100% female/22-55-compliant/Instagram-dominant delivery, within budget ceiling); Media Library 0+0 unreviewed; new-ad watch on 3 ads from 11-30 all fair_chance.verdict=\"fair chance not used\" (too early, winners snapshot still shows days_active=6); Barbie Pink refresh 1 fair-chance threshold NOT crossed (74.8%); 9th Dec CTR dip resolved; disk-space/collector backlog both improved slightly, no re-escalation needed",
     "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: the real day-7 fair_chance.verdict close on the 3 new ads from 11-30 once tomorrows 00:40 IST winners snapshot rolls to days_active=7 (2026-12-07), Barbie Pink refresh 1 fair-chance spend-threshold crossing (currently Rs6,407 of Rs8,565, 1-2 days out at pace), the Bronze Muse/Deep Purple/Electric Blue Bandhani zero-24h-enquiry volume question if it persists another cycle, or the January-readiness budget hard checkpoint (2026-12-14). Disk-space: continue re-verifying df -h and instagram-collect-cron.log next cycle regardless of today's improvement; escalate again only on a further worsening beyond todays 453M/95%."
   },
-  "KL-2026-12-07-CC-BROADADVPLUS-TEALHALTER-BRIEF": {
-    "id": "KL-2026-12-07-CC-BROADADVPLUS-TEALHALTER-BRIEF",
+  "KL-2026-12-07-CC-INTERESTSTACK-REDQUILTED-BRIEF": {
+    "id": "KL-2026-12-07-CC-INTERESTSTACK-REDQUILTED-BRIEF",
     "date": "2026-12-07",
     "type": "decision",
-    "subject": "First Love | Broad Advantage+ | India (52535906903180) creative refresh - execution-ready copy for Teal Halter Corset, per KL-2026-12-07-CS-FOLLOWTHROUGH-GAP-THREEBUILDS / KL-2026-12-07-CS-CONTENT-DISPOSITIONS",
-    "follow_up": "media-buyer: build as a new PAUSED ad in ad set 52535906903180 using the copy above once the Teal Halter Corset video/image is actually uploaded to the ad library and a real video_id exists; do not activate until an interactive creative-copywriter session completes the Shopify product lookup + Stitchflow cross-check (SS3d) and the creative-product-map.jsonl entry is written (status confirmed, or pending_telegram_confirmation if uncertain) - do not mark it confirmed on a name-based guess."
+    "subject": "First Love | Interest Stack | India (52535906794980) creative refresh - execution-ready copy for Red Quilted Shawl-Collar Corset, per KL-2026-12-07-CS-FOLLOWTHROUGH-GAP-THREEBUILDS / KL-2026-12-07-CS-CONTENT-DISPOSITIONS",
+    "follow_up": "media-buyer: build as a new PAUSED ad in ad set 52535906794980 using the copy above once the Red Quilted Shawl-Collar Corset video/image is uploaded to the ad library and a real video_id exists; do not activate until an interactive creative-copywriter session completes the Shopify product lookup + Stitchflow cross-check (SS3d) and the creative-product-map.jsonl entry is written - do not mark it confirmed on a name-based guess."
   },
   "KL-2026-12-07-CS-16THMAY-CLEANUP": {
     "id": "KL-2026-12-07-CS-16THMAY-CLEANUP",
