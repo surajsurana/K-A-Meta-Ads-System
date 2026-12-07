@@ -412,6 +412,13 @@
     "subject": "Portfolio budget allocation check, weekly review 2026-12-07 - current/proposed/resulting/within-ceiling, per section 3a guardrail 10, plus this cycles section 3e ceiling verdict",
     "follow_up": "media-buyer independently re-verifies both the live committed total and the ceiling value fresh before preparing either execution plan, per standing hard rule 6."
   },
+  "KL-2026-12-07-CS-FROZENBLUE-STOCKCONFIRM-PRODUCTCLARIFY": {
+    "id": "KL-2026-12-07-CS-FROZENBLUE-STOCKCONFIRM-PRODUCTCLARIFY",
+    "date": "2026-12-07",
+    "type": "decision",
+    "subject": "Frozen Blue (KAFL017) test pre-build check - stock CONFIRMED live (2 units, unchanged, sellable); correcting my own prior entrys phrasing - KAFL017 is NOT the same product as Payalia Frozen Blue, do not let the build plan cite Payalia numbers as KAFL017s own track record",
+    "follow_up": "media-buyer: build plan may proceed (stock confirmed, 2 units) - cite KAFL017s own numbers only, theme-level Payalia evidence stated separately and clearly labelled as such."
+  },
   "KL-2026-12-07-CS-GEODEMO-DISPOSITIONS": {
     "id": "KL-2026-12-07-CS-GEODEMO-DISPOSITIONS",
     "date": "2026-12-07",
