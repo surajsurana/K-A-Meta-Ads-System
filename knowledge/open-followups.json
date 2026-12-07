@@ -272,13 +272,6 @@
     "subject": "Daily heartbeat (2026-11-20) - account clean, no disapprovals/budget breach/gender-age-platform breach; Media Library 0+0 unreviewed; new-ad watch on Burgundy Scalloped Solo remains healthy (best cost/conversation in its ad set, WhatsApp-destination confirmed) with no new side-finding; stalled-content, catch-up, and rollback-window sweeps turn up nothing new",
     "follow_up": "No live action pending. Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: First-Love-over-Loomiere rollback check (2026-11-21), Red Fishcut Corset recheck window (2026-11-16 to 11-23, still open), Uttar Pradesh geo-exclusion rollback window close (2026-11-26), or Bottle Green Solo/Burgundy Scalloped exception window (2026-11-27)."
   },
-  "KL-2026-11-23-013455": {
-    "id": "KL-2026-11-23-013455",
-    "date": "2026-11-23",
-    "type": "decision",
-    "subject": "Profile Visits | India (52538161512180) 2nd creative - angle confirmed genuinely distinct, but HOLD: no real video asset identified for the brief, not buildable yet",
-    "follow_up": "social-community-manager/creative-copywriter: source or film a real atelier/embellishment-in-progress video clip (hands on fabric, zari/cutdana work, worktable) before this brief can be built - no such asset currently exists in the Media Library, Instagram feed, or Stories as checked this cycle. Once a real clip exists, the copy/CTA/angle work above is already validated and ready to build against it (VIEW_INSTAGRAM_PROFILE CTA, video_data format with no link_description field, new ad inside existing ad set 52538161512180, no budget change)."
-  },
   "KL-2026-11-23-CC-OWNCONTENT5-DEFERRED": {
     "id": "KL-2026-11-23-CC-OWNCONTENT5-DEFERRED",
     "date": "2026-11-23",
@@ -390,6 +383,13 @@
     "type": "decision",
     "subject": "First Love | Interest Stack | India (52535906794980) creative refresh - execution-ready copy for Red Quilted Shawl-Collar Corset, per KL-2026-12-07-CS-FOLLOWTHROUGH-GAP-THREEBUILDS / KL-2026-12-07-CS-CONTENT-DISPOSITIONS",
     "follow_up": "media-buyer: build as a new PAUSED ad in ad set 52535906794980 using the copy above once the Red Quilted Shawl-Collar Corset video/image is uploaded to the ad library and a real video_id exists; do not activate until an interactive creative-copywriter session completes the Shopify product lookup + Stitchflow cross-check (SS3d) and the creative-product-map.jsonl entry is written - do not mark it confirmed on a name-based guess."
+  },
+  "KL-2026-12-07-CC-PROFILEVISITS-2NDCREATIVE-RECONFIRM": {
+    "id": "KL-2026-12-07-CC-PROFILEVISITS-2NDCREATIVE-RECONFIRM",
+    "date": "2026-12-07",
+    "type": "decision",
+    "subject": "Profile Visits | India (52538161512180) 2nd creative - existing brief (KL-2026-11-23-CC-PROFILEVISITS-2NDCREATIVE-BRIEF) reconfirmed CURRENT, handed forward as-is; the real blocker (no atelier/process footage exists) is unchanged this cycle",
+    "follow_up": "Still blocked on social-community-manager/an interactive session sourcing or filming a real atelier/embellishment-in-progress video clip (hands on fabric, zari/cutdana work, worktable) - no such asset exists in the Media Library, Instagram feed, or Stories as of this cycle's sweep either. Once a real clip exists, the copy/CTA/angle above is already validated and ready to build against it (new PAUSED ad inside existing ad set 52538161512180, no budget change). Not ready for media-buyer to build this cycle - this is the one of the four items still genuinely stuck, and the blocker is a content-sourcing gap, not a copy gap."
   },
   "KL-2026-12-07-CS-16THMAY-CLEANUP": {
     "id": "KL-2026-12-07-CS-16THMAY-CLEANUP",
