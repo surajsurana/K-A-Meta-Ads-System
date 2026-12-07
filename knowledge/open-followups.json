@@ -356,13 +356,6 @@
     "subject": "Daily heartbeat (2026-12-02) - account clean (account_status ACTIVE, 0 disapprovals, 100% female delivery, within budget ceiling, no Threads exposure); Media Library 0+0 unreviewed but surfaced a serious, worsening infra finding (month-long permanent data loss from disk-space exhaustion); two reconciliation threads from this mornings earlier weekly review closed clean (Profile Visits MAINTAIN, Metallic Blue confirmed still paused); one record-correction (Loomiere IG Engaged placements) closed with no live change",
     "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Loomiere IG Engaged CTR/placement-lever recheck (2026-12-04/05), India Whatsapp 9th Dec CTR decline recheck (2026-12-04/05), Electric Blue Bandhani zero-conversation ad (give it another day or two before any fair-chance read), Add to Cart budget-weigh clean-window check (2026-12-04), or January-readiness budget hard checkpoint (2026-12-14). Disk-space issue needs direct Suraj action before the next heartbeat, independent of any dated recheck - re-verify df -h and instagram-collect-cron.log next cycle regardless of whether it has been addressed."
   },
-  "KL-2026-12-02-SELFAUDIT-FAIRCHANCEFIELD": {
-    "id": "KL-2026-12-02-SELFAUDIT-FAIRCHANCEFIELD",
-    "date": "2026-12-02",
-    "type": "decision",
-    "subject": "System self-audit finding: neither docs/architecture.md section 3f nor campaign-strategist.md ever states that a pause-candidate verdict lives in winners/latest.json's nested fair_chance.verdict field, not the top-level verdict field - already caused one real review cycle to under-report pause candidates as zero",
-    "follow_up": "Awaiting Suraj approval via Telegram (scripts/send-telegram-approval.sh) for the proposed fix: (1) docs/architecture.md section 3f, add after the Pausing: only after a fair chance sentence: \"In winners/latest.json, a pause-candidate verdict lives in each ad/ad set's own fair_chance.verdict sub-object, never the top-level verdict field (which only ever holds winner/promising/too early/no) - checking only the top-level field silently reports zero pause candidates even when real ones exist (confirmed live 2026-11-23, KL-2026-11-23-PA-WINNERS-PAUSECANDIDATES-FAIRCHANCE).\" (2) .claude/agents/campaign-strategist.md, in the Winners and fair-chance pauses section, after \"Propose a performance pause only for a pause candidate (fair chance used), a few per step.\" add: \"Read this from each ad/ad sets own fair_chance.verdict field in winners/latest.json, not the top-level verdict field - the top-level field never says pause candidate (architecture.md section 3f).\" Once approved, an interactive session applies the exact wording to both files."
-  },
   "KL-2026-12-03-HEARTBEAT-DAILYCHECK": {
     "id": "KL-2026-12-03-HEARTBEAT-DAILYCHECK",
     "date": "2026-12-03",
@@ -404,6 +397,13 @@
     "type": "decision",
     "subject": "16th May 26 | Awareness campaign - both ad sets already paused, propose fully pausing the empty campaign shell for account tidiness - no budget impact",
     "follow_up": "media-buyer: validate and prepare a trivial pause-campaign-object plan for 16th May 26 | Awareness, bundled with this cycles other execution plans."
+  },
+  "KL-2026-12-07-CS-DAY7FAIRCHANCE-NEWADWATCH": {
+    "id": "KL-2026-12-07-CS-DAY7FAIRCHANCE-NEWADWATCH",
+    "date": "2026-12-07",
+    "type": "outcome",
+    "subject": "Day-7 fair-chance checkpoint (2026-12-07) for 3 ads built 2026-11-30, plus Barbie Pink Refresh 1 verdict-vs-spend-gate reconciliation - all four keep running, zero pause candidates",
+    "follow_up": "Re-check all three new ads in 2-3 days once they've accumulated more spend toward the Rs8,538 fair-chance gate (currently 2.4%/2.6%/10.9% of the way). Watch Barbie Pink Refresh 1's 7-day lead-quality window next cycle - if it stays at 0 serious while older serious enquiries age out of the 90-day window, cost_per_serious_90d will rise and weak could flip to true, which would then start its own chance_used clock (already long past 7 days active and past the spend gate at 78.4% and climbing)."
   },
   "KL-2026-12-07-CS-GEODEMO-DISPOSITIONS": {
     "id": "KL-2026-12-07-CS-GEODEMO-DISPOSITIONS",
