@@ -391,6 +391,13 @@
     "subject": "First Love | Broad Advantage+ | India (52535906903180) - first clean winner verdict (all 5 winners-report tests pass) - PROPOSE +20% raise 1000->1200/day per SS3f, within existing ceiling headroom, no ceiling change needed",
     "follow_up": "media-buyer: validate and prepare the exact execution plan (ad set 52535906903180, 1000->1200/day, tag winner-raise) for Surajs single tap. Next raise on this ad set not eligible for 7 days per SS3f."
   },
+  "KL-2026-12-07-CS-FROZENBLUE-RETRIGGER-MET-REPROPOSE": {
+    "id": "KL-2026-12-07-CS-FROZENBLUE-RETRIGGER-MET-REPROPOSE",
+    "date": "2026-12-07",
+    "type": "decision",
+    "subject": "Frozen Blue (KAFL017) HOLD re-trigger condition MET this cycle (2nd consecutive 30-day ROAS increase, 14.78x->19.72x) - RE-PROPOSE the held 2026-10-30 test as a fresh ask, combined with the SS3e behind-target budget case; this is also this cycles answer to the standing SS3e ceiling question",
+    "follow_up": "Send as type:decision Telegram approval (ceiling change + new test, bundled as in the original 10-30 ask). On APPROVE: social-community-manager/creative-copywriter reconfirm footage and KAFL017 stock freshly (not assumed from 10-30); media-buyer independently re-verifies live totals and ceiling before the exact build+ceiling-change plan. Budget: propose Rs6,500 -> Rs7,350/day because December is ~11% behind target on both legs, account-wide cost per serious enquiry is healthy, and the 30-day ROAS gate opened for a 2nd consecutive review (30-day ROAS 19.72x, normal 31.12x)."
+  },
   "KL-2026-12-07-CS-HANDOFF": {
     "id": "KL-2026-12-07-CS-HANDOFF",
     "date": "2026-12-07",
@@ -412,26 +419,12 @@
     "subject": "First Love | Cold Prospecting | Canada ad set (52558954063980) - answering the standing KL-2026-11-07-CS-COLDPROSPECTINGCANADA-WATCH follow-up: still zero Facebook-tap enquiry rows a month later, n grew only 4 to 5",
     "follow_up": "Continue watching at the next weekly review - re-run this same tap-source check once enquiry volume is meaningfully higher (ideally once a Facebook-tap row actually appears) before attempting any placement comparison or edit."
   },
-  "KL-2026-12-07-LQ-REDFISHCUT-FROZENBLUE-STRENGTHENING": {
-    "id": "KL-2026-12-07-LQ-REDFISHCUT-FROZENBLUE-STRENGTHENING",
-    "date": "2026-12-07",
-    "type": "observation",
-    "subject": "Two already-flagged test candidates both strengthened further this cycle: Red Fishcut Corset ad gained its first tracked order; the Payalia/Rafaey Frozen Blue combined signal (KL-2026-10-22-CS-LEADQUALITY-FROZENBLUE-SIGNAL) got cheaper and more serious-heavy, though both ad sets remain fully paused and the test was never built",
-    "follow_up": "campaign-strategist to decide whether the still-unbuilt Frozen Blue/Payalia test candidate is now worth prioritizing given the stronger numbers; no action needed on Red Fishcut, which stays in its ad set at its own already-confirmed-healthy standing."
-  },
   "KL-2026-12-07-PA-PLACEMENTCHECK-FBSTATUSCOLLAPSE": {
     "id": "KL-2026-12-07-PA-PLACEMENTCHECK-FBSTATUSCOLLAPSE",
     "date": "2026-12-07",
     "type": "observation",
     "subject": "Weekly placement check vs KL-2026-10-21-PA-PLACEMENT-SPLIT baseline - Facebook and WhatsApp Status spend share collapsed to near-zero; Threads still shows 0% actual delivery despite the 2026-12-02 platform-intelligence flag",
     "follow_up": "Re-check Threads delivery share again at the next monthly platform-intelligence review or whenever Threads spend first appears above a trace amount - no action needed until then."
-  },
-  "KL-2026-12-07-PA-ROAS-SALESFORECAST-2026-12": {
-    "id": "KL-2026-12-07-PA-ROAS-SALESFORECAST-2026-12",
-    "date": "2026-12-07",
-    "type": "observation",
-    "subject": "Weekly review 2026-12-07 - 30-day blended ROAS 2nd consecutive increase (19.72x), gap to 90d narrowing; December MTD and forecast vs Rs64L/64-order target",
-    "follow_up": "Next weekly review: re-read 30-day ROAS (watching for a 3rd consecutive increase, which would materially strengthen the case against the standing budget HOLD) and refresh December MTD once more of the month's order_date lag has cleared."
   },
   "KL-2026-12-07-PA-WEEKLYREVIEW-BROADADVWINNER": {
     "id": "KL-2026-12-07-PA-WEEKLYREVIEW-BROADADVWINNER",
