@@ -412,6 +412,13 @@
     "subject": "Weekly placement check vs KL-2026-10-21-PA-PLACEMENT-SPLIT baseline - Facebook and WhatsApp Status spend share collapsed to near-zero; Threads still shows 0% actual delivery despite the 2026-12-02 platform-intelligence flag",
     "follow_up": "Re-check Threads delivery share again at the next monthly platform-intelligence review or whenever Threads spend first appears above a trace amount - no action needed until then."
   },
+  "KL-2026-12-07-PA-ROAS-SALESFORECAST-2026-12": {
+    "id": "KL-2026-12-07-PA-ROAS-SALESFORECAST-2026-12",
+    "date": "2026-12-07",
+    "type": "observation",
+    "subject": "Weekly review 2026-12-07 - 30-day blended ROAS 2nd consecutive increase (19.72x), gap to 90d narrowing; December MTD and forecast vs Rs64L/64-order target",
+    "follow_up": "Next weekly review: re-read 30-day ROAS (watching for a 3rd consecutive increase, which would materially strengthen the case against the standing budget HOLD) and refresh December MTD once more of the month's order_date lag has cleared."
+  },
   "KL-2026-12-07-PA-WEEKLYREVIEW-BROADADVWINNER": {
     "id": "KL-2026-12-07-PA-WEEKLYREVIEW-BROADADVWINNER",
     "date": "2026-12-07",
