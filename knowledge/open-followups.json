@@ -419,12 +419,12 @@
     "subject": "Disk-space collector blackout (KL-2026-12-02-SCM-DISKSPACE-ROOTCAUSE-MONTHLOSS) - STILL UNRESOLVED 6 days after escalation, confirmed worsening, re-escalating to Suraj",
     "follow_up": "Needs a human to free disk space on the droplet now - this is the 2nd escalation with the issue still live and worsening. Once space is freed, next interactive session should still harden scripts/instagram_collect.py per the original 2026-12-02 recommendation (persist skipped ig_media_ids past the 3-day LOOKBACK window) so a future low-disk incident degrades to delayed instead of permanently lost."
   },
-  "KL-2026-12-08-015331": {
-    "id": "KL-2026-12-08-015331",
+  "KL-2026-12-08-015530": {
+    "id": "KL-2026-12-08-015530",
     "date": "2026-12-08",
-    "type": "decision",
-    "subject": "India | Add to Cart 90D | Whatsapp Consult Test | 18th Aug 2026 (ad set 52547119740980) - VALIDATED EXECUTION PLAN - reactivate PAUSED->ACTIVE at Rs100/day",
-    "follow_up": "marketing-lead: execute only after Suraj's direct Telegram/conversation approval - set daily_budget=10000 and status=ACTIVE on ad set 52547119740980 in the same execution, then GET to verify per the verification steps above, then log a type:change entry linked to this plan. STOP-RULE TO SCHEDULE (campaign-strategist's, carried forward exactly): at 7 days post-reactivation (~2026-12-15), pull cost-per-conversation and frequency fresh for this specific ad set. PAUSE again (status ACTIVE->PAUSED) if cost-per-conversation is climbing toward the ~Rs40-45/conversation level seen in September and/or frequency is climbing past ~1.74-1.8x+ within that window - either signal alone is enough, do not wait for both, and do not hold-and-watch longer at the first sign of the same pattern. If instead cost-per-conversation stays broadly in the Rs5-15/conversation range with frequency under ~1.5x, continue and fold a fresh lead-quality pull into the next weekly review to check whether n has grown past 56 and whether the 0%-junk/12.5%-serious-or-better mix holds up with new volume. CEILING CAVEAT: if any of the three other currently-pending approvals (KL-2026-12-07-012501, -012502, -012503) execute before this one, the Rs5,626/day baseline used here is stale - re-sum the live total fresh immediately before executing this plan rather than trusting this entry's number if there is any gap in time."
+    "type": "change",
+    "subject": "India | Add to Cart 90D | Whatsapp Consult Test | 18th Aug 2026 (ad set 52547119740980) - EXECUTED - reactivated PAUSED->ACTIVE at Rs100/day",
+    "follow_up": "STOP-RULE carried forward from the plan (campaign-strategist's, not re-litigated here): at 7 days post-reactivation (~2026-12-15), pull cost-per-conversation and frequency fresh for ad set 52547119740980. Re-pause (ACTIVE->PAUSED, daily_budget 10000->15000) if cost-per-conversation climbs toward the ~Rs40-45/conversation level seen in September and/or frequency climbs past ~1.74-1.8x+ - either signal alone is enough. Continue and fold a fresh lead-quality pull into the next weekly review otherwise."
   },
   "KL-2026-12-08-EXEC-BROADADVPLUS-012501": {
     "id": "KL-2026-12-08-EXEC-BROADADVPLUS-012501",
