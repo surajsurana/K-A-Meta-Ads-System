@@ -398,13 +398,6 @@
     "subject": "Daily heartbeat (2026-12-07) - account clean (account_status ACTIVE, 0 disapprovals, 100% female/22-55-compliant/Instagram-dominant delivery, within budget ceiling at Rs5,626 of Rs6,500); Media Library 0+0 unreviewed; new-ad watch day-7 close on all 3 ads from 11-30 (Bronze Muse & Deep Purple Duo, Electric Blue Bandhani, 4th KAFL018 Barbie Pink) resolved KEEP RUNNING across the board (fair_chance.verdict = 'fair chance not used' on all three, too early for a real read); Barbie Pink Refresh 1's fair-chance spend gate (78.4% of threshold) vs its already-'ok' verdict sub-field reconciled by campaign-strategist as working-as-designed, also KEEP RUNNING; stalled-content sweep (4 needs_session UGC/own-content items still blocked on Suraj's product/SKU input) and rollback-window sweep (no type:change entries 2026-11-27 to 2026-12-02 carry stated rollback criteria) both unchanged from prior cycles; no active launch-budget window today so the new-launch-content check did not apply",
     "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Bronze Muse & Deep Purple Duo / Electric Blue Bandhani's next enquiry-volume read (both still thin on real leads), Barbie Pink Refresh 1's literal fair-chance spend gate finally crossing (currently 78.4%, 1-2 days out), the two pending Telegram approvals from this morning's weekly review (ceiling raise KL-2026-12-07-012502, Frozen Blue build KL-2026-12-07-012503) if Suraj acts on them, or the January-readiness budget hard checkpoint (2026-12-14)."
   },
-  "KL-2026-12-07-LQ-ADDTOCART-WEEKLYCHECK": {
-    "id": "KL-2026-12-07-LQ-ADDTOCART-WEEKLYCHECK",
-    "date": "2026-12-07",
-    "type": "observation",
-    "subject": "Add to Cart 90D | Whatsapp Consult Test ad set (52547119740980) - answering KL-2026-12-02-CS-ADDTOCARTBUDGETWEIGH-HOLD's explicit 2026-12-04+ follow-up: n has NOT grown past 56, because the ad set has remained ADSET_PAUSED the entire time, not because the audience read is stale",
-    "follow_up": "campaign-strategist to decide this cycle whether a small-budget reactivation (e.g. Rs100-150/day) is worth testing now that the pre-5-Sep contamination window has long passed, given the strong label mix at the last-known n=56; next lead-quality read on this ad set should come only after any reactivation, since no further change is possible while it stays paused."
-  },
   "KL-2026-12-07-LQ-COLDPROSPECTINGCANADA-FBCHECK": {
     "id": "KL-2026-12-07-LQ-COLDPROSPECTINGCANADA-FBCHECK",
     "date": "2026-12-07",
@@ -432,5 +425,12 @@
     "type": "observation",
     "subject": "Disk-space collector blackout (KL-2026-12-02-SCM-DISKSPACE-ROOTCAUSE-MONTHLOSS) - STILL UNRESOLVED 6 days after escalation, confirmed worsening, re-escalating to Suraj",
     "follow_up": "Needs a human to free disk space on the droplet now - this is the 2nd escalation with the issue still live and worsening. Once space is freed, next interactive session should still harden scripts/instagram_collect.py per the original 2026-12-02 recommendation (persist skipped ig_media_ids past the 3-day LOOKBACK window) so a future low-disk incident degrades to delayed instead of permanently lost."
+  },
+  "KL-2026-12-08-CS-ADDTOCART-REACTIVATE-DECISION": {
+    "id": "KL-2026-12-08-CS-ADDTOCART-REACTIVATE-DECISION",
+    "date": "2026-12-08",
+    "type": "decision",
+    "subject": "Add to Cart 90D | Whatsapp Consult Test ad set (52547119740980) - REACTIVATE at Rs100/day for observation, ending the 2026-09-07 pause and the 2026-12-02 HOLD now that the premise for waiting has resolved",
+    "follow_up": "media-buyer: validate a build/reactivation execution plan for ad set 52547119740980 - status PAUSED->ACTIVE, daily_budget set to 10000 minor units (Rs100/day), no other field changes. Independently re-verify current live account total and ceiling fit at build time per hard rule 6, specifically checking whether the two other pending proposals (ceiling raise KL-2026-12-07-012502, Frozen Blue build KL-2026-12-07-012503) have been approved/executed in the interim, since that changes the composite total this addition lands on top of. Needs Suraj's direct Telegram approval before execution, same as any live change - not auto-applied. On approval and execution: schedule a 7-day stop-rule check (cost-per-conversation and frequency) per the stop-rule stated above, and fold a fresh lead-quality pull into the next weekly review regardless of the 7-day outcome."
   }
 }
