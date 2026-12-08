@@ -433,11 +433,11 @@
     "subject": "EXECUTED KL-2026-12-07-012501: raised First Love | Broad Advantage+ | India (ad set 52535906903180) daily_budget Rs1,000->Rs1,200/day",
     "follow_up": "Day-7 (by 2026-12-14) and day-11 (by 2026-12-18) rollback checks per plan's thresholds: revert 120000->100000 if frequency sustains above ~2.0x for 4+ consecutive days, or cost-per-messaging-conversation rises >30% sustained for 4+ consecutive days vs the pre-raise 14-day average, or lead-quality-analyst's next read shows junk rate/cost-per-serious-enquiry materially worse than this cycle's pass level (41.5% junk, Rs1,386/serious)."
   },
-  "KL-2026-12-08-MARKETINGLEAD-FROZENBLUE-ADFAIL": {
-    "id": "KL-2026-12-08-MARKETINGLEAD-FROZENBLUE-ADFAIL",
+  "KL-2026-12-08-MB-FROZENBLUE-ADFIX-THUMBNAIL": {
+    "id": "KL-2026-12-08-MB-FROZENBLUE-ADFIX-THUMBNAIL",
     "date": "2026-12-08",
-    "type": "observation",
-    "subject": "Meta REJECTED ad creation for First Love | Frozen Blue (KAFL017) Test | India - missing video thumbnail field",
-    "follow_up": "media-buyer: produce a corrected ad-creation spec for ad set 52574501984980 (already built PAUSED, untouched) - supply a thumbnail (image_hash via /920856347751786/thumbnails or image_url) in video_data per Meta's error_subcode 1443226, independently re-verify budget ceiling headroom is still Rs24/day before re-proposing, keep every other field identical to KL-2026-12-07-012503's creative spec. marketing-lead will send the corrected plan for Suraj's approval in the same session."
+    "type": "decision",
+    "subject": "First Love | Frozen Blue (KAFL017) Test | India - CORRECTED AD-BUILD PLAN (adds required video thumbnail) - supersedes the failed ad-creation step of KL-2026-12-07-012503",
+    "follow_up": "marketing-lead: execute only after Suraj's direct Telegram approval of THIS corrected plan (KL-2026-12-08-MB-FROZENBLUE-ADFIX-THUMBNAIL), not a re-approval of the original 012503 - re-GET /920856347751786/thumbnails fresh immediately before the ad POST (do not reuse the uri captured during diagnosis), build the ad PAUSED inside already-built ad set 52574501984980, run the full verify sequence, activate if all checks pass, append the product-map line, then schedule the 2-week (~2026-12-21) stop-rule check exactly as KL-2026-12-07-012503's own follow_up specified."
   }
 }
