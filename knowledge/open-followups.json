@@ -432,5 +432,12 @@
     "type": "decision",
     "subject": "India | Add to Cart 90D | Whatsapp Consult Test | 18th Aug 2026 (ad set 52547119740980) - VALIDATED EXECUTION PLAN - reactivate PAUSED->ACTIVE at Rs100/day",
     "follow_up": "marketing-lead: execute only after Suraj's direct Telegram/conversation approval - set daily_budget=10000 and status=ACTIVE on ad set 52547119740980 in the same execution, then GET to verify per the verification steps above, then log a type:change entry linked to this plan. STOP-RULE TO SCHEDULE (campaign-strategist's, carried forward exactly): at 7 days post-reactivation (~2026-12-15), pull cost-per-conversation and frequency fresh for this specific ad set. PAUSE again (status ACTIVE->PAUSED) if cost-per-conversation is climbing toward the ~Rs40-45/conversation level seen in September and/or frequency is climbing past ~1.74-1.8x+ within that window - either signal alone is enough, do not wait for both, and do not hold-and-watch longer at the first sign of the same pattern. If instead cost-per-conversation stays broadly in the Rs5-15/conversation range with frequency under ~1.5x, continue and fold a fresh lead-quality pull into the next weekly review to check whether n has grown past 56 and whether the 0%-junk/12.5%-serious-or-better mix holds up with new volume. CEILING CAVEAT: if any of the three other currently-pending approvals (KL-2026-12-07-012501, -012502, -012503) execute before this one, the Rs5,626/day baseline used here is stale - re-sum the live total fresh immediately before executing this plan rather than trusting this entry's number if there is any gap in time."
+  },
+  "KL-2026-12-08-EXEC-BROADADVPLUS-012501": {
+    "id": "KL-2026-12-08-EXEC-BROADADVPLUS-012501",
+    "date": "2026-12-08",
+    "type": "change",
+    "subject": "EXECUTED KL-2026-12-07-012501: raised First Love | Broad Advantage+ | India (ad set 52535906903180) daily_budget Rs1,000->Rs1,200/day",
+    "follow_up": "Day-7 (by 2026-12-14) and day-11 (by 2026-12-18) rollback checks per plan's thresholds: revert 120000->100000 if frequency sustains above ~2.0x for 4+ consecutive days, or cost-per-messaging-conversation rises >30% sustained for 4+ consecutive days vs the pre-raise 14-day average, or lead-quality-analyst's next read shows junk rate/cost-per-serious-enquiry materially worse than this cycle's pass level (41.5% junk, Rs1,386/serious)."
   }
 }
