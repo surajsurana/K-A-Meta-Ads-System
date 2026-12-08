@@ -412,12 +412,12 @@
     "subject": "Disk-space collector blackout (KL-2026-12-02-SCM-DISKSPACE-ROOTCAUSE-MONTHLOSS) - STILL UNRESOLVED 6 days after escalation, confirmed worsening, re-escalating to Suraj",
     "follow_up": "Needs a human to free disk space on the droplet now - this is the 2nd escalation with the issue still live and worsening. Once space is freed, next interactive session should still harden scripts/instagram_collect.py per the original 2026-12-02 recommendation (persist skipped ig_media_ids past the 3-day LOOKBACK window) so a future low-disk incident degrades to delayed instead of permanently lost."
   },
-  "KL-2026-12-08-033907": {
-    "id": "KL-2026-12-08-033907",
+  "KL-2026-12-08-051213": {
+    "id": "KL-2026-12-08-051213",
     "date": "2026-12-08",
-    "type": "decision",
-    "subject": "First Love | Frozen Blue (KAFL017) Test | India (ad set 52574501984980) - COMBINED CORRECTED PLAN: thumbnail-inclusive ad creative + Rs1,400/day ceiling-fit budget - second corrected attempt after the first execution stopped on a ceiling overage",
-    "follow_up": "marketing-lead: execute only after Suraj's direct Telegram approval of THIS combined plan (KL-2026-12-08-033907), not a re-approval of either prior entry. Immediately before any write: fresh-GET the ad set (confirm still daily_budget=150000, PAUSED) and fresh-GET the account-wide active total (do not assume Rs5,926.00/day still holds). Execute STEP 0 (budget 140000) -> STEP 2 (build ad PAUSED with a freshly re-fetched thumbnail uri, never reusing any uri captured in this entry or any prior one) -> STEP 3 (full verify sequence, including the live generatepreviews rehearsal and a final fresh ceiling re-sum) -> STEP 4 (activate ad set and ad only if every STEP 3 check passes) -> STEP 5 (append the product-map line). If any STEP 3 check fails, leave both PAUSED and report exactly what failed - do not activate, do not improvise a further budget change. On successful activation, schedule the 2-week (~2026-12-21) stop-rule check exactly as carried forward above. On REJECT/HOLD: no Meta changes; re-surface at next weekly review."
+    "type": "observation",
+    "subject": "KL-2026-12-08-033907",
+    "follow_up": "re-check 2026-12-14: if plan KL-2026-12-08-033907 is still not approved/rejected (no later type:override or type:change linked to it), resend via scripts/send-telegram-approval.sh at that week's review and list it under the digest's Hold items section"
   },
   "KL-2026-12-08-092439-MB-FROZENBLUE-GOLIVE-1000": {
     "id": "KL-2026-12-08-092439-MB-FROZENBLUE-GOLIVE-1000",
