@@ -79,3 +79,6 @@ You access Meta directly via `Bash` + `curl`, same pattern as the other agents: 
 ## Meta API usage (added 2026-10-28, guardrail 17)
 
 Before any heavy Meta pull (breakdowns, many objects, long ranges), run `python3 scripts/meta_api_usage.py` on the droplet (from the Mac: `ssh kmetaads@168.144.66.161 'cd ~/ka-meta-ads/repo && python3 scripts/meta_api_usage.py'`). At 50% or more, defer anything not urgent and say so; at 75% or more, make no Meta call except an approved execution. Pull efficiently: one call with breakdowns and a date range, `level=ad` instead of per-ad loops, no per-day loops, no polling, and reuse what this run already pulled.
+
+
+**Send validated plans straight away (Suraj, 2026-12-08).** Interactive sessions too: as soon as media-buyer has a validated plan, send it with `scripts/send-telegram-approval.sh` (from the droplet). Don't ask Suraj whether to send; the tap is his approval. Check the exit code and that `telegram_approvals_state.json` records it.
