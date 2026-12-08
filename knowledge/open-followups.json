@@ -419,19 +419,19 @@
     "subject": "First Love | Frozen Blue (KAFL017) Test | India (ad set 52574501984980) - COMBINED CORRECTED PLAN: thumbnail-inclusive ad creative + Rs1,400/day ceiling-fit budget - second corrected attempt after the first execution stopped on a ceiling overage",
     "follow_up": "marketing-lead: execute only after Suraj's direct Telegram approval of THIS combined plan (KL-2026-12-08-033907), not a re-approval of either prior entry. Immediately before any write: fresh-GET the ad set (confirm still daily_budget=150000, PAUSED) and fresh-GET the account-wide active total (do not assume Rs5,926.00/day still holds). Execute STEP 0 (budget 140000) -> STEP 2 (build ad PAUSED with a freshly re-fetched thumbnail uri, never reusing any uri captured in this entry or any prior one) -> STEP 3 (full verify sequence, including the live generatepreviews rehearsal and a final fresh ceiling re-sum) -> STEP 4 (activate ad set and ad only if every STEP 3 check passes) -> STEP 5 (append the product-map line). If any STEP 3 check fails, leave both PAUSED and report exactly what failed - do not activate, do not improvise a further budget change. On successful activation, schedule the 2-week (~2026-12-21) stop-rule check exactly as carried forward above. On REJECT/HOLD: no Meta changes; re-surface at next weekly review."
   },
-  "KL-2026-12-08-085622": {
-    "id": "KL-2026-12-08-085622",
-    "date": "2026-12-08",
-    "type": "decision",
-    "subject": "First Love | Interest Stack | India (52535906794980) - additive creative-refresh ad 'A Corset With a Shawl Collar, in Red' (Red Quilted Shawl-Collar Corset, IG carousel 18081708989726134) - build PAUSED, check, switch ACTIVE in one run; Three Expressions (52535907844980) stays live and untouched",
-    "follow_up": "marketing-lead: send the Telegram approval (must state 'image carousel, no video exists of this piece'); on tap execute steps 0-6 verbatim and append the linked type:change entry. Heartbeat: day-4 (2026-12-12) and day-7 review against rollback criteria."
-  },
   "KL-2026-12-08-092439-MB-FROZENBLUE-GOLIVE-1000": {
     "id": "KL-2026-12-08-092439-MB-FROZENBLUE-GOLIVE-1000",
     "date": "2026-12-08",
     "type": "decision",
     "subject": "First Love | Frozen Blue (KAFL017) Test | India - SINGLE-TAP GO-LIVE PLAN at Rs1,000/day: budget 150000->100000, build ad with image_hash thumbnail, verify, activate ad set + ad in one run",
     "follow_up": "marketing-lead: execute only after Suraj's direct Telegram approval of THIS plan id; run STEP 0-4 exactly; append product-map line and a type:change entry; schedule the 2-week stop-rule check ~2026-12-22."
+  },
+  "KL-2026-12-08-092859": {
+    "id": "KL-2026-12-08-092859",
+    "date": "2026-12-08",
+    "type": "decision",
+    "subject": "First Love | Interest Stack | India (52535906794980) - additive creative-refresh ad 'A Corset With a Shawl Collar, in Red' (Red Quilted Shawl-Collar Corset, IG carousel 18081708989726134) - build PAUSED, check, switch ACTIVE in one run; Three Expressions (52535907844980) stays live and untouched",
+    "follow_up": "marketing-lead: send the Telegram approval (must state 'image carousel, no video exists of this piece'); on tap execute steps 0-6 verbatim and append the linked type:change entry. Heartbeat: day-4 (2026-12-12) and day-7 review against rollback criteria."
   },
   "KL-2026-12-08-EXEC-BROADADVPLUS-012501": {
     "id": "KL-2026-12-08-EXEC-BROADADVPLUS-012501",
