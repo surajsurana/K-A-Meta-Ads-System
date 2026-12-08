@@ -363,13 +363,6 @@
     "subject": "Daily heartbeat (2026-12-03) - account clean (account_status ACTIVE, 0 disapprovals, 100% female/22-55-compliant delivery, within budget ceiling); Media Library 0+0 unreviewed; new-ad watch on 3 ads activated 11-30 resolved KEEP RUNNING across the board, one (Electric Blue Bandhani) flagged as a named early-warning watch for its 7-day mark; disk-space infra issue re-verified still broken and now measurably worse",
     "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Loomiere IG Engaged CTR/placement-lever recheck (2026-12-04/05), India Whatsapp 9th Dec CTR decline recheck (2026-12-04/05), Add to Cart budget-weigh clean-window check (2026-12-04), Electric Blue Bandhani 7-day fair-chance check (~2026-12-06/07), or January-readiness budget hard checkpoint (2026-12-14). Disk-space issue needs direct Suraj action before the next heartbeat, independent of any dated recheck - re-verify df -h and instagram-collect-cron.log next cycle regardless of whether it has been addressed, and treat a further worsening (not just continuation) as grounds for re-escalating again."
   },
-  "KL-2026-12-07-CC-INTERESTSTACK-REDQUILTED-BRIEF": {
-    "id": "KL-2026-12-07-CC-INTERESTSTACK-REDQUILTED-BRIEF",
-    "date": "2026-12-07",
-    "type": "decision",
-    "subject": "First Love | Interest Stack | India (52535906794980) creative refresh - execution-ready copy for Red Quilted Shawl-Collar Corset, per KL-2026-12-07-CS-FOLLOWTHROUGH-GAP-THREEBUILDS / KL-2026-12-07-CS-CONTENT-DISPOSITIONS",
-    "follow_up": "media-buyer: build as a new PAUSED ad in ad set 52535906794980 using the copy above once the Red Quilted Shawl-Collar Corset video/image is uploaded to the ad library and a real video_id exists; do not activate until an interactive creative-copywriter session completes the Shopify product lookup + Stitchflow cross-check (SS3d) and the creative-product-map.jsonl entry is written - do not mark it confirmed on a name-based guess."
-  },
   "KL-2026-12-07-CC-PROFILEVISITS-2NDCREATIVE-RECONFIRM": {
     "id": "KL-2026-12-07-CC-PROFILEVISITS-2NDCREATIVE-RECONFIRM",
     "date": "2026-12-07",
@@ -425,6 +418,13 @@
     "type": "change",
     "subject": "India | Add to Cart 90D | Whatsapp Consult Test | 18th Aug 2026 (ad set 52547119740980) - EXECUTED - reactivated PAUSED->ACTIVE at Rs100/day",
     "follow_up": "STOP-RULE carried forward from the plan (campaign-strategist's, not re-litigated here): at 7 days post-reactivation (~2026-12-15), pull cost-per-conversation and frequency fresh for ad set 52547119740980. Re-pause (ACTIVE->PAUSED, daily_budget 10000->15000) if cost-per-conversation climbs toward the ~Rs40-45/conversation level seen in September and/or frequency climbs past ~1.74-1.8x+ - either signal alone is enough. Continue and fold a fresh lead-quality pull into the next weekly review otherwise."
+  },
+  "KL-2026-12-08-085622": {
+    "id": "KL-2026-12-08-085622",
+    "date": "2026-12-08",
+    "type": "decision",
+    "subject": "First Love | Interest Stack | India (52535906794980) - additive creative-refresh ad 'A Corset With a Shawl Collar, in Red' (Red Quilted Shawl-Collar Corset, IG carousel 18081708989726134) - build PAUSED, check, switch ACTIVE in one run; Three Expressions (52535907844980) stays live and untouched",
+    "follow_up": "marketing-lead: send the Telegram approval (must state 'image carousel, no video exists of this piece'); on tap execute steps 0-6 verbatim and append the linked type:change entry. Heartbeat: day-4 (2026-12-12) and day-7 review against rollback criteria."
   },
   "KL-2026-12-08-EXEC-BROADADVPLUS-012501": {
     "id": "KL-2026-12-08-EXEC-BROADADVPLUS-012501",
