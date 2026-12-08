@@ -419,18 +419,18 @@
     "subject": "KL-2026-12-08-033907",
     "follow_up": "re-check 2026-12-14: if plan KL-2026-12-08-033907 is still not approved/rejected (no later type:override or type:change linked to it), resend via scripts/send-telegram-approval.sh at that week's review and list it under the digest's Hold items section"
   },
-  "KL-2026-12-08-092439-MB-FROZENBLUE-GOLIVE-1000": {
-    "id": "KL-2026-12-08-092439-MB-FROZENBLUE-GOLIVE-1000",
-    "date": "2026-12-08",
-    "type": "decision",
-    "subject": "First Love | Frozen Blue (KAFL017) Test | India - SINGLE-TAP GO-LIVE PLAN at Rs1,000/day: budget 150000->100000, build ad with image_hash thumbnail, verify, activate ad set + ad in one run",
-    "follow_up": "marketing-lead: execute only after Suraj's direct Telegram approval of THIS plan id; run STEP 0-4 exactly; append product-map line and a type:change entry; schedule the 2-week stop-rule check ~2026-12-22."
-  },
   "KL-2026-12-08-EXEC-BROADADVPLUS-012501": {
     "id": "KL-2026-12-08-EXEC-BROADADVPLUS-012501",
     "date": "2026-12-08",
     "type": "change",
     "subject": "EXECUTED KL-2026-12-07-012501: raised First Love | Broad Advantage+ | India (ad set 52535906903180) daily_budget Rs1,000->Rs1,200/day",
     "follow_up": "Day-7 (by 2026-12-14) and day-11 (by 2026-12-18) rollback checks per plan's thresholds: revert 120000->100000 if frequency sustains above ~2.0x for 4+ consecutive days, or cost-per-messaging-conversation rises >30% sustained for 4+ consecutive days vs the pre-raise 14-day average, or lead-quality-analyst's next read shows junk rate/cost-per-serious-enquiry materially worse than this cycle's pass level (41.5% junk, Rs1,386/serious)."
+  },
+  "KL-2026-12-08-FROZENBLUE-GOLIVE-EXEC": {
+    "id": "KL-2026-12-08-FROZENBLUE-GOLIVE-EXEC",
+    "date": "2026-12-08",
+    "type": "change",
+    "subject": "First Love | Frozen Blue (KAFL017) Test | India (ad set 52574501984980) - EXECUTED - built ad, lowered budget Rs1,500->Rs1,000/day, switched ad set + ad ACTIVE",
+    "follow_up": "ROLLBACK/STOP-RULE carried forward from the plan: at the 2-week mark (~2026-12-22) compare cost per messaging conversation, junk % and serious-or-better % against the India Broad Advantage+/account baseline; pause (ACTIVE->PAUSED) if materially worse with no improving trend, or immediately if KAFL017 sells out or Meta disapproves the ad or delivery shows >5% to men."
   }
 }
