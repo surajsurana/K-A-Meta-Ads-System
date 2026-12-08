@@ -105,7 +105,7 @@ Mostly enforced by instructions in each agent's definition, not by technical san
 
 ## 3a. Budget Policy (added 2026-08-19)
 
-**Current total Meta Ads daily budget ceiling: ₹6,500/day, effective 2026-08-19, set by Suraj.** This is a configurable policy value, not a fixed constant — it may change; campaign-strategist and media-buyer must read this line fresh each time rather than caching the figure.
+**Current total Meta Ads daily budget ceiling: ₹7,350/day, effective 2026-12-08, set by Suraj (supersedes ₹6,500/day effective 2026-08-19).** This is a configurable policy value, not a fixed constant — it may change; campaign-strategist and media-buyer must read this line fresh each time rather than caching the figure.
 
 **Temporary ceiling: ₹7,500/day from 2026-10-27 to 2026-11-10 (Loomière launch, KL-2026-10-27-154919, approved by Suraj 2026-10-27); back to ₹6,500 on 2026-11-11 unless Suraj approves otherwise.** A temporary ceiling always has this one-line shape (`Temporary ceiling: ₹X/day from YYYY-MM-DD to YYYY-MM-DD`) so the dashboard can read it; remove the line once it ends.
 
