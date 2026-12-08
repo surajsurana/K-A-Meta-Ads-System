@@ -107,7 +107,7 @@ else
   # anything that skipped it) - the old truncated-technical-summary
   # approach, worse but still functional, so an older plan can still be
   # sent rather than blocking on a missing field.
-  SUMMARY_SNIPPET="$(printf '%s' "$PLAN_LINE" | jq -r '.summary' | head -c 500)"
+  SUMMARY_SNIPPET="$(printf '%s' "$PLAN_LINE" | jq -r '(.summary // "")[0:500]')"
   CAPTION="🔔 K&A Meta Ads — plan awaiting your approval
 (no plain-English summary was written for this one - showing the raw technical plan instead)
 
