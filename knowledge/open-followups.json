@@ -412,13 +412,6 @@
     "subject": "Disk-space collector blackout (KL-2026-12-02-SCM-DISKSPACE-ROOTCAUSE-MONTHLOSS) - STILL UNRESOLVED 6 days after escalation, confirmed worsening, re-escalating to Suraj",
     "follow_up": "Needs a human to free disk space on the droplet now - this is the 2nd escalation with the issue still live and worsening. Once space is freed, next interactive session should still harden scripts/instagram_collect.py per the original 2026-12-02 recommendation (persist skipped ig_media_ids past the 3-day LOOKBACK window) so a future low-disk incident degrades to delayed instead of permanently lost."
   },
-  "KL-2026-12-08-015530": {
-    "id": "KL-2026-12-08-015530",
-    "date": "2026-12-08",
-    "type": "change",
-    "subject": "India | Add to Cart 90D | Whatsapp Consult Test | 18th Aug 2026 (ad set 52547119740980) - EXECUTED - reactivated PAUSED->ACTIVE at Rs100/day",
-    "follow_up": "STOP-RULE carried forward from the plan (campaign-strategist's, not re-litigated here): at 7 days post-reactivation (~2026-12-15), pull cost-per-conversation and frequency fresh for ad set 52547119740980. Re-pause (ACTIVE->PAUSED, daily_budget 10000->15000) if cost-per-conversation climbs toward the ~Rs40-45/conversation level seen in September and/or frequency climbs past ~1.74-1.8x+ - either signal alone is enough. Continue and fold a fresh lead-quality pull into the next weekly review otherwise."
-  },
   "KL-2026-12-08-085622": {
     "id": "KL-2026-12-08-085622",
     "date": "2026-12-08",
@@ -426,18 +419,18 @@
     "subject": "First Love | Interest Stack | India (52535906794980) - additive creative-refresh ad 'A Corset With a Shawl Collar, in Red' (Red Quilted Shawl-Collar Corset, IG carousel 18081708989726134) - build PAUSED, check, switch ACTIVE in one run; Three Expressions (52535907844980) stays live and untouched",
     "follow_up": "marketing-lead: send the Telegram approval (must state 'image carousel, no video exists of this piece'); on tap execute steps 0-6 verbatim and append the linked type:change entry. Heartbeat: day-4 (2026-12-12) and day-7 review against rollback criteria."
   },
+  "KL-2026-12-08-CS-FROZENBLUE-CEILINGFIT": {
+    "id": "KL-2026-12-08-CS-FROZENBLUE-CEILINGFIT",
+    "date": "2026-12-08",
+    "type": "decision",
+    "subject": "First Love | Frozen Blue (KAFL017) Test | India (ad set 52574501984980) - CEILING-FIT CORRECTION: trim committed budget Rs1,500/day -> Rs1,400/day to close a Rs76/day ceiling overage caused by a separate same-day reactivation",
+    "follow_up": "media-buyer: prepare the corrected execution plan for ad set 52574501984980 ('First Love | Frozen Blue (KAFL017) Test | India') with exactly one change from KL-2026-12-08-MB-FROZENBLUE-ADFIX-THUMBNAIL - the ad set's own daily_budget changes from 150000 (Rs1,500/day) to 140000 (Rs1,400/day); nothing else about that plan's ad-creative fix (the image_url thumbnail addition), targeting, or rollback criteria changes. Before preparing the plan: (1) GET the ad set fresh and PATCH/confirm daily_budget=140000 is the build target (it may still show 150000 from the prior failed-execution build attempt - update it as part of this corrected plan, not a separate step); (2) re-sum the live account-wide committed daily-budget total fresh via GET (do not reuse this entry's Rs5,926/day figure as current truth - time has passed) and re-run the full four-part disclosure with whatever the fresh total actually is; (3) if the fresh total plus Rs1,400/day is still over the then-current ceiling for any reason (e.g. another ad set was reactivated or raised since this entry), hold and report back rather than assuming Rs1,400/day is still sufficient; (4) state the Rs1,500->Rs1,400/day trim plainly in the telegram_summary, e.g. 'budget trimmed by Rs100/day from the originally approved Rs1,500 to fit within today's Rs7,350/day ceiling after an unrelated ad set was reactivated earlier today' so Suraj sees it when he taps approve; (5) everything else from KL-2026-12-08-MB-FROZENBLUE-ADFIX-THUMBNAIL carries forward unchanged - the guardrail-3 build/verify/activate sequence, the fresh-thumbnail-refetch-at-execution-time requirement, the 2-week (~2026-12-21) stop-rule check, and the product-map append step. This requires Suraj's direct Telegram approval of the new corrected plan before any Meta write, same as every prior step in this chain - no Meta write has been made and none should be made from this entry alone."
+  },
   "KL-2026-12-08-EXEC-BROADADVPLUS-012501": {
     "id": "KL-2026-12-08-EXEC-BROADADVPLUS-012501",
     "date": "2026-12-08",
     "type": "change",
     "subject": "EXECUTED KL-2026-12-07-012501: raised First Love | Broad Advantage+ | India (ad set 52535906903180) daily_budget Rs1,000->Rs1,200/day",
     "follow_up": "Day-7 (by 2026-12-14) and day-11 (by 2026-12-18) rollback checks per plan's thresholds: revert 120000->100000 if frequency sustains above ~2.0x for 4+ consecutive days, or cost-per-messaging-conversation rises >30% sustained for 4+ consecutive days vs the pre-raise 14-day average, or lead-quality-analyst's next read shows junk rate/cost-per-serious-enquiry materially worse than this cycle's pass level (41.5% junk, Rs1,386/serious)."
-  },
-  "KL-2026-12-08-MB-FROZENBLUE-ADFIX-THUMBNAIL": {
-    "id": "KL-2026-12-08-MB-FROZENBLUE-ADFIX-THUMBNAIL",
-    "date": "2026-12-08",
-    "type": "decision",
-    "subject": "First Love | Frozen Blue (KAFL017) Test | India - CORRECTED AD-BUILD PLAN (adds required video thumbnail) - supersedes the failed ad-creation step of KL-2026-12-07-012503",
-    "follow_up": "marketing-lead: execute only after Suraj's direct Telegram approval of THIS corrected plan (KL-2026-12-08-MB-FROZENBLUE-ADFIX-THUMBNAIL), not a re-approval of the original 012503 - re-GET /920856347751786/thumbnails fresh immediately before the ad POST (do not reuse the uri captured during diagnosis), build the ad PAUSED inside already-built ad set 52574501984980, run the full verify sequence, activate if all checks pass, append the product-map line, then schedule the 2-week (~2026-12-21) stop-rule check exactly as KL-2026-12-07-012503's own follow_up specified."
   }
 }
