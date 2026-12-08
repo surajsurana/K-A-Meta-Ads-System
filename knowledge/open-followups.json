@@ -363,13 +363,6 @@
     "subject": "Daily heartbeat (2026-12-03) - account clean (account_status ACTIVE, 0 disapprovals, 100% female/22-55-compliant delivery, within budget ceiling); Media Library 0+0 unreviewed; new-ad watch on 3 ads activated 11-30 resolved KEEP RUNNING across the board, one (Electric Blue Bandhani) flagged as a named early-warning watch for its 7-day mark; disk-space infra issue re-verified still broken and now measurably worse",
     "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Loomiere IG Engaged CTR/placement-lever recheck (2026-12-04/05), India Whatsapp 9th Dec CTR decline recheck (2026-12-04/05), Add to Cart budget-weigh clean-window check (2026-12-04), Electric Blue Bandhani 7-day fair-chance check (~2026-12-06/07), or January-readiness budget hard checkpoint (2026-12-14). Disk-space issue needs direct Suraj action before the next heartbeat, independent of any dated recheck - re-verify df -h and instagram-collect-cron.log next cycle regardless of whether it has been addressed, and treat a further worsening (not just continuation) as grounds for re-escalating again."
   },
-  "KL-2026-12-07-012503": {
-    "id": "KL-2026-12-07-012503",
-    "date": "2026-12-07",
-    "type": "decision",
-    "subject": "First Love | Frozen Blue (KAFL017) Test | India - VALIDATED BUILD PLAN - new ad set, Rs1,500/day, build PAUSED then activate same execution per guardrail 3",
-    "follow_up": "marketing-lead: execute only after Suraj's direct Telegram approval, AND only activate (step 4) if plan KL-2026-12-07-012502 (ceiling raise) is also approved - otherwise build and verify PAUSED only, and report the hold back rather than activating. On APPROVE+ceiling-approved: build adset+ad PAUSED, run the full verify sequence, activate, append the product-map line, then schedule the 2-week (~2026-12-21) stop-rule check. On REJECT/HOLD: no Meta changes; re-surface at next weekly review."
-  },
   "KL-2026-12-07-CC-INTERESTSTACK-REDQUILTED-BRIEF": {
     "id": "KL-2026-12-07-CC-INTERESTSTACK-REDQUILTED-BRIEF",
     "date": "2026-12-07",
@@ -439,5 +432,12 @@
     "type": "change",
     "subject": "EXECUTED KL-2026-12-07-012501: raised First Love | Broad Advantage+ | India (ad set 52535906903180) daily_budget Rs1,000->Rs1,200/day",
     "follow_up": "Day-7 (by 2026-12-14) and day-11 (by 2026-12-18) rollback checks per plan's thresholds: revert 120000->100000 if frequency sustains above ~2.0x for 4+ consecutive days, or cost-per-messaging-conversation rises >30% sustained for 4+ consecutive days vs the pre-raise 14-day average, or lead-quality-analyst's next read shows junk rate/cost-per-serious-enquiry materially worse than this cycle's pass level (41.5% junk, Rs1,386/serious)."
+  },
+  "KL-2026-12-08-MARKETINGLEAD-FROZENBLUE-ADFAIL": {
+    "id": "KL-2026-12-08-MARKETINGLEAD-FROZENBLUE-ADFAIL",
+    "date": "2026-12-08",
+    "type": "observation",
+    "subject": "Meta REJECTED ad creation for First Love | Frozen Blue (KAFL017) Test | India - missing video thumbnail field",
+    "follow_up": "media-buyer: produce a corrected ad-creation spec for ad set 52574501984980 (already built PAUSED, untouched) - supply a thumbnail (image_hash via /920856347751786/thumbnails or image_url) in video_data per Meta's error_subcode 1443226, independently re-verify budget ceiling headroom is still Rs24/day before re-proposing, keep every other field identical to KL-2026-12-07-012503's creative spec. marketing-lead will send the corrected plan for Suraj's approval in the same session."
   }
 }
