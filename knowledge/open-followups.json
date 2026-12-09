@@ -433,6 +433,13 @@
     "subject": "Disk-space collector blackout (KL-2026-12-02-SCM-DISKSPACE-ROOTCAUSE-MONTHLOSS, re-escalated KL-2026-12-08-015010) - RESOLVED, someone freed space on 2026-12-08",
     "follow_up": "Still worth doing, not urgent: harden scripts/instagram_collect.py per the original 2026-12-02 recommendation (persist skipped ig_media_ids past the 3-day LOOKBACK window) so a future low-disk incident degrades to delayed instead of permanently lost. No further daily re-verification needed now that the collector has shown one clean run - revert to checking only if a future Media Library sweep finds low-disk skips again."
   },
+  "KL-2026-12-09-CS-FROZENBLUE-NEWADWATCH-KEEP": {
+    "id": "KL-2026-12-09-CS-FROZENBLUE-NEWADWATCH-KEEP",
+    "date": "2026-12-09",
+    "type": "outcome",
+    "subject": "First Love | Frozen Blue (KAFL017) Test | India (ad set 52574501984980) - day-1 new-ad watch - KEEP RUNNING, no pause",
+    "follow_up": "Next real checkpoint is the already-scheduled 2-week stop-rule (~2026-12-21, per KL-2026-12-08-033907/KL-2026-12-07-012503): pull cost per messaging conversation, junk%, serious-or-better% vs. the India Broad Advantage+ baseline, and separately the fair_chance gate will first become reachable at ~2026-12-15 (7 days active) if the account wants an earlier read than the 2-week stop-rule - do not pause before either checkpoint on day-count alone."
+  },
   "KL-2026-12-09-WEEKLYSELFCHECK-SELFCHECKMONTHLYCOLLISION": {
     "id": "KL-2026-12-09-WEEKLYSELFCHECK-SELFCHECKMONTHLYCOLLISION",
     "date": "2026-12-09",
