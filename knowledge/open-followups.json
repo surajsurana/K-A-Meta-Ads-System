@@ -433,6 +433,13 @@
     "subject": "Disk-space collector blackout (KL-2026-12-02-SCM-DISKSPACE-ROOTCAUSE-MONTHLOSS, re-escalated KL-2026-12-08-015010) - RESOLVED, someone freed space on 2026-12-08",
     "follow_up": "Still worth doing, not urgent: harden scripts/instagram_collect.py per the original 2026-12-02 recommendation (persist skipped ig_media_ids past the 3-day LOOKBACK window) so a future low-disk incident degrades to delayed instead of permanently lost. No further daily re-verification needed now that the collector has shown one clean run - revert to checking only if a future Media Library sweep finds low-disk skips again."
   },
+  "KL-2026-12-09-CS-ADDTOCART-GENDERAGE-FIX-DECISION": {
+    "id": "KL-2026-12-09-CS-ADDTOCART-GENDERAGE-FIX-DECISION",
+    "date": "2026-12-09",
+    "type": "decision",
+    "subject": "India | Add to Cart 90D | Whatsapp Consult Test | 18th Aug 2026 (ad set 52547119740980) - FIX gender/age drift now (advantage_audience 1->0, age_max 65->55, age_min 18->22); HOLD placement/Facebook call pending more data",
+    "follow_up": "media-buyer: prepare a validated execution plan for ad set 52547119740980 with exactly two changes in one edit - (1) targeting_automation.advantage_audience 1 -> 0, (2) age_min 18 -> 22 AND age_max 65 -> 55. No placement/publisher_platforms change in this edit (held, see reasoning above). State plainly in the plan that this is a targeting edit and restarts Meta's learning on this ad set (guardrail 3/15), so the already-scheduled 7-day stop-rule check from the 2026-12-08 reactivation (~2026-12-15, cost-per-conversation/frequency escalation watch per KL-2026-12-08-015331's rollback criteria) should be read as measuring performance from THIS fix forward, not from the original reactivation date - the window effectively restarts here. Fresh-GET the ad set immediately before writing to confirm no further drift since today's heartbeat pull, independently re-verify the budget-ceiling fit (this edit has no budget component, but state the four-part disclosure anyway per standing practice), then route to Suraj's Telegram approval before any write. PLACEMENT watch (not part of this edit): performance-analyst/campaign-strategist to re-check Facebook vs Instagram spend/quality split on this ad set in 3-4 days (same cadence as other gradual-fix steps), by which point it should also have a few more days of conversation volume; revisit the Instagram-only question then with real evidence rather than now."
+  },
   "KL-2026-12-09-CS-FROZENBLUE-NEWADWATCH-KEEP": {
     "id": "KL-2026-12-09-CS-FROZENBLUE-NEWADWATCH-KEEP",
     "date": "2026-12-09",
