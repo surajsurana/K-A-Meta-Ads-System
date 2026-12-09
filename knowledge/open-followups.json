@@ -433,12 +433,12 @@
     "subject": "Disk-space collector blackout (KL-2026-12-02-SCM-DISKSPACE-ROOTCAUSE-MONTHLOSS, re-escalated KL-2026-12-08-015010) - RESOLVED, someone freed space on 2026-12-08",
     "follow_up": "Still worth doing, not urgent: harden scripts/instagram_collect.py per the original 2026-12-02 recommendation (persist skipped ig_media_ids past the 3-day LOOKBACK window) so a future low-disk incident degrades to delayed instead of permanently lost. No further daily re-verification needed now that the collector has shown one clean run - revert to checking only if a future Media Library sweep finds low-disk skips again."
   },
-  "KL-2026-12-09-015810": {
-    "id": "KL-2026-12-09-015810",
+  "KL-2026-12-09-ADDTOCART-GENDERAGE-FIX-EXEC": {
+    "id": "KL-2026-12-09-ADDTOCART-GENDERAGE-FIX-EXEC",
     "date": "2026-12-09",
-    "type": "decision",
-    "subject": "India | Add to Cart 90D | Whatsapp Consult Test | 18th Aug 2026 (ad set 52547119740980) - VALIDATED EXECUTION PLAN - fix gender/age targeting drift (advantage_audience 1->0, age_min 18->22, age_max 65->55), no budget change, placement held",
-    "follow_up": "marketing-lead: execute only after Suraj's direct Telegram approval. POST to ad set 52547119740980 with targeting_automation.advantage_audience=0, age_min=22, age_max=55 in one call (genders, daily_budget, placements all untouched). Immediately before the write, fresh-GET the ad set to confirm no further drift since this plan (status/effective_status still ACTIVE, daily_budget still '10000', targeting still showing the pre-edit values). After the write, run the verification steps above and log a type:change entry linked to this plan, stating the exact execution timestamp so the 7-day stop-rule window (cost-per-conversation/frequency, carried forward from KL-2026-12-08-015331) can be correctly re-anchored to this edit's actual execution time rather than 2026-12-08. Placement/Facebook question stays held -- revisit in 3-4 days once more conversation volume exists, per campaign-strategist's decision, not as part of this edit."
+    "type": "change",
+    "subject": "ad set 52547119740980 'India | Add to Cart 90D | Whatsapp Consult Test | 18th Aug 2026' - EXECUTED - advantage_audience 1->0, age_min 18->22, age_max 65->55, no other field touched",
+    "follow_up": "Monitor effective_status over the next few hours to confirm it clears from IN_PROCESS back to ACTIVE on its own (expected, normal post-edit re-review). 48-hour delivery-safety rollback window and the 7-day cost/frequency stop-rule window both now run from 2026-12-09 per the plan's own re-anchoring instruction. Placement/Facebook question stays held, not part of this edit, revisit per campaign-strategist's original decision."
   },
   "KL-2026-12-09-CS-FROZENBLUE-NEWADWATCH-KEEP": {
     "id": "KL-2026-12-09-CS-FROZENBLUE-NEWADWATCH-KEEP",
