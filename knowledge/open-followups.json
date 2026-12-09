@@ -447,11 +447,11 @@
     "subject": "First Love | Frozen Blue (KAFL017) Test | India (ad set 52574501984980) - day-1 new-ad watch - KEEP RUNNING, no pause",
     "follow_up": "Next real checkpoint is the already-scheduled 2-week stop-rule (~2026-12-21, per KL-2026-12-08-033907/KL-2026-12-07-012503): pull cost per messaging conversation, junk%, serious-or-better% vs. the India Broad Advantage+ baseline, and separately the fair_chance gate will first become reachable at ~2026-12-15 (7 days active) if the account wants an earlier read than the 2-week stop-rule - do not pause before either checkpoint on day-count alone."
   },
-  "KL-2026-12-09-WEEKLYSELFCHECK-SELFCHECKMONTHLYCOLLISION": {
-    "id": "KL-2026-12-09-WEEKLYSELFCHECK-SELFCHECKMONTHLYCOLLISION",
+  "KL-2026-12-09-WEEKLYSELFCHECK-SELFCHECKMONTHLYCOLLISION-EXEC": {
+    "id": "KL-2026-12-09-WEEKLYSELFCHECK-SELFCHECKMONTHLYCOLLISION-EXEC",
     "date": "2026-12-09",
-    "type": "decision",
-    "subject": "scripts/run-weekly-selfcheck.sh has no run-lock-wait override - collided with monthly-strategic-review on 2026-12-02 (the 2nd fell on a Wednesday) and the entire week's self-check never ran",
-    "follow_up": "Awaiting Suraj's Telegram approval. If APPROVED: dispatch per telegram_approval_listener.py's system-fix path - apply the exact edit to scripts/run-weekly-selfcheck.sh, syntax-check it (bash -n), commit+push. This fix only prevents the collision happening again on a future 2nd-of-month-falls-on-Wednesday date - today's run (2026-12-09) already serves as this week's catch-up for the missed 2026-12-02 self-check, so no separate retroactive run is needed."
+    "type": "change",
+    "subject": "scripts/run-weekly-selfcheck.sh - EXECUTED - added KA_LOCK_WAIT_S=4500 override so weekly-selfcheck waits behind a running monthly-strategic-review instead of failing after 5min",
+    "follow_up": "No further action needed. This fix only prevents the collision recurring on a future 2nd-of-month-falls-on-Wednesday date; no retroactive run needed since todays self-check already served as this weeks catch-up."
   }
 }
