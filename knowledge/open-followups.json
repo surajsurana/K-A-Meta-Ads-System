@@ -440,13 +440,6 @@
     "subject": "scripts/run-weekly-selfcheck.sh - EXECUTED - added KA_LOCK_WAIT_S=4500 override so weekly-selfcheck waits behind a running monthly-strategic-review instead of failing after 5min",
     "follow_up": "No further action needed. This fix only prevents the collision recurring on a future 2nd-of-month-falls-on-Wednesday date; no retroactive run needed since todays self-check already served as this weeks catch-up."
   },
-  "KL-2026-12-10-EXP-USCA-LOWERPRICE-SWAP": {
-    "id": "KL-2026-12-10-EXP-USCA-LOWERPRICE-SWAP",
-    "date": "2026-12-10",
-    "type": "experiment",
-    "subject": "USA/Canada lower-price swap",
-    "follow_up": "day-7 review due 2026-12-17; day-14 due 2026-12-24; day-21 due 2026-12-31: performance-analyst + lead-quality-analyst compare vs baseline per country (starting from the Canada Engaged leg; other legs add their own start date here when they execute). Next review entry must carry its own next follow_up date."
-  },
   "KL-2026-12-10-HEARTBEAT-DAILYCHECK": {
     "id": "KL-2026-12-10-HEARTBEAT-DAILYCHECK",
     "date": "2026-12-10",
