@@ -440,6 +440,13 @@
     "subject": "scripts/run-weekly-selfcheck.sh - EXECUTED - added KA_LOCK_WAIT_S=4500 override so weekly-selfcheck waits behind a running monthly-strategic-review instead of failing after 5min",
     "follow_up": "No further action needed. This fix only prevents the collision recurring on a future 2nd-of-month-falls-on-Wednesday date; no retroactive run needed since todays self-check already served as this weeks catch-up."
   },
+  "KL-2026-12-10-CS-OVERSEAS-PRICEBAND-TEST": {
+    "id": "KL-2026-12-10-CS-OVERSEAS-PRICEBAND-TEST",
+    "date": "2026-12-10",
+    "type": "decision",
+    "subject": "USA/Canada low enquiries - price hypothesis verdict (PARTLY SUPPORTED) + decision: one new USA-only Rs38-48k 'corset and drape' WhatsApp test ad set at Rs1,000/day for 21 days; existing US/CA ad sets untouched this step; Canada held",
+    "follow_up": "media-buyer: validate a build-and-activate plan for (A) with a fresh ceiling re-sum, and a Telegram text offering ceiling raise to Rs7,926 OR Rs424/day fit. Confirm SKUs and video availability for each ad (if a design has no video, swap it for another in-band design that has one, rather than shipping an image) and the exclusion audiences. creative-copywriter: brief per above. On Suraj's approval, write a type:experiment entry with this stop rule. Review on day 7 and day 21."
+  },
   "KL-2026-12-10-HEARTBEAT-DAILYCHECK": {
     "id": "KL-2026-12-10-HEARTBEAT-DAILYCHECK",
     "date": "2026-12-10",
