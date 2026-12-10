@@ -377,13 +377,6 @@
     "subject": "Geographic and demographic dispositions, weekly review 2026-12-07 - no new geo/demo change triggered; all MAINTAIN, two standing items reaffirmed with fresh numbers",
     "follow_up": "Re-check Langley/BC trigger (Cold Prospecting Canada/USA clearing the 10-serious-per-90d floor) at each weekly review; re-check DOB-coverage trend at the next monthly strategic review."
   },
-  "KL-2026-12-07-HEARTBEAT-DAILYCHECK": {
-    "id": "KL-2026-12-07-HEARTBEAT-DAILYCHECK",
-    "date": "2026-12-07",
-    "type": "observation",
-    "subject": "Daily heartbeat (2026-12-07) - account clean (account_status ACTIVE, 0 disapprovals, 100% female/22-55-compliant/Instagram-dominant delivery, within budget ceiling at Rs5,626 of Rs6,500); Media Library 0+0 unreviewed; new-ad watch day-7 close on all 3 ads from 11-30 (Bronze Muse & Deep Purple Duo, Electric Blue Bandhani, 4th KAFL018 Barbie Pink) resolved KEEP RUNNING across the board (fair_chance.verdict = 'fair chance not used' on all three, too early for a real read); Barbie Pink Refresh 1's fair-chance spend gate (78.4% of threshold) vs its already-'ok' verdict sub-field reconciled by campaign-strategist as working-as-designed, also KEEP RUNNING; stalled-content sweep (4 needs_session UGC/own-content items still blocked on Suraj's product/SKU input) and rollback-window sweep (no type:change entries 2026-11-27 to 2026-12-02 carry stated rollback criteria) both unchanged from prior cycles; no active launch-budget window today so the new-launch-content check did not apply",
-    "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Bronze Muse & Deep Purple Duo / Electric Blue Bandhani's next enquiry-volume read (both still thin on real leads), Barbie Pink Refresh 1's literal fair-chance spend gate finally crossing (currently 78.4%, 1-2 days out), the two pending Telegram approvals from this morning's weekly review (ceiling raise KL-2026-12-07-012502, Frozen Blue build KL-2026-12-07-012503) if Suraj acts on them, or the January-readiness budget hard checkpoint (2026-12-14)."
-  },
   "KL-2026-12-07-LQ-COLDPROSPECTINGCANADA-FBCHECK": {
     "id": "KL-2026-12-07-LQ-COLDPROSPECTINGCANADA-FBCHECK",
     "date": "2026-12-07",
@@ -447,11 +440,11 @@
     "subject": "scripts/run-weekly-selfcheck.sh - EXECUTED - added KA_LOCK_WAIT_S=4500 override so weekly-selfcheck waits behind a running monthly-strategic-review instead of failing after 5min",
     "follow_up": "No further action needed. This fix only prevents the collision recurring on a future 2nd-of-month-falls-on-Wednesday date; no retroactive run needed since todays self-check already served as this weeks catch-up."
   },
-  "KL-2026-12-10-CS-ADDTOCART-GENDERAGE-MONITOR": {
-    "id": "KL-2026-12-10-CS-ADDTOCART-GENDERAGE-MONITOR",
+  "KL-2026-12-10-HEARTBEAT-DAILYCHECK": {
+    "id": "KL-2026-12-10-HEARTBEAT-DAILYCHECK",
     "date": "2026-12-10",
-    "type": "outcome",
-    "subject": "ad set 52547119740980 India Add to Cart 90D Whatsapp Consult Test - day-1 post-edit monitoring of 2026-12-09 gender/age fix - male-delivery and spend-pacing findings not yet actionable, rollback window still open",
-    "follow_up": "Tomorrows heartbeat (2026-12-11) must check specifically: (1) SPEND - pull 2026-12-10s now-complete full-day spend for ad set 52547119740980. If it also lands under about Rs20, that confirms 2 consecutive full days under the plans own rollback trigger, so roll back the targeting edit now (revert advantage_audience 0->1, age_min 22->18, age_max 55->65, restoring the exact pre-edit targeting) via a media-buyer validated plan and Suraj Telegram approval, same mechanism as the original fix - do not wait past the 48-hour window once the trigger is actually confirmed. If 2026-12-10s full-day spend recovers above about Rs20, the trigger is not met; continue normal monitoring, no rollback. (2) GENDER - re-pull the gender breakdown isolating delivery and conversations that occurred strictly after the edits execution timestamp on 2026-12-09 (confirm effective_status has cleared to ACTIVE from IN_PROCESS first), to separate genuine post-edit male leakage from pre-edit carryover. If male delivery or conversations continue to appear on a clean post-edit ACTIVE-status day with a larger sample, that would be the first real evidence of a separate problem needing its own look - still weigh sample size before treating it as conclusive."
+    "type": "observation",
+    "subject": "Daily heartbeat (2026-12-10) - account clean (account_status ACTIVE, 0 disapprovals, within budget ceiling at Rs6,926/Rs7,350, frequency/CTR/placement normal, age delivery explained by bucket-boundary overlap not a real breach); Media Library 0 manual + 1 instagram_auto unreviewed, triaged HOLD (own-story video, no file shared by Instagram); one real anomaly (ad set 52547119740980 post-edit male-delivery + spend-pacing drop) investigated via performance-analyst + campaign-strategist, resolved KEEP WATCHING with a dated follow-up for tomorrow; stalled-content, unsent-plan, rollback-window, and new-launch-content sweeps all turn up nothing new this cycle",
+    "follow_up": "Tomorrow (2026-12-11): pull ad set 52547119740980's now-complete 2026-12-10 full-day spend - if also under ~Rs20, that confirms 2 consecutive days under the rollback trigger, roll back the 2026-12-09 targeting edit (advantage_audience 0->1, age_min 22->18, age_max 55->65) via a media-buyer plan and Telegram approval; if it recovered above ~Rs20, no rollback, continue normal monitoring. Also re-check that ad set's gender breakdown isolated to strictly-post-edit, ACTIVE-status delivery with a larger sample before treating the male-delivery share as conclusive either way. Separately, worth a human decision on KL-2026-11-09-CS-CONTENT-DISPOSITION (31 days pending, zero Telegram response) - resend via scripts/send-telegram-approval.sh or confirm with Suraj directly, since nothing in this cycle changed that item's status on its own."
   }
 }
