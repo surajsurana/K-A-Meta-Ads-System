@@ -440,13 +440,6 @@
     "subject": "scripts/run-weekly-selfcheck.sh - EXECUTED - added KA_LOCK_WAIT_S=4500 override so weekly-selfcheck waits behind a running monthly-strategic-review instead of failing after 5min",
     "follow_up": "No further action needed. This fix only prevents the collision recurring on a future 2nd-of-month-falls-on-Wednesday date; no retroactive run needed since todays self-check already served as this weeks catch-up."
   },
-  "KL-2026-12-10-CC-OVERSEAS-PRICEBAND-COPY-CAD": {
-    "id": "KL-2026-12-10-CC-OVERSEAS-PRICEBAND-COPY-CAD",
-    "date": "2026-12-10",
-    "type": "decision",
-    "subject": "Canada (CAD-price) versions of the 4 USA price-band ads in 'Corset & Drape (Rs38-48k) | Overseas Price Test | WhatsApp | USA', for a Canada ad set",
-    "follow_up": "media-buyer: build the 4 Canada ads from the ADS array here (title, message, link_description, autofill_message into video_data/page_welcome_message), same videos as the USA ads. Rate drift: CAD figures are fixed in the ad while the site re-converts live; if the site's displayed CAD moves by C$5+ during the test, flag to creative-copywriter for a refresh. WhatsApp team should know the ad shows C$740/C$585 and that checkout bills in INR."
-  },
   "KL-2026-12-10-HEARTBEAT-DAILYCHECK": {
     "id": "KL-2026-12-10-HEARTBEAT-DAILYCHECK",
     "date": "2026-12-10",
