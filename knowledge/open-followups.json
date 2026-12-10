@@ -433,13 +433,6 @@
     "subject": "Disk-space collector blackout (KL-2026-12-02-SCM-DISKSPACE-ROOTCAUSE-MONTHLOSS, re-escalated KL-2026-12-08-015010) - RESOLVED, someone freed space on 2026-12-08",
     "follow_up": "Still worth doing, not urgent: harden scripts/instagram_collect.py per the original 2026-12-02 recommendation (persist skipped ig_media_ids past the 3-day LOOKBACK window) so a future low-disk incident degrades to delayed instead of permanently lost. No further daily re-verification needed now that the collector has shown one clean run - revert to checking only if a future Media Library sweep finds low-disk skips again."
   },
-  "KL-2026-12-09-ADDTOCART-GENDERAGE-FIX-EXEC": {
-    "id": "KL-2026-12-09-ADDTOCART-GENDERAGE-FIX-EXEC",
-    "date": "2026-12-09",
-    "type": "change",
-    "subject": "ad set 52547119740980 'India | Add to Cart 90D | Whatsapp Consult Test | 18th Aug 2026' - EXECUTED - advantage_audience 1->0, age_min 18->22, age_max 65->55, no other field touched",
-    "follow_up": "Monitor effective_status over the next few hours to confirm it clears from IN_PROCESS back to ACTIVE on its own (expected, normal post-edit re-review). 48-hour delivery-safety rollback window and the 7-day cost/frequency stop-rule window both now run from 2026-12-09 per the plan's own re-anchoring instruction. Placement/Facebook question stays held, not part of this edit, revisit per campaign-strategist's original decision."
-  },
   "KL-2026-12-09-CS-FROZENBLUE-NEWADWATCH-KEEP": {
     "id": "KL-2026-12-09-CS-FROZENBLUE-NEWADWATCH-KEEP",
     "date": "2026-12-09",
@@ -453,5 +446,12 @@
     "type": "change",
     "subject": "scripts/run-weekly-selfcheck.sh - EXECUTED - added KA_LOCK_WAIT_S=4500 override so weekly-selfcheck waits behind a running monthly-strategic-review instead of failing after 5min",
     "follow_up": "No further action needed. This fix only prevents the collision recurring on a future 2nd-of-month-falls-on-Wednesday date; no retroactive run needed since todays self-check already served as this weeks catch-up."
+  },
+  "KL-2026-12-10-CS-ADDTOCART-GENDERAGE-MONITOR": {
+    "id": "KL-2026-12-10-CS-ADDTOCART-GENDERAGE-MONITOR",
+    "date": "2026-12-10",
+    "type": "outcome",
+    "subject": "ad set 52547119740980 India Add to Cart 90D Whatsapp Consult Test - day-1 post-edit monitoring of 2026-12-09 gender/age fix - male-delivery and spend-pacing findings not yet actionable, rollback window still open",
+    "follow_up": "Tomorrows heartbeat (2026-12-11) must check specifically: (1) SPEND - pull 2026-12-10s now-complete full-day spend for ad set 52547119740980. If it also lands under about Rs20, that confirms 2 consecutive full days under the plans own rollback trigger, so roll back the targeting edit now (revert advantage_audience 0->1, age_min 22->18, age_max 55->65, restoring the exact pre-edit targeting) via a media-buyer validated plan and Suraj Telegram approval, same mechanism as the original fix - do not wait past the 48-hour window once the trigger is actually confirmed. If 2026-12-10s full-day spend recovers above about Rs20, the trigger is not met; continue normal monitoring, no rollback. (2) GENDER - re-pull the gender breakdown isolating delivery and conversations that occurred strictly after the edits execution timestamp on 2026-12-09 (confirm effective_status has cleared to ACTIVE from IN_PROCESS first), to separate genuine post-edit male leakage from pre-edit carryover. If male delivery or conversations continue to appear on a clean post-edit ACTIVE-status day with a larger sample, that would be the first real evidence of a separate problem needing its own look - still weigh sample size before treating it as conclusive."
   }
 }
