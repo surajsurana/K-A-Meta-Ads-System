@@ -447,6 +447,13 @@
     "subject": "OPTION B (mutually exclusive with KL-2026-12-10-170716-MB-USA-PRICEBAND-A): new ad set 'Corset & Drape (₹38–48k) | Overseas Price Test | WhatsApp | USA' in campaign 6858349204776 at Rs424/day for 36 days, 4 USD-price video ads - build PAUSED, verify, activate in one run - fits the Rs7,350 ceiling exactly",
     "follow_up": "marketing-lead executes on tap (steps above), logs change + experiment + product-map rows. Day-7 and day-36 reviews by performance-analyst + lead-quality-analyst + campaign-strategist. If the site's displayed USD for any piece moves by $5+ during the test, flag creative-copywriter (copy entry follow-up)."
   },
+  "KL-2026-12-10-CC-OVERSEAS-PRICEBAND-COPY-CAD": {
+    "id": "KL-2026-12-10-CC-OVERSEAS-PRICEBAND-COPY-CAD",
+    "date": "2026-12-10",
+    "type": "decision",
+    "subject": "Canada (CAD-price) versions of the 4 USA price-band ads in 'Corset & Drape (Rs38-48k) | Overseas Price Test | WhatsApp | USA', for a Canada ad set",
+    "follow_up": "media-buyer: build the 4 Canada ads from the ADS array here (title, message, link_description, autofill_message into video_data/page_welcome_message), same videos as the USA ads. Rate drift: CAD figures are fixed in the ad while the site re-converts live; if the site's displayed CAD moves by C$5+ during the test, flag to creative-copywriter for a refresh. WhatsApp team should know the ad shows C$740/C$585 and that checkout bills in INR."
+  },
   "KL-2026-12-10-HEARTBEAT-DAILYCHECK": {
     "id": "KL-2026-12-10-HEARTBEAT-DAILYCHECK",
     "date": "2026-12-10",
