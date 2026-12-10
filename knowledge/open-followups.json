@@ -440,12 +440,12 @@
     "subject": "scripts/run-weekly-selfcheck.sh - EXECUTED - added KA_LOCK_WAIT_S=4500 override so weekly-selfcheck waits behind a running monthly-strategic-review instead of failing after 5min",
     "follow_up": "No further action needed. This fix only prevents the collision recurring on a future 2nd-of-month-falls-on-Wednesday date; no retroactive run needed since todays self-check already served as this weeks catch-up."
   },
-  "KL-2026-12-10-170716-MB-USA-PRICEBAND-A": {
-    "id": "KL-2026-12-10-170716-MB-USA-PRICEBAND-A",
+  "KL-2026-12-10-170716-MB-USA-PRICEBAND-B": {
+    "id": "KL-2026-12-10-170716-MB-USA-PRICEBAND-B",
     "date": "2026-12-10",
     "type": "decision",
-    "subject": "OPTION A (mutually exclusive with KL-2026-12-10-170716-MB-USA-PRICEBAND-B): new ad set 'Corset & Drape (₹38–48k) | Overseas Price Test | WhatsApp | USA' in campaign 6858349204776 at Rs1,000/day for 21 days, 4 USD-price video ads - build PAUSED, verify, activate in one run + raise ceiling Rs7,350 -> Rs7,926/day",
-    "follow_up": "marketing-lead executes on tap (steps above), logs change + experiment + product-map rows. Day-7 and day-21 reviews by performance-analyst + lead-quality-analyst + campaign-strategist. If the site's displayed USD for any piece moves by $5+ during the test, flag creative-copywriter (copy entry follow-up)."
+    "subject": "OPTION B (mutually exclusive with KL-2026-12-10-170716-MB-USA-PRICEBAND-A): new ad set 'Corset & Drape (₹38–48k) | Overseas Price Test | WhatsApp | USA' in campaign 6858349204776 at Rs424/day for 36 days, 4 USD-price video ads - build PAUSED, verify, activate in one run - fits the Rs7,350 ceiling exactly",
+    "follow_up": "marketing-lead executes on tap (steps above), logs change + experiment + product-map rows. Day-7 and day-36 reviews by performance-analyst + lead-quality-analyst + campaign-strategist. If the site's displayed USD for any piece moves by $5+ during the test, flag creative-copywriter (copy entry follow-up)."
   },
   "KL-2026-12-10-HEARTBEAT-DAILYCHECK": {
     "id": "KL-2026-12-10-HEARTBEAT-DAILYCHECK",
