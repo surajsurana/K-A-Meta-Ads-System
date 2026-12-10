@@ -440,12 +440,12 @@
     "subject": "scripts/run-weekly-selfcheck.sh - EXECUTED - added KA_LOCK_WAIT_S=4500 override so weekly-selfcheck waits behind a running monthly-strategic-review instead of failing after 5min",
     "follow_up": "No further action needed. This fix only prevents the collision recurring on a future 2nd-of-month-falls-on-Wednesday date; no retroactive run needed since todays self-check already served as this weeks catch-up."
   },
-  "KL-2026-12-10-CS-OVERSEAS-PRICEBAND-TEST": {
-    "id": "KL-2026-12-10-CS-OVERSEAS-PRICEBAND-TEST",
+  "KL-2026-12-10-CC-OVERSEAS-PRICEBAND-COPY": {
+    "id": "KL-2026-12-10-CC-OVERSEAS-PRICEBAND-COPY",
     "date": "2026-12-10",
     "type": "decision",
-    "subject": "USA/Canada low enquiries - price hypothesis verdict (PARTLY SUPPORTED) + decision: one new USA-only Rs38-48k 'corset and drape' WhatsApp test ad set at Rs1,000/day for 21 days; existing US/CA ad sets untouched this step; Canada held",
-    "follow_up": "media-buyer: validate a build-and-activate plan for (A) with a fresh ceiling re-sum, and a Telegram text offering ceiling raise to Rs7,926 OR Rs424/day fit. Confirm SKUs and video availability for each ad (if a design has no video, swap it for another in-band design that has one, rather than shipping an image) and the exclusion audiences. creative-copywriter: brief per above. On Suraj's approval, write a type:experiment entry with this stop rule. Review on day 7 and day 21."
+    "subject": "Execution-ready copy for new ad set 'Corset & Drape (Rs38-48k) | Overseas Price Test | WhatsApp | USA': 4 video ads (Purple Halter Ruched, Electric Blue Victorian, Mustard Jacquard, Red Corset With Drape Saree). Plum swapped out because it has no video.",
+    "follow_up": "media-buyer: (a) Ad 1: confirm with Suraj/Sameeksha whether KA-040326-02 has a final Shopify name. If it does, swap that name into the pre-filled message. If not, the Stitchflow name stands (WhatsApp destination, so no product URL is needed). (b) Ad 2: check video 1543705187138113 for burned-in India-only, discount or urgency text overlays, and fall back to IG reel 18031104460527281 if any. (c) Ad 4: build from IG media 17920192662180538 (no Meta video id yet). (d) Add creative-product-map rows at build: Ad 3 -> KA-160326-106 + KA-040326-03; Ad 4 -> KA-160326-99. No live changes made by creative-copywriter."
   },
   "KL-2026-12-10-HEARTBEAT-DAILYCHECK": {
     "id": "KL-2026-12-10-HEARTBEAT-DAILYCHECK",
