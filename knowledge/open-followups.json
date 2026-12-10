@@ -440,12 +440,12 @@
     "subject": "scripts/run-weekly-selfcheck.sh - EXECUTED - added KA_LOCK_WAIT_S=4500 override so weekly-selfcheck waits behind a running monthly-strategic-review instead of failing after 5min",
     "follow_up": "No further action needed. This fix only prevents the collision recurring on a future 2nd-of-month-falls-on-Wednesday date; no retroactive run needed since todays self-check already served as this weeks catch-up."
   },
-  "KL-2026-12-10-CC-OVERSEAS-PRICEBAND-COPY": {
-    "id": "KL-2026-12-10-CC-OVERSEAS-PRICEBAND-COPY",
+  "KL-2026-12-10-CC-OVERSEAS-PRICEBAND-COPY-USD": {
+    "id": "KL-2026-12-10-CC-OVERSEAS-PRICEBAND-COPY-USD",
     "date": "2026-12-10",
     "type": "decision",
-    "subject": "Execution-ready copy for new ad set 'Corset & Drape (Rs38-48k) | Overseas Price Test | WhatsApp | USA': 4 video ads (Purple Halter Ruched, Electric Blue Victorian, Mustard Jacquard, Red Corset With Drape Saree). Plum swapped out because it has no video.",
-    "follow_up": "media-buyer: (a) Ad 1: confirm with Suraj/Sameeksha whether KA-040326-02 has a final Shopify name. If it does, swap that name into the pre-filled message. If not, the Stitchflow name stands (WhatsApp destination, so no product URL is needed). (b) Ad 2: check video 1543705187138113 for burned-in India-only, discount or urgency text overlays, and fall back to IG reel 18031104460527281 if any. (c) Ad 4: build from IG media 17920192662180538 (no Meta video id yet). (d) Add creative-product-map rows at build: Ad 3 -> KA-160326-106 + KA-040326-03; Ad 4 -> KA-160326-99. No live changes made by creative-copywriter."
+    "subject": "USD-price revision of the 4 ads in 'Corset & Drape (Rs38-48k) | Overseas Price Test | WhatsApp | USA': supersedes the copy text in KL-2026-12-10-CC-OVERSEAS-PRICEBAND-COPY (video ids, SKUs and build notes there still stand)",
+    "follow_up": "media-buyer: build/update all 4 ads from the ADS array here (title, message, link_description, autofill_message into video_data/page_welcome_message). Ad 4 uses the newly uploaded Meta video. Rate drift: the USD figures are fixed in the ad while the site re-converts live; if the site's displayed USD for any of these pieces moves by $5+ during the 21-day test, flag to creative-copywriter for a refresh. WhatsApp team should know the ad shows $520/$410 and that checkout bills in INR."
   },
   "KL-2026-12-10-HEARTBEAT-DAILYCHECK": {
     "id": "KL-2026-12-10-HEARTBEAT-DAILYCHECK",
