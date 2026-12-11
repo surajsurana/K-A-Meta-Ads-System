@@ -439,12 +439,5 @@
     "type": "change",
     "subject": "scripts/run-weekly-selfcheck.sh - EXECUTED - added KA_LOCK_WAIT_S=4500 override so weekly-selfcheck waits behind a running monthly-strategic-review instead of failing after 5min",
     "follow_up": "No further action needed. This fix only prevents the collision recurring on a future 2nd-of-month-falls-on-Wednesday date; no retroactive run needed since todays self-check already served as this weeks catch-up."
-  },
-  "KL-2026-12-10-HEARTBEAT-DAILYCHECK": {
-    "id": "KL-2026-12-10-HEARTBEAT-DAILYCHECK",
-    "date": "2026-12-10",
-    "type": "observation",
-    "subject": "Daily heartbeat (2026-12-10) - account clean (account_status ACTIVE, 0 disapprovals, within budget ceiling at Rs6,926/Rs7,350, frequency/CTR/placement normal, age delivery explained by bucket-boundary overlap not a real breach); Media Library 0 manual + 1 instagram_auto unreviewed, triaged HOLD (own-story video, no file shared by Instagram); one real anomaly (ad set 52547119740980 post-edit male-delivery + spend-pacing drop) investigated via performance-analyst + campaign-strategist, resolved KEEP WATCHING with a dated follow-up for tomorrow; stalled-content, unsent-plan, rollback-window, and new-launch-content sweeps all turn up nothing new this cycle",
-    "follow_up": "Tomorrow (2026-12-11): pull ad set 52547119740980's now-complete 2026-12-10 full-day spend - if also under ~Rs20, that confirms 2 consecutive days under the rollback trigger, roll back the 2026-12-09 targeting edit (advantage_audience 0->1, age_min 22->18, age_max 55->65) via a media-buyer plan and Telegram approval; if it recovered above ~Rs20, no rollback, continue normal monitoring. Also re-check that ad set's gender breakdown isolated to strictly-post-edit, ACTIVE-status delivery with a larger sample before treating the male-delivery share as conclusive either way. Separately, worth a human decision on KL-2026-11-09-CS-CONTENT-DISPOSITION (31 days pending, zero Telegram response) - resend via scripts/send-telegram-approval.sh or confirm with Suraj directly, since nothing in this cycle changed that item's status on its own."
   }
 }
