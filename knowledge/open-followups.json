@@ -439,5 +439,12 @@
     "type": "change",
     "subject": "scripts/run-weekly-selfcheck.sh - EXECUTED - added KA_LOCK_WAIT_S=4500 override so weekly-selfcheck waits behind a running monthly-strategic-review instead of failing after 5min",
     "follow_up": "No further action needed. This fix only prevents the collision recurring on a future 2nd-of-month-falls-on-Wednesday date; no retroactive run needed since todays self-check already served as this weeks catch-up."
+  },
+  "KL-2026-12-11-CS-ADDTOCART-ZERODELIVERY-DIAGNOSIS": {
+    "id": "KL-2026-12-11-CS-ADDTOCART-ZERODELIVERY-DIAGNOSIS",
+    "date": "2026-12-11",
+    "type": "decision",
+    "subject": "India | Add to Cart 90D | Whatsapp Consult Test (ad set 52547119740980) - resolve targeting-history contradiction as a framing error (no re-revert occurred); decline to roll back the 2026-12-09 fix since it is already compliant; escalate the real problem - total non-delivery for 36+ hours on correct settings - to media-buyer for a diagnostic pull, not a targeting change",
+    "follow_up": "media-buyer to run a diagnostic (read-only) pull on ad set 52547119740980 / ad 52547172584980 - delivery insights, estimated audience size, any non-issues_info diagnostic signal - and report back; if a concrete fix surfaces (e.g. budget/bid adjustment, a genuine targeting correction distinct from re-introducing non-compliant settings), that goes through its own plan + Telegram approval. If delivery resumes on its own before that pull happens, report resumption and close this out."
   }
 }
