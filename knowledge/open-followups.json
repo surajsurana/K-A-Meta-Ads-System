@@ -433,19 +433,19 @@
     "subject": "scripts/run-weekly-selfcheck.sh - EXECUTED - added KA_LOCK_WAIT_S=4500 override so weekly-selfcheck waits behind a running monthly-strategic-review instead of failing after 5min",
     "follow_up": "No further action needed. This fix only prevents the collision recurring on a future 2nd-of-month-falls-on-Wednesday date; no retroactive run needed since todays self-check already served as this weeks catch-up."
   },
+  "KL-2026-12-11-073334": {
+    "id": "KL-2026-12-11-073334",
+    "date": "2026-12-11",
+    "type": "decision",
+    "subject": "Resend package for KL-2026-11-09-CS-CONTENT-DISPOSITION (meghnapahwa / meghnasahijwani Diwali UGC carousels, TEST disposition) - 31 days pending, zero Telegram response; revised angle + ceiling-fit caveat surfaced per campaign-strategist's 2026-12-11 revalidation",
+    "follow_up": "If Approved: creative-copywriter briefed with wedding-season/festive-occasion angle (not Diwali) and SS3d product-identification requirement for both images. media-buyer then prepares an actual build plan (PAUSED build + full verification + generatepreviews + product-map entries per guardrail 3/5a) and re-verifies the ceiling fit fresh again at that time before any activation step - today's Rs7,614/day figure is not to be reused without a fresh GET. If Rejected or Held: no further action; campaign-strategist to be informed either way so this does not sit pending a third time."
+  },
   "KL-2026-12-11-CS-ADDTOCART-ZERODELIVERY-DIAGNOSIS": {
     "id": "KL-2026-12-11-CS-ADDTOCART-ZERODELIVERY-DIAGNOSIS",
     "date": "2026-12-11",
     "type": "decision",
     "subject": "India | Add to Cart 90D | Whatsapp Consult Test (ad set 52547119740980) - resolve targeting-history contradiction as a framing error (no re-revert occurred); decline to roll back the 2026-12-09 fix since it is already compliant; escalate the real problem - total non-delivery for 36+ hours on correct settings - to media-buyer for a diagnostic pull, not a targeting change",
     "follow_up": "media-buyer to run a diagnostic (read-only) pull on ad set 52547119740980 / ad 52547172584980 - delivery insights, estimated audience size, any non-issues_info diagnostic signal - and report back; if a concrete fix surfaces (e.g. budget/bid adjustment, a genuine targeting correction distinct from re-introducing non-compliant settings), that goes through its own plan + Telegram approval. If delivery resumes on its own before that pull happens, report resumption and close this out."
-  },
-  "KL-2026-12-11-CS-CONTENTDISPOSITION-REVALIDATED": {
-    "id": "KL-2026-12-11-CS-CONTENTDISPOSITION-REVALIDATED",
-    "date": "2026-12-11",
-    "type": "decision",
-    "subject": "KL-2026-11-09-CS-CONTENT-DISPOSITION (meghnapahwa / meghnasahijwani Diwali carousels, TEST verdict) - revalidated 31 days later: still a sensible test, resend as-is on substance but adjust the creative brief angle away from stale Diwali-specific framing toward wedding-season/festive occasion wear; flag a real ceiling-fit problem before resending",
-    "follow_up": "Suraj to resend KL-2026-11-09-CS-CONTENT-DISPOSITION via scripts/send-telegram-approval.sh with the updated telegram_summary (wedding-season/festive angle instead of Diwali-specific framing, and the ceiling-fit caveat stated plainly). If approved, creative-copywriter is briefed with the revised occasion angle; media-buyer re-verifies the ceiling fresh at build time regardless of the estimate here."
   },
   "KL-2026-12-11-CS-USENG-NIKKIMEHRA-KEEP-CONFIRMED": {
     "id": "KL-2026-12-11-CS-USENG-NIKKIMEHRA-KEEP-CONFIRMED",
