@@ -223,13 +223,6 @@
     "subject": "Self-correction: reported two wrong learning-log plan ids in final summary (said KL-2026-11-09-010715 and KL-2026-11-09-010720) - entries were actually written and pushed correctly under different, real ids; NOT a recurrence of KL-2026-08-25-015500 silent-push-failure",
     "follow_up": "Going forward: after every append-learning-log.sh call, read back the actual id from the committed line (e.g. tail -1 knowledge/learning-log.jsonl or git show HEAD) before stating that id anywhere in a report to a user or coordinator, rather than trusting a variable computed in an earlier shell call."
   },
-  "KL-2026-11-09-CS-CONTENT-DISPOSITION": {
-    "id": "KL-2026-11-09-CS-CONTENT-DISPOSITION",
-    "date": "2026-11-09",
-    "type": "decision",
-    "subject": "Five-way content disposition - meghnapahwa and meghnasahijwani Diwali carousels: TEST (new single-image UGC test ad each); iamurvashilal confirmed HOLD (no asset)",
-    "follow_up": "Pending Suraj approval via send-telegram-approval.sh (type:decision, Approve/Reject/Hold) before creative-copywriter is briefed on either TEST item. iamurvashilal needs no approval ask - plainly unexecutable until a manual Media Library upload exists."
-  },
   "KL-2026-11-09-MB-CURLWRITEATTEMPT-NEARMISS": {
     "id": "KL-2026-11-09-MB-CURLWRITEATTEMPT-NEARMISS",
     "date": "2026-11-09",
@@ -446,6 +439,13 @@
     "type": "decision",
     "subject": "India | Add to Cart 90D | Whatsapp Consult Test (ad set 52547119740980) - resolve targeting-history contradiction as a framing error (no re-revert occurred); decline to roll back the 2026-12-09 fix since it is already compliant; escalate the real problem - total non-delivery for 36+ hours on correct settings - to media-buyer for a diagnostic pull, not a targeting change",
     "follow_up": "media-buyer to run a diagnostic (read-only) pull on ad set 52547119740980 / ad 52547172584980 - delivery insights, estimated audience size, any non-issues_info diagnostic signal - and report back; if a concrete fix surfaces (e.g. budget/bid adjustment, a genuine targeting correction distinct from re-introducing non-compliant settings), that goes through its own plan + Telegram approval. If delivery resumes on its own before that pull happens, report resumption and close this out."
+  },
+  "KL-2026-12-11-CS-CONTENTDISPOSITION-REVALIDATED": {
+    "id": "KL-2026-12-11-CS-CONTENTDISPOSITION-REVALIDATED",
+    "date": "2026-12-11",
+    "type": "decision",
+    "subject": "KL-2026-11-09-CS-CONTENT-DISPOSITION (meghnapahwa / meghnasahijwani Diwali carousels, TEST verdict) - revalidated 31 days later: still a sensible test, resend as-is on substance but adjust the creative brief angle away from stale Diwali-specific framing toward wedding-season/festive occasion wear; flag a real ceiling-fit problem before resending",
+    "follow_up": "Suraj to resend KL-2026-11-09-CS-CONTENT-DISPOSITION via scripts/send-telegram-approval.sh with the updated telegram_summary (wedding-season/festive angle instead of Diwali-specific framing, and the ceiling-fit caveat stated plainly). If approved, creative-copywriter is briefed with the revised occasion angle; media-buyer re-verifies the ceiling fresh at build time regardless of the estimate here."
   },
   "KL-2026-12-11-CS-USENG-NIKKIMEHRA-KEEP-CONFIRMED": {
     "id": "KL-2026-12-11-CS-USENG-NIKKIMEHRA-KEEP-CONFIRMED",
