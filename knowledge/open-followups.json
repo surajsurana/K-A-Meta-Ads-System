@@ -446,5 +446,12 @@
     "type": "decision",
     "subject": "India | Add to Cart 90D | Whatsapp Consult Test (ad set 52547119740980) - resolve targeting-history contradiction as a framing error (no re-revert occurred); decline to roll back the 2026-12-09 fix since it is already compliant; escalate the real problem - total non-delivery for 36+ hours on correct settings - to media-buyer for a diagnostic pull, not a targeting change",
     "follow_up": "media-buyer to run a diagnostic (read-only) pull on ad set 52547119740980 / ad 52547172584980 - delivery insights, estimated audience size, any non-issues_info diagnostic signal - and report back; if a concrete fix surfaces (e.g. budget/bid adjustment, a genuine targeting correction distinct from re-introducing non-compliant settings), that goes through its own plan + Telegram approval. If delivery resumes on its own before that pull happens, report resumption and close this out."
+  },
+  "KL-2026-12-11-CS-USENG-NIKKIMEHRA-KEEP-CONFIRMED": {
+    "id": "KL-2026-12-11-CS-USENG-NIKKIMEHRA-KEEP-CONFIRMED",
+    "date": "2026-12-11",
+    "type": "decision",
+    "subject": "USA Engaged 365D & Followers (6529679555376) - Nikki Mehra Deep Purple Corset ad (6907213796176) is a DELIBERATE keep, not an oversight; no pause action; log corrects todays heartbeat framing; 15 new lower-price swap ads (day 1) - keep running, no action warranted",
+    "follow_up": "Next review: revisit the 15 new swap ads with a real (not day-1) performance/lead-quality read once they clear the fair-chance window; treat Canada Cold Prospectings early serious-enquiry signal as a watch item, not yet a winner-raise candidate."
   }
 }
