@@ -433,11 +433,11 @@
     "subject": "scripts/run-weekly-selfcheck.sh - EXECUTED - added KA_LOCK_WAIT_S=4500 override so weekly-selfcheck waits behind a running monthly-strategic-review instead of failing after 5min",
     "follow_up": "No further action needed. This fix only prevents the collision recurring on a future 2nd-of-month-falls-on-Wednesday date; no retroactive run needed since todays self-check already served as this weeks catch-up."
   },
-  "KL-2026-12-12-HEARTBEAT-DAILYCHECK": {
-    "id": "KL-2026-12-12-HEARTBEAT-DAILYCHECK",
-    "date": "2026-12-12",
-    "type": "observation",
-    "subject": "Daily heartbeat (2026-12-12) - account clean (account_status ACTIVE, 0 disapprovals, within budget ceiling at Rs7,614/Rs7,650, 100% female delivery, ages 22-55 compliant, no Facebook/male drift); due-now sweep found nothing due today; Media Library found 6 new instagram_auto items, 1 (professional bride Megha photo) dispositioned TEST and sent to Suraj via Telegram; new-ad watch on Frozen Blue and the USA/Canada swap both KEEP RUNNING, too early for the fair_chance gate",
-    "follow_up": "Next real dated decision points, whichever comes first: Frozen Blue 7-day fair_chance gate (~2026-12-15); Broad Advantage+ day-7/day-11 rollback checks (2026-12-14/12-18); USA/Canada lower-price swap day-7 review (2026-12-17); January-readiness budget hard checkpoint (2026-12-14); Frozen Blue 2-week stop-rule (~2026-12-21/22). Separately: KL-2026-12-12-CS-MEDIALIBRARY-SIXITEM-DISPOSITIONS (item 6, Megha bridal photo TEST) is now awaiting Suraj Approve/Reject/Hold via Telegram (message_id 629) - no further heartbeat action needed on it unless still unanswered at the next weekly review. Watch Mustard Jacquard's delivery-share concentration (54-81% across all 4 USCA ad sets) and Frozen Blue's cost-per-conversation gap (~51% above baseline) at the next new-ad-watch read - named but not yet actionable."
+  "KL-2026-12-13-CS-MEDIALIBRARY-MEGHA-COMPANION-BUNDLE": {
+    "id": "KL-2026-12-13-CS-MEDIALIBRARY-MEGHA-COMPANION-BUNDLE",
+    "date": "2026-12-13",
+    "type": "decision",
+    "subject": "Media Library - new companion item from same Megha/@dkphotofilms shoot as pending item 6 (KL-2026-12-12-CS-MEDIALIBRARY-SIXITEM-DISPOSITIONS) - bundle, do not send a second Telegram ask",
+    "follow_up": "Revisit this companion item only when item 6 (KL-2026-12-12-CS-MEDIALIBRARY-SIXITEM-DISPOSITIONS, Telegram message_id 629) resolves: if Approved, fold this frame into creative-copywriter's next interactive SKU-identification/briefing session for the same product (no separate approval needed for the bundling itself); if Rejected or Held, apply the same outcome here; if item 6 is still pending at the next weekly review, re-raise both together at that point rather than letting this item independently extend the clock. No Telegram action taken or proposed by this entry - planning/disposition call only, no Meta/Instagram write access."
   }
 }
