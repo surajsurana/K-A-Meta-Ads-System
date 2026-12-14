@@ -432,5 +432,12 @@
     "type": "observation",
     "subject": "Daily heartbeat (2026-12-13) - account clean (account_status ACTIVE, 0 disapprovals, within budget ceiling at Rs7,614/Rs7,650, 100% female delivery, ages 22-55 compliant, no channel drift); due-now sweep found nothing due today; Media Library corrected count to 10 unreviewed instagram_auto items (brief estimated 9), 9 hold/reject, 1 duplicate re-surface of yesterday still-pending Megha Telegram ask, 1 new companion still from the same shoot bundled under that pending ask rather than a second ask; new-ad watch on Frozen Blue and the USA/Canada swap both continue KEEP RUNNING, neither at its dated fair_chance/review checkpoint yet",
     "follow_up": "No live action pending - nothing crossed a decision threshold today. Next genuinely new decision points, whichever comes first: Frozen Blue 7-day fair_chance gate (~2026-12-15, carrying forward the rising cost-per-conversation trend and 92% prefill-only quality read); Broad Advantage+ day-7/day-11 rollback checks (2026-12-14/12-18); USA/Canada swap day-7 review (2026-12-17, carrying forward USA Cold Prospectings 0 conversions and the continuing Mustard Jacquard concentration); January-readiness budget hard checkpoint (2026-12-14). Separately: the Megha bridal-photo Telegram ask (message_id 629, KL-2026-12-12-CS-MEDIALIBRARY-SIXITEM-DISPOSITIONS) plus todays bundled companion still (KL-2026-12-13-CS-MEDIALIBRARY-MEGHA-COMPANION-BUNDLE) remain awaiting Suraj - re-raise both together at the next weekly review if still unanswered."
+  },
+  "KL-2026-12-14-ugc-tags": {
+    "id": "KL-2026-12-14-ugc-tags",
+    "date": "2026-12-14",
+    "type": "observation",
+    "subject": "Weekly review (2026-12-14, window 2026-12-07 to today) - UGC tags sweep, 4 items newer than the 2026-12-06T08:10:24 boundary (makeup_by_jyoti_datta 18126768071003097), 2 of which are already in the Media Library TEST pipeline (Megha/dkphotofilms, not duplicated here); also confirmed noorpainters reel was already viewed 2026-12-07 (file-identical thumbnail, not re-itemized) and surfaced one item (silverlining2405, DgkMdXXkcjf) that predates the boundary but was never individually written up last cycle - viewed directly now, genuinely new to this report",
+    "follow_up": "Next sweep boundary: nothing newer than 18111638594620620 (malhaar_rathod, 2026-12-13T07:59:29) found as of 2026-12-14."
   }
 }
