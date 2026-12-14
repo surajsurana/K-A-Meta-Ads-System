@@ -419,13 +419,6 @@
     "subject": "scripts/run-weekly-selfcheck.sh - EXECUTED - added KA_LOCK_WAIT_S=4500 override so weekly-selfcheck waits behind a running monthly-strategic-review instead of failing after 5min",
     "follow_up": "No further action needed. This fix only prevents the collision recurring on a future 2nd-of-month-falls-on-Wednesday date; no retroactive run needed since todays self-check already served as this weeks catch-up."
   },
-  "KL-2026-12-13-HEARTBEAT-DAILYCHECK": {
-    "id": "KL-2026-12-13-HEARTBEAT-DAILYCHECK",
-    "date": "2026-12-13",
-    "type": "observation",
-    "subject": "Daily heartbeat (2026-12-13) - account clean (account_status ACTIVE, 0 disapprovals, within budget ceiling at Rs7,614/Rs7,650, 100% female delivery, ages 22-55 compliant, no channel drift); due-now sweep found nothing due today; Media Library corrected count to 10 unreviewed instagram_auto items (brief estimated 9), 9 hold/reject, 1 duplicate re-surface of yesterday still-pending Megha Telegram ask, 1 new companion still from the same shoot bundled under that pending ask rather than a second ask; new-ad watch on Frozen Blue and the USA/Canada swap both continue KEEP RUNNING, neither at its dated fair_chance/review checkpoint yet",
-    "follow_up": "No live action pending - nothing crossed a decision threshold today. Next genuinely new decision points, whichever comes first: Frozen Blue 7-day fair_chance gate (~2026-12-15, carrying forward the rising cost-per-conversation trend and 92% prefill-only quality read); Broad Advantage+ day-7/day-11 rollback checks (2026-12-14/12-18); USA/Canada swap day-7 review (2026-12-17, carrying forward USA Cold Prospectings 0 conversions and the continuing Mustard Jacquard concentration); January-readiness budget hard checkpoint (2026-12-14). Separately: the Megha bridal-photo Telegram ask (message_id 629, KL-2026-12-12-CS-MEDIALIBRARY-SIXITEM-DISPOSITIONS) plus todays bundled companion still (KL-2026-12-13-CS-MEDIALIBRARY-MEGHA-COMPANION-BUNDLE) remain awaiting Suraj - re-raise both together at the next weekly review if still unanswered."
-  },
   "KL-2026-12-14-064330-MB-AUSTRALIA-GEOTEST-CEILING-BUILD": {
     "id": "KL-2026-12-14-064330-MB-AUSTRALIA-GEOTEST-CEILING-BUILD",
     "date": "2026-12-14",
@@ -433,12 +426,12 @@
     "subject": "Australia geo-test reactivation (ad set 52562820202180) + Meta Ads ceiling raise Rs7,650->Rs8,150/day",
     "follow_up": "marketing-lead: execute per Part J exactly, in one run, after Suraj's Telegram tap. Day-14 soft check, day-21 decision checkpoint, day-28 fallback per Part I - campaign-strategist/performance-analyst/lead-quality-analyst own those checks when due."
   },
-  "KL-2026-12-14-SOCIAL-MEDIALIBRARY-DAILYCHECK": {
-    "id": "KL-2026-12-14-SOCIAL-MEDIALIBRARY-DAILYCHECK",
+  "KL-2026-12-14-HEARTBEAT-DAILYCHECK": {
+    "id": "KL-2026-12-14-HEARTBEAT-DAILYCHECK",
     "date": "2026-12-14",
     "type": "observation",
-    "subject": "Daily Media Library check 2026-12-14 - 3 instagram_auto items triaged (0 manual uploads pending); correction to earlier-today UGC sweep claim about malhaar_rathod file availability",
-    "follow_up": "When the malhaar_rathod TEST disposition reaches a build step, use file 20261213T184510Z_ig_own_story_4051106334576558614.mp4 (own_story reshare, has real file) as the asset, not the tagged-entry file (none exists). No action needed on item 3 (already covered). Megha message_id 629 + companion remain awaiting Suraj's direct Telegram tap - do not re-send."
+    "subject": "Daily heartbeat (2026-12-14) - account clean (account_status ACTIVE, 0 disapprovals, 100% female delivery, ages 22-55 compliant, no channel drift); due-now sweep items both already resolved by the earlier weekly review that ran this morning; Media Library found 3 new instagram_auto items, 1 a real correction to todays content disposition (wrong source file assumed)",
+    "follow_up": "Next real dated decision points, whichever comes first: Broad Advantage+ next raise-eligibility re-check (2026-12-15, now that 7 days since the last raise will have passed); Frozen Blue 7-day fair_chance gate (around 2026-12-15); India Add to Cart 90D reactivation checkpoint (2026-12-16); USA/Canada lower-price swap day-7 review (2026-12-17); Frozen Blue 2-week stop-rule (around 2026-12-21/22). Separately: the Australia geo-test plus ceiling-raise plan (message_id 630) and the Megha bridal-photo ask (message_id 629) both remain awaiting Suraj via Telegram, unchanged from earlier today/yesterday - re-raise at the next weekly review if still unanswered. Whoever next picks up KL-2026-12-14-CS-CONTENTDISPOSITIONS item 1 (the malhaar_rathod TEST) must source the video from the 20261213T184510Z ig_own_story file, not the tagged entry."
   },
   "KL-2026-12-14-comment-batch": {
     "id": "KL-2026-12-14-comment-batch",
