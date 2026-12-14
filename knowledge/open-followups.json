@@ -433,12 +433,12 @@
     "subject": "Australia geo-test reactivation (ad set 52562820202180) + Meta Ads ceiling raise Rs7,650->Rs8,150/day",
     "follow_up": "marketing-lead: execute per Part J exactly, in one run, after Suraj's Telegram tap. Day-14 soft check, day-21 decision checkpoint, day-28 fallback per Part I - campaign-strategist/performance-analyst/lead-quality-analyst own those checks when due."
   },
-  "KL-2026-12-14-CS-CONTENTDISPOSITIONS": {
-    "id": "KL-2026-12-14-CS-CONTENTDISPOSITIONS",
+  "KL-2026-12-14-SOCIAL-MEDIALIBRARY-DAILYCHECK": {
+    "id": "KL-2026-12-14-SOCIAL-MEDIALIBRARY-DAILYCHECK",
     "date": "2026-12-14",
-    "type": "decision",
-    "subject": "Weekly review 2026-12-14 - five-way disposition on social-community-manager's content handoff (KL-2026-12-14-CS-HANDOFF): 3 UGC + 2 new own-content SKUs + 1 confidence-upgrade",
-    "follow_up": "Next interactive session: (a) pull frames for items 1-3 (Graph API thumbnail/thumbnails edge) and form the real vision-based brand-fit read before sending any Telegram Approve/Reject/Hold ask with the IG permalink included, per the standing mechanism; (b) creative-copywriter product-ID session for item 4 (new SKU) and the Rich Maroon cross-check for item 5; (c) creative-copywriter confidence-upgrade pass for item 6, folded into the next natural refresh of whichever ad runs KA-231026-013, not an urgent live swap."
+    "type": "observation",
+    "subject": "Daily Media Library check 2026-12-14 - 3 instagram_auto items triaged (0 manual uploads pending); correction to earlier-today UGC sweep claim about malhaar_rathod file availability",
+    "follow_up": "When the malhaar_rathod TEST disposition reaches a build step, use file 20261213T184510Z_ig_own_story_4051106334576558614.mp4 (own_story reshare, has real file) as the asset, not the tagged-entry file (none exists). No action needed on item 3 (already covered). Megha message_id 629 + companion remain awaiting Suraj's direct Telegram tap - do not re-send."
   },
   "KL-2026-12-14-comment-batch": {
     "id": "KL-2026-12-14-comment-batch",
