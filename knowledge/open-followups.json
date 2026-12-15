@@ -405,13 +405,6 @@
     "subject": "scripts/run-weekly-selfcheck.sh - EXECUTED - added KA_LOCK_WAIT_S=4500 override so weekly-selfcheck waits behind a running monthly-strategic-review instead of failing after 5min",
     "follow_up": "No further action needed. This fix only prevents the collision recurring on a future 2nd-of-month-falls-on-Wednesday date; no retroactive run needed since todays self-check already served as this weeks catch-up."
   },
-  "KL-2026-12-14-064330-MB-AUSTRALIA-GEOTEST-CEILING-BUILD": {
-    "id": "KL-2026-12-14-064330-MB-AUSTRALIA-GEOTEST-CEILING-BUILD",
-    "date": "2026-12-14",
-    "type": "decision",
-    "subject": "Australia geo-test reactivation (ad set 52562820202180) + Meta Ads ceiling raise Rs7,650->Rs8,150/day",
-    "follow_up": "marketing-lead: execute per Part J exactly, in one run, after Suraj's Telegram tap. Day-14 soft check, day-21 decision checkpoint, day-28 fallback per Part I - campaign-strategist/performance-analyst/lead-quality-analyst own those checks when due."
-  },
   "KL-2026-12-14-HEARTBEAT-DAILYCHECK": {
     "id": "KL-2026-12-14-HEARTBEAT-DAILYCHECK",
     "date": "2026-12-14",
@@ -432,5 +425,12 @@
     "type": "observation",
     "subject": "Daily heartbeat (2026-12-15) - account clean; three day-7 checkpoints resolved (Broad Advantage+ KEEP, Frozen Blue KEEP, Add to Cart 90D escalated to a validated re-pause plan sent for approval after diagnosing real audience exhaustion); Media Library 1 new instagram_auto item, not usable (no file, licensed-music block); stalled-content, unsent-plan, rollback-window, and new-launch-content sweeps all turned up nothing new",
     "follow_up": "Next real dated decision points, whichever comes first: Frozen Blue 2-week stop-rule (~2026-12-21/22); next weekly review (~2026-12-21) for Broad Advantage+ raise-eligibility and January-readiness follow-through. Separately, three items remain awaiting Suraj via Telegram, unchanged or newly added: Add to Cart 90D re-pause (message_id 633, new this cycle), Australia geo-test + ceiling raise (message_id 630, since 12-14), Megha bridal-photo TEST (message_id 629, since 12-12) - re-raise at the next weekly review if still unanswered. malhaar_rathod sourcing correction (KL-2026-12-14-CS-CONTENTDISPOSITIONS item 1) still needs a vision-capable interactive session before any Telegram ask - not actionable headlessly."
+  },
+  "KL-2026-12-15-MARKETING-LEAD-AUSTRALIA-GEOTEST-PARTIAL-BUILD": {
+    "id": "KL-2026-12-15-MARKETING-LEAD-AUSTRALIA-GEOTEST-PARTIAL-BUILD",
+    "date": "2026-12-15",
+    "type": "change",
+    "subject": "Australia geo-test: ceiling raised + ad set rebudgeted + old ad paused + new ad built PAUSED; activation WITHHELD (AU identity-verification compliance flag)",
+    "follow_up": "This needs Suraj/Business Manager action, not another automated retry: resolve the 'Universal regulation ads targeting regulated country without verified identities' requirement (verify advertiser and payer in Meta Business Manager) before Australia ad 52575966397980 (or any replacement) can be activated. Once verification is complete, a fresh run should re-GET ad 52575966397980's issues_info to confirm it has cleared, then run Part J Step 4 (activate) and Step 5 (log + product-map + experiment baseline) - no need to rebuild the ad or redo Steps 1-3."
   }
 }
