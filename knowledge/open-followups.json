@@ -426,25 +426,11 @@
     "subject": "Weekly review (2026-12-14) - comment sweep across the 25 most recent own posts since the 2026-12-07 boundary found 8 new unanswered routine price/availability comments, 1 new comment flagged individually (an IP/copying accusation, not routine), and confirmed the prior backlog of ~57 unanswered comments across these same 25 posts has still not been executed",
     "follow_up": "marketing-lead must re-GET each comment id + its replies edge immediately before executing (recurring staff-reply-race pattern on this account) and must show the batch to the user before executing per hard rule 3. The persistent non-execution of the comment-reply backlog (now 2 cycles running, 57 total unanswered) is worth a direct look at whatever is blocking it from actually running, separate from this cycles own 8 new items."
   },
-  "KL-2026-12-15-020040-MB-A2C90D-DIAGNOSIS-PAUSEPLAN": {
-    "id": "KL-2026-12-15-020040-MB-A2C90D-DIAGNOSIS-PAUSEPLAN",
+  "KL-2026-12-15-HEARTBEAT-DAILYCHECK": {
+    "id": "KL-2026-12-15-HEARTBEAT-DAILYCHECK",
     "date": "2026-12-15",
-    "type": "decision",
-    "subject": "India | Add to Cart 90D | Whatsapp Consult Test (ad set 52547119740980, campaign 6858349204776 Whatsapp Message | 29th Nov 2025) - DAY-7 DORMANCY DIAGNOSIS + VALIDATED RE-PAUSE PLAN",
-    "follow_up": "marketing-lead: execute on Suraj's Telegram approval - POST ad set 52547119740980 status=PAUSED. Fresh pre-check immediately before writing (status/effective_status/daily_budget must still read ACTIVE/ACTIVE/10000, else stop and re-verify). Post-write GET must show PAUSED/PAUSED/10000. Log a linked type=change entry on completion."
-  },
-  "KL-2026-12-15-CS-BROADADVPLUS-DAY7-KEEP": {
-    "id": "KL-2026-12-15-CS-BROADADVPLUS-DAY7-KEEP",
-    "date": "2026-12-15",
-    "type": "outcome",
-    "subject": "First Love | Broad Advantage+ | India (52535906903180) day-7 rollback check on the 2026-12-08 Rs1,000->Rs1,200/day raise: KEEP at Rs1,200/day, no rollback",
-    "follow_up": "Next raise-eligibility window for this ad set opens 7 days from the 2026-12-08 raise, i.e. today - defer any further winner-raise proposal to the next full weekly review where total-portfolio budget context is weighed, rather than proposing it standalone from this checkpoint."
-  },
-  "KL-2026-12-15-CS-FROZENBLUE-DAY7-KEEP": {
-    "id": "KL-2026-12-15-CS-FROZENBLUE-DAY7-KEEP",
-    "date": "2026-12-15",
-    "type": "outcome",
-    "subject": "First Love | Frozen Blue (KAFL017) Test | India (52574501984980) day-7 fair_chance check: KEEP RUNNING, pause gate not met",
-    "follow_up": "Re-check again once spend approaches or passes the Rs8,187 3x-normal threshold - at that point the pause gate becomes live and the same junk/cost/volume numbers, if still weak, would need a real keep/pause call rather than a too-early deferral."
+    "type": "observation",
+    "subject": "Daily heartbeat (2026-12-15) - account clean; three day-7 checkpoints resolved (Broad Advantage+ KEEP, Frozen Blue KEEP, Add to Cart 90D escalated to a validated re-pause plan sent for approval after diagnosing real audience exhaustion); Media Library 1 new instagram_auto item, not usable (no file, licensed-music block); stalled-content, unsent-plan, rollback-window, and new-launch-content sweeps all turned up nothing new",
+    "follow_up": "Next real dated decision points, whichever comes first: Frozen Blue 2-week stop-rule (~2026-12-21/22); next weekly review (~2026-12-21) for Broad Advantage+ raise-eligibility and January-readiness follow-through. Separately, three items remain awaiting Suraj via Telegram, unchanged or newly added: Add to Cart 90D re-pause (message_id 633, new this cycle), Australia geo-test + ceiling raise (message_id 630, since 12-14), Megha bridal-photo TEST (message_id 629, since 12-12) - re-raise at the next weekly review if still unanswered. malhaar_rathod sourcing correction (KL-2026-12-14-CS-CONTENTDISPOSITIONS item 1) still needs a vision-capable interactive session before any Telegram ask - not actionable headlessly."
   }
 }
