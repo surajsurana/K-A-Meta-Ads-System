@@ -433,6 +433,13 @@
     "subject": "Weekly review (2026-12-14) - comment sweep across the 25 most recent own posts since the 2026-12-07 boundary found 8 new unanswered routine price/availability comments, 1 new comment flagged individually (an IP/copying accusation, not routine), and confirmed the prior backlog of ~57 unanswered comments across these same 25 posts has still not been executed",
     "follow_up": "marketing-lead must re-GET each comment id + its replies edge immediately before executing (recurring staff-reply-race pattern on this account) and must show the batch to the user before executing per hard rule 3. The persistent non-execution of the comment-reply backlog (now 2 cycles running, 57 total unanswered) is worth a direct look at whatever is blocking it from actually running, separate from this cycles own 8 new items."
   },
+  "KL-2026-12-15-014950-PA-A2C90D-DAY7": {
+    "id": "KL-2026-12-15-014950-PA-A2C90D-DAY7",
+    "date": "2026-12-15",
+    "type": "observation",
+    "subject": "India | Add to Cart 90D | Whatsapp Consult Test | 18th Aug 2026 (52547119740980) - 7-day stop-rule fresh data since 2026-12-08 Rs100/day reactivation",
+    "follow_up": "If this adset continues to deliver near-zero spend for another several days despite remaining ACTIVE with no issues_info flag and a Rs100/day budget, escalate as a possible small/exhausted-audience delivery problem distinct from the original stop-rule question - re-check at next heartbeat."
+  },
   "KL-2026-12-15-LQ-DAY7CHECKPOINTS-THREEADSETS": {
     "id": "KL-2026-12-15-LQ-DAY7CHECKPOINTS-THREEADSETS",
     "date": "2026-12-15",
