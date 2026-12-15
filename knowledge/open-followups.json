@@ -433,11 +433,11 @@
     "subject": "India | Add to Cart 90D | Whatsapp Consult Test | 18th Aug 2026 (52547119740980) - 7-day stop-rule fresh data since 2026-12-08 Rs100/day reactivation",
     "follow_up": "If this adset continues to deliver near-zero spend for another several days despite remaining ACTIVE with no issues_info flag and a Rs100/day budget, escalate as a possible small/exhausted-audience delivery problem distinct from the original stop-rule question - re-check at next heartbeat."
   },
-  "KL-2026-12-15-LQ-DAY7CHECKPOINTS-THREEADSETS": {
-    "id": "KL-2026-12-15-LQ-DAY7CHECKPOINTS-THREEADSETS",
+  "KL-2026-12-15-CS-BROADADVPLUS-DAY7-KEEP": {
+    "id": "KL-2026-12-15-CS-BROADADVPLUS-DAY7-KEEP",
     "date": "2026-12-15",
-    "type": "observation",
-    "subject": "Day-7 lead-quality reads for three WhatsApp ad sets due today: Broad Advantage+ budget-raise rollback check, Add to Cart 90D reactivation, Frozen Blue (KAFL017) new-ad fair-chance",
-    "follow_up": "campaign-strategist: render the keep/rollback/pause call for all three using this plus the media-buyer/performance-analyst metrics (frequency, cost-per-conversation) not covered here. Add to Cart 90D's near-zero delivery (Rs89 of a Rs100/day budget over 7 days) may need a pacing/delivery check before any quality verdict is possible - n=2 is not a real read either way. Frozen Blue is now at a readable-but-thin n=21; re-check again in a few more days before treating 71.4% junk as settled."
+    "type": "outcome",
+    "subject": "First Love | Broad Advantage+ | India (52535906903180) day-7 rollback check on the 2026-12-08 Rs1,000->Rs1,200/day raise: KEEP at Rs1,200/day, no rollback",
+    "follow_up": "Next raise-eligibility window for this ad set opens 7 days from the 2026-12-08 raise, i.e. today - defer any further winner-raise proposal to the next full weekly review where total-portfolio budget context is weighed, rather than proposing it standalone from this checkpoint."
   }
 }
