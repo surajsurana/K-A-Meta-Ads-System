@@ -439,5 +439,12 @@
     "type": "outcome",
     "subject": "First Love | Broad Advantage+ | India (52535906903180) day-7 rollback check on the 2026-12-08 Rs1,000->Rs1,200/day raise: KEEP at Rs1,200/day, no rollback",
     "follow_up": "Next raise-eligibility window for this ad set opens 7 days from the 2026-12-08 raise, i.e. today - defer any further winner-raise proposal to the next full weekly review where total-portfolio budget context is weighed, rather than proposing it standalone from this checkpoint."
+  },
+  "KL-2026-12-15-CS-FROZENBLUE-DAY7-KEEP": {
+    "id": "KL-2026-12-15-CS-FROZENBLUE-DAY7-KEEP",
+    "date": "2026-12-15",
+    "type": "outcome",
+    "subject": "First Love | Frozen Blue (KAFL017) Test | India (52574501984980) day-7 fair_chance check: KEEP RUNNING, pause gate not met",
+    "follow_up": "Re-check again once spend approaches or passes the Rs8,187 3x-normal threshold - at that point the pause gate becomes live and the same junk/cost/volume numbers, if still weak, would need a real keep/pause call rather than a too-early deferral."
   }
 }
