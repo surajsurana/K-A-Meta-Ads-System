@@ -384,13 +384,6 @@
     "subject": "Weekly full-account review (2026-11-30 to 2026-12-06) - First Love | Broad Advantage+ | India (52535906903180) is now a clean winners_report WINNER for the first time, +20% raise proposal sitting unactioned",
     "follow_up": "campaign-strategist to render the actual disposition this cycle: propose the +20% ad-set raise per Sec3f (Rs1,000 to Rs1,200/day), weigh it against the creative-staleness caution already on record for the same ad set, and factor the below-minimum flag into the standing fewer-bigger-ad-sets consideration."
   },
-  "KL-2026-12-08-EXEC-BROADADVPLUS-012501": {
-    "id": "KL-2026-12-08-EXEC-BROADADVPLUS-012501",
-    "date": "2026-12-08",
-    "type": "change",
-    "subject": "EXECUTED KL-2026-12-07-012501: raised First Love | Broad Advantage+ | India (ad set 52535906903180) daily_budget Rs1,000->Rs1,200/day",
-    "follow_up": "Day-7 (by 2026-12-14) and day-11 (by 2026-12-18) rollback checks per plan's thresholds: revert 120000->100000 if frequency sustains above ~2.0x for 4+ consecutive days, or cost-per-messaging-conversation rises >30% sustained for 4+ consecutive days vs the pre-raise 14-day average, or lead-quality-analyst's next read shows junk rate/cost-per-serious-enquiry materially worse than this cycle's pass level (41.5% junk, Rs1,386/serious)."
-  },
   "KL-2026-12-08-FROZENBLUE-GOLIVE-EXEC": {
     "id": "KL-2026-12-08-FROZENBLUE-GOLIVE-EXEC",
     "date": "2026-12-08",
@@ -439,5 +432,12 @@
     "type": "observation",
     "subject": "Weekly review (2026-12-14) - comment sweep across the 25 most recent own posts since the 2026-12-07 boundary found 8 new unanswered routine price/availability comments, 1 new comment flagged individually (an IP/copying accusation, not routine), and confirmed the prior backlog of ~57 unanswered comments across these same 25 posts has still not been executed",
     "follow_up": "marketing-lead must re-GET each comment id + its replies edge immediately before executing (recurring staff-reply-race pattern on this account) and must show the batch to the user before executing per hard rule 3. The persistent non-execution of the comment-reply backlog (now 2 cycles running, 57 total unanswered) is worth a direct look at whatever is blocking it from actually running, separate from this cycles own 8 new items."
+  },
+  "KL-2026-12-15-LQ-DAY7CHECKPOINTS-THREEADSETS": {
+    "id": "KL-2026-12-15-LQ-DAY7CHECKPOINTS-THREEADSETS",
+    "date": "2026-12-15",
+    "type": "observation",
+    "subject": "Day-7 lead-quality reads for three WhatsApp ad sets due today: Broad Advantage+ budget-raise rollback check, Add to Cart 90D reactivation, Frozen Blue (KAFL017) new-ad fair-chance",
+    "follow_up": "campaign-strategist: render the keep/rollback/pause call for all three using this plus the media-buyer/performance-analyst metrics (frequency, cost-per-conversation) not covered here. Add to Cart 90D's near-zero delivery (Rs89 of a Rs100/day budget over 7 days) may need a pacing/delivery check before any quality verdict is possible - n=2 is not a real read either way. Frozen Blue is now at a readable-but-thin n=21; re-check again in a few more days before treating 71.4% junk as settled."
   }
 }
