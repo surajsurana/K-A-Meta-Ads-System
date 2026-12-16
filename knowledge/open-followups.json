@@ -447,6 +447,13 @@
     "subject": "Megha/@dkphotofilms bridal-editorial TEST disposition (KL-2026-12-12-CS-MEDIALIBRARY-SIXITEM-DISPOSITIONS item 6, plus companion KL-2026-12-13-CS-MEDIALIBRARY-MEGHA-COMPANION-BUNDLE) - re-check after Telegram expiry, re-send fresh",
     "follow_up": "If Approved: creative-copywriter picks up full Shopify+Stitchflow product identification at its next interactive session (not headless) per docs/architecture.md SS3d - the full process, since no SKU is tagged on either Megha image yet. Once identified, creative-copywriter briefs copy and media-buyer prepares a real new-ad-set build plan (women-only, ages 22-55, guardrail 15/16 compliant, gradual rollout) which comes back for its own separate Telegram approval before anything is built or spent. If Rejected or Held: no further action on either Megha image. If this expires again unanswered, re-check and re-send once more at the next weekly review rather than letting it lapse a third time silently."
   },
+  "KL-2026-12-16-CS-MEDIALIBRARY-SIMRANRLUTHRIA-TEST": {
+    "id": "KL-2026-12-16-CS-MEDIALIBRARY-SIMRANRLUTHRIA-TEST",
+    "date": "2026-12-16",
+    "type": "decision",
+    "subject": "Media Library - own Story 20261215T184511Z_ig_own_story_4052525644492317975.mp4 (@simranrluthria) - independent five-way disposition: TEST, second priority, with a correction to the initial single-frame read",
+    "follow_up": "If Approved: creative-copywriter picks up full Shopify+Stitchflow product identification at its next interactive session (per docs/architecture.md SS3d - cannot be done headlessly) for both colourways shown, using local file /home/kmetaads/ka-meta-ads-dashboard/media-library/20261215T184511Z_ig_own_story_4052525644492317975.mp4 as source; flag to creative-copywriter that the clip needs trimming (the outdoor/green segment is the stronger standalone asset; the indoor/maroon segment has the face obscured by a phone). Once identified, media-buyer prepares a PAUSED new-ad-set build plan (women-only, ages 22-55, guardrail 15/16 compliant, gradual rollout), returned for its own separate Telegram approval. If Rejected or Held: no further action."
+  },
   "KL-2026-12-16-WEEKLYSELFCHECK-DEC14DASHBOARDERRORBURST": {
     "id": "KL-2026-12-16-WEEKLYSELFCHECK-DEC14DASHBOARDERRORBURST",
     "date": "2026-12-16",
