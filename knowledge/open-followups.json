@@ -432,5 +432,12 @@
     "type": "change",
     "subject": "Australia geo-test: ceiling raised + ad set rebudgeted + old ad paused + new ad built PAUSED; activation WITHHELD (AU identity-verification compliance flag)",
     "follow_up": "This needs Suraj/Business Manager action, not another automated retry: resolve the 'Universal regulation ads targeting regulated country without verified identities' requirement (verify advertiser and payer in Meta Business Manager) before Australia ad 52575966397980 (or any replacement) can be activated. Once verification is complete, a fresh run should re-GET ad 52575966397980's issues_info to confirm it has cleared, then run Part J Step 4 (activate) and Step 5 (log + product-map + experiment baseline) - no need to rebuild the ad or redo Steps 1-3."
+  },
+  "KL-2026-12-16-WEEKLYSELFCHECK-DEC14DASHBOARDERRORBURST": {
+    "id": "KL-2026-12-16-WEEKLYSELFCHECK-DEC14DASHBOARDERRORBURST",
+    "date": "2026-12-16",
+    "type": "observation",
+    "subject": "Dashboard (live_server.py) had a ~4.5hr burst of Meta-call failures on 2026-12-14 (04:12-08:37 UTC) across several unrelated endpoints - not Meta API rate-limiting, cause not identified",
+    "follow_up": "Next interactive session (not this headless run - live_server.py is out of this run's fix scope, not git-tracked): check what the real Meta Graph API error response body was during 2026-12-14 04:12-08:37 UTC for the failing calls (country_insights /insights?breakdowns=country, Funnel warm/targeting lookups) - the dashboard log only captures Python's generic HTTPError string, not Meta's own error code/subcode/message, so the actual cause (token issue, a transient Meta-side problem, something else running on the droplet at the time) is still unknown. Not urgent - self-resolved after ~4.5 hours, fallback-to-last-known-good handled it gracefully, and it has not recurred at this density since."
   }
 }
