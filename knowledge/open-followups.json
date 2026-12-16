@@ -433,6 +433,13 @@
     "subject": "Daily heartbeat (2026-12-16) - account clean (account_status ACTIVE, 0 new disapprovals/WITH_ISSUES, 100% female delivery confirmed via live targeting fields not just buckets, ages 22-55 compliant, Instagram/Facebook/Status platform split flat); due-now sweep found nothing dated due today, but closed out one stale index entry (January-readiness checkpoint) that had been substantively resolved without a formal link; Media Library found 4 new instagram_auto items (2 holds, no file; 2 dispositioned TEST and sent to Telegram); the 2026-12-12 Megha TEST approval was found expired (timed out unanswered) and re-sent fresh",
     "follow_up": "Three Telegram approvals await Suraj: Megha TEST re-send (message_id 636), kajolunfiltered GRWM TEST (message_id 637), simranrluthria two-colourway TEST (message_id 638) - re-raise at the next weekly review if still unanswered by then, and watch for another expiry given 636 already expired once. Separately watch the USA/Canada swap batchs Mustard-Jacquard-dominates / Electric-Blue-zero-conversions pattern at its next natural checkpoint (day-7 would land ~2026-12-17). Next other dated decision points: Frozen Blue 2-week stop-rule (~2026-12-21/22); next weekly review (~2026-12-21) for Broad Advantage+ raise-eligibility."
   },
+  "KL-2026-12-16-MKT-MEDIALIBRARY-SIMRANRLUTHRIA-NOPRODUCT": {
+    "id": "KL-2026-12-16-MKT-MEDIALIBRARY-SIMRANRLUTHRIA-NOPRODUCT",
+    "date": "2026-12-16",
+    "type": "observation",
+    "subject": "Media Library - simranrluthria two-colourway own_story item - stopped at NEEDS_SESSION, no product linked yet",
+    "follow_up": "At creative-copywriters next interactive session, identify the product/SKU for both colourways (maroon halter-neck lace gown and sage/olive-green same-design colourway) shown in 20261215T184511Z_ig_own_story_4052525644492317975.mp4 using Shopify tool access, per docs/architecture.md SS3d. Once a product is linked, this plan can be re-approved/re-run and will then pick up the creative-copywriter + media-buyer continuous-flow path (steps 14-15 of the execution rules)."
+  },
   "KL-2026-12-16-WEEKLYSELFCHECK-DEC14DASHBOARDERRORBURST": {
     "id": "KL-2026-12-16-WEEKLYSELFCHECK-DEC14DASHBOARDERRORBURST",
     "date": "2026-12-16",
