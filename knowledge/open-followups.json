@@ -328,13 +328,6 @@
     "subject": "Staff DM-redirect WhatsApp-only-policy violation - 5th confirmed post-escalation recurrence",
     "follow_up": "Recommend surfacing to Suraj directly as a plain FYI again, noting this is now the 5th recurrence - repeated logging alone has not changed the behavior across 4 prior recurrences. Continue the standing watch next cycle for a 6th recurrence."
   },
-  "KL-2026-12-02-CS-JANREADINESS-TOOEARLYWATCHITEM": {
-    "id": "KL-2026-12-02-CS-JANREADINESS-TOOEARLYWATCHITEM",
-    "date": "2026-12-02",
-    "type": "decision",
-    "subject": "January 2027 budget readiness (KL-2026-12-02-PA-JANSEASONALITY-BUDGETREADINESS-FLAG): too early to propose a step-up today - naming it a named watch-item for the next 1-2 weekly reviews, with a hard checkpoint by the 2026-12-14 weekly review given Januarys lead time; flagging that a future increase should weight higher-AOV lines given Novembers value miss",
-    "follow_up": "Next weekly review (~2026-12-07): re-check 30-day ROAS against its 90-day level - if it holds flat or improves a second consecutive time, propose a January-readiness step-up then (with the standard four-part budget statement) weighted toward higher-AOV lines. Hard checkpoint by the 2026-12-14 review: regardless of the ROAS readings state at that point, explicitly raise the January lead-time tradeoff with Suraj rather than let the HOLD continue silently past the point where a step-up could still land with proper runway before January 1."
-  },
   "KL-2026-12-02-HEARTBEAT-DAILYCHECK": {
     "id": "KL-2026-12-02-HEARTBEAT-DAILYCHECK",
     "date": "2026-12-02",
@@ -453,6 +446,13 @@
     "type": "decision",
     "subject": "Media Library - own Story 20261215T184511Z_ig_own_story_4052525644492317975.mp4 (@simranrluthria) - independent five-way disposition: TEST, second priority, with a correction to the initial single-frame read",
     "follow_up": "If Approved: creative-copywriter picks up full Shopify+Stitchflow product identification at its next interactive session (per docs/architecture.md SS3d - cannot be done headlessly) for both colourways shown, using local file /home/kmetaads/ka-meta-ads-dashboard/media-library/20261215T184511Z_ig_own_story_4052525644492317975.mp4 as source; flag to creative-copywriter that the clip needs trimming (the outdoor/green segment is the stronger standalone asset; the indoor/maroon segment has the face obscured by a phone). Once identified, media-buyer prepares a PAUSED new-ad-set build plan (women-only, ages 22-55, guardrail 15/16 compliant, gradual rollout), returned for its own separate Telegram approval. If Rejected or Held: no further action."
+  },
+  "KL-2026-12-16-MKT-JANREADINESS-CLOSE": {
+    "id": "KL-2026-12-16-MKT-JANREADINESS-CLOSE",
+    "date": "2026-12-16",
+    "type": "outcome",
+    "subject": "January 2027 budget-readiness hard checkpoint (KL-2026-12-02-CS-JANREADINESS-TOOEARLYWATCHITEM, due by the 2026-12-14 weekly review) - CLOSED, substantively met by that same reviews S3e budget call, no separate action needed",
+    "follow_up": "No live action pending. If a future January-readiness question comes up, it is a fresh decision point (e.g. whether the ceiling needs a further step for January itself), not a reopening of this closed checkpoint."
   },
   "KL-2026-12-16-WEEKLYSELFCHECK-DEC14DASHBOARDERRORBURST": {
     "id": "KL-2026-12-16-WEEKLYSELFCHECK-DEC14DASHBOARDERRORBURST",
