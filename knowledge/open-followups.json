@@ -398,6 +398,13 @@
     "subject": "scripts/run-weekly-selfcheck.sh - EXECUTED - added KA_LOCK_WAIT_S=4500 override so weekly-selfcheck waits behind a running monthly-strategic-review instead of failing after 5min",
     "follow_up": "No further action needed. This fix only prevents the collision recurring on a future 2nd-of-month-falls-on-Wednesday date; no retroactive run needed since todays self-check already served as this weeks catch-up."
   },
+  "KL-2026-12-12-CS-MEDIALIBRARY-SIXITEM-DISPOSITIONS": {
+    "id": "KL-2026-12-12-CS-MEDIALIBRARY-SIXITEM-DISPOSITIONS",
+    "date": "2026-12-12",
+    "type": "decision",
+    "subject": "Media Library - 6 new instagram_auto items collected night of 2026-12-11, all unreviewed/never reported before - independent five-way disposition per item",
+    "follow_up": "If Approved (item 6 TEST ask via Telegram): creative-copywriter picks up full Shopify+Stitchflow product identification at its next interactive session (not headless) per docs/architecture.md SS3d - the full process, not the Media Library exception, since no SKU is tagged yet. Once identified, creative-copywriter briefs copy and media-buyer prepares a real new-ad-set build plan (women-only, ages 22-55, guardrail 15/16 compliant, gradual rollout) which comes back for its own separate Telegram approval before anything is built or spent. If Rejected or Held: no further action on item 6. Items 1/2: no action pending unless the original raw footage is located internally and uploaded to Your uploads - revisit disposition only then. Item 3: candidate for a fresh-Instagram-fetch attempt at next build-time pass (within the 30-day window, collected 2026-12-11); if recovered, lean organic repost first, paid-ad use secondary. Item 4: no action - rejected, fully superseded by item 6. Item 5: low-priority fresh-fetch candidate only; if recovered, route to social-community-manager for organic-repost consideration, not to creative-copywriter for an ad build. Separately: if/when social-community-manager's own 2026-12-12 Media Library handoff is logged to the learning log, link it back to this entry."
+  },
   "KL-2026-12-14-HEARTBEAT-DAILYCHECK": {
     "id": "KL-2026-12-14-HEARTBEAT-DAILYCHECK",
     "date": "2026-12-14",
