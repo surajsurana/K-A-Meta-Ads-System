@@ -461,11 +461,11 @@
     "subject": "Media Library Item A - own Story 20261216T184510Z_ig_own_story_4053330888946577637.mp4 (@karishmaashita, sage/olive hand-embellished off-shoulder blouse+dupatta) - split out from the bundled entry for its own single Telegram approval",
     "follow_up": "Pending Suraj's Telegram tap (Approve/Reject/Hold) via send-telegram-approval.sh. Approve authorizes creative-copywriter's interactive SKU-identification session only, not a live Meta change by itself."
   },
-  "KL-2026-12-17-CS-MEDIALIBRARY-ITEMB-DISPOSITION": {
-    "id": "KL-2026-12-17-CS-MEDIALIBRARY-ITEMB-DISPOSITION",
+  "KL-2026-12-17-SCM-REPOST-ITEMB-FEED": {
+    "id": "KL-2026-12-17-SCM-REPOST-ITEMB-FEED",
     "date": "2026-12-17",
     "type": "decision",
-    "subject": "Media Library Item B - tagged photo 20261216T184512Z_ig_tagged_Dg_xpebFI5C.jpg (@makeupbynikkisharma, royal-blue structured saree-gown) - split out from the bundled entry for its own single Telegram approval",
-    "follow_up": "Pending Suraj's Telegram tap (Approve/Reject/Hold) via send-telegram-approval.sh. Approve authorizes creative-copywriter's interactive SKU-identification session only, not a live Meta change by itself. Organic-repost question for this item is separate and not covered by this approval."
+    "subject": "Organic repost of tagged UGC photo from @makeupbynikkisharma (royal-blue structured saree-gown) to Feed - paired with a Story alternative, Suraj's choice which (or both/neither)",
+    "follow_up": "Pending Suraj's Telegram tap (Feed / Story / Reject / Hold) via scripts/send-telegram-approval-repost-choice.sh KL-2026-12-17-SCM-REPOST-ITEMB-FEED KL-2026-12-17-SCM-REPOST-ITEMB-STORY. This is separate from and does not resolve the same item's paid-ad TEST question already sent (Telegram message_id 641)."
   }
 }
