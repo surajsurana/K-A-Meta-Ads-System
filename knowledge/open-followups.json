@@ -460,5 +460,12 @@
     "type": "decision",
     "subject": "Media Library Item A - own Story 20261216T184510Z_ig_own_story_4053330888946577637.mp4 (@karishmaashita, sage/olive hand-embellished off-shoulder blouse+dupatta) - split out from the bundled entry for its own single Telegram approval",
     "follow_up": "Pending Suraj's Telegram tap (Approve/Reject/Hold) via send-telegram-approval.sh. Approve authorizes creative-copywriter's interactive SKU-identification session only, not a live Meta change by itself."
+  },
+  "KL-2026-12-17-HEARTBEAT-DAILYCHECK": {
+    "id": "KL-2026-12-17-HEARTBEAT-DAILYCHECK",
+    "date": "2026-12-17",
+    "type": "observation",
+    "subject": "Daily heartbeat (2026-12-17) - account clean (account_status ACTIVE, 0 disapprovals, within budget ceiling, 100% female/22-55-compliant delivery except a trivial known Profile Visits bucket quirk); USCA swap day-7 reviewed (keep running both countries); Media Library 5 instagram_auto items triaged, 2 new Telegram approvals + 1 repost pair sent",
+    "follow_up": "Next dated decision points, whichever comes first: USCA swap day-14 review (2026-12-24, both countries + Electric Blue Victorian fair_chance re-check); Frozen Blue 2-week stop-rule (~2026-12-21/22); Broad Advantage+ next raise-eligibility re-check (next weekly review, ~2026-12-21); Australia ad still blocked pending Suraj/Business Manager verification, re-check issues_info whenever that's done. Five Telegram approvals now pending from today (640 Item A TEST, 641 Item B TEST, 642 Item B Feed repost, 643 Item B Story repost) plus three carried from 2026-12-16 (636 Megha re-send, 637 kajolunfiltered, 638 simranrluthria) - re-raise any still unanswered at the next weekly review (~2026-12-21). scripts/send-telegram-approval-repost-choice.sh's BUTTON_DATA_INVALID bug (now confirmed twice live) still needs its actual fix at the next interactive session or weekly self-check."
   }
 }
