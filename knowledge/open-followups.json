@@ -447,12 +447,12 @@
     "subject": "Dashboard (live_server.py) had a ~4.5hr burst of Meta-call failures on 2026-12-14 (04:12-08:37 UTC) across several unrelated endpoints - not Meta API rate-limiting, cause not identified",
     "follow_up": "Next interactive session (not this headless run - live_server.py is out of this run's fix scope, not git-tracked): check what the real Meta Graph API error response body was during 2026-12-14 04:12-08:37 UTC for the failing calls (country_insights /insights?breakdowns=country, Funnel warm/targeting lookups) - the dashboard log only captures Python's generic HTTPError string, not Meta's own error code/subcode/message, so the actual cause (token issue, a transient Meta-side problem, something else running on the droplet at the time) is still unknown. Not urgent - self-resolved after ~4.5 hours, fallback-to-last-known-good handled it gracefully, and it has not recurred at this density since."
   },
-  "KL-2026-12-17-CS-MEDIALIBRARY-TWOITEM-DISPOSITIONS": {
-    "id": "KL-2026-12-17-CS-MEDIALIBRARY-TWOITEM-DISPOSITIONS",
+  "KL-2026-12-17-CS-MEDIALIBRARY-ITEMA-DISPOSITION": {
+    "id": "KL-2026-12-17-CS-MEDIALIBRARY-ITEMA-DISPOSITION",
     "date": "2026-12-17",
     "type": "decision",
-    "subject": "Media Library two new items (collected night of 2026-12-16) - independent five-way disposition on each, own frame/image reads performed directly",
-    "follow_up": "Pending Suraj's Telegram tap (Approve/Reject/Hold) on each item via send-telegram-approval.sh, with the direct IG link included for Item B (live) and the saved Media Library file referenced for Item A (original Story link likely already expired). Approve on either authorizes creative-copywriter's interactive SKU-identification session, not a live Meta change by itself. Item B's organic-repost question is separate from its ad-TEST disposition and needs its own approval."
+    "subject": "Media Library Item A - own Story 20261216T184510Z_ig_own_story_4053330888946577637.mp4 (@karishmaashita, sage/olive hand-embellished off-shoulder blouse+dupatta) - split out from the bundled entry for its own single Telegram approval",
+    "follow_up": "Pending Suraj's Telegram tap (Approve/Reject/Hold) via send-telegram-approval.sh. Approve authorizes creative-copywriter's interactive SKU-identification session only, not a live Meta change by itself."
   },
   "KL-2026-12-17-CS-USCASWAP-DAY7-DISPOSITION": {
     "id": "KL-2026-12-17-CS-USCASWAP-DAY7-DISPOSITION",
