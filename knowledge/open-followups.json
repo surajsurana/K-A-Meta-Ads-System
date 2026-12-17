@@ -153,13 +153,6 @@
     "subject": "October 2026 sales target recheck (held plan KL-2026-10-27-114404, follow_up due today) - fresh MTD 85 orders/Rs67.36L, value trajectory diverging further above the suggested Rs62L target; orders pace still roughly brackets the suggested 94",
     "follow_up": "Resend/supersede decision for the held plan remains upstream (marketing-lead/Suraj), not decided here. If the value gap keeps widening at this rate through month-end, the next review (post-month-close) should report the final MTD figure against both the suggested Rs62L and whatever figure (if any) Suraj ultimately sets."
   },
-  "KL-2026-10-29-SCRIPTBUG-REPOSTCHOICE-BUTTONDATA": {
-    "id": "KL-2026-10-29-SCRIPTBUG-REPOSTCHOICE-BUTTONDATA",
-    "date": "2026-10-29",
-    "type": "observation",
-    "subject": "scripts/send-telegram-approval-repost-choice.sh fails with BUTTON_DATA_INVALID on long descriptive plan ids",
-    "follow_up": "Fix scripts/send-telegram-approval-repost-choice.sh (or telegram_approval_listener.py handle_paired_callback_query) to use a short opaque token for the combined Reject/Hold buttons instead of encoding both full plan ids directly, so this does not recur whenever a repost-choice pair happens to use longer descriptive ids."
-  },
   "KL-2026-10-31-SCM-AMBIGUOUS-5TH": {
     "id": "KL-2026-10-31-SCM-AMBIGUOUS-5TH",
     "date": "2026-10-31",
@@ -467,19 +460,5 @@
     "type": "decision",
     "subject": "Media Library Item A - own Story 20261216T184510Z_ig_own_story_4053330888946577637.mp4 (@karishmaashita, sage/olive hand-embellished off-shoulder blouse+dupatta) - split out from the bundled entry for its own single Telegram approval",
     "follow_up": "Pending Suraj's Telegram tap (Approve/Reject/Hold) via send-telegram-approval.sh. Approve authorizes creative-copywriter's interactive SKU-identification session only, not a live Meta change by itself."
-  },
-  "KL-2026-12-17-SCM-REPOST-ITEMB-FEED": {
-    "id": "KL-2026-12-17-SCM-REPOST-ITEMB-FEED",
-    "date": "2026-12-17",
-    "type": "decision",
-    "subject": "Organic repost of tagged UGC photo from @makeupbynikkisharma (royal-blue structured saree-gown) to Feed - paired with a Story alternative, Suraj's choice which (or both/neither)",
-    "follow_up": "Pending Suraj's Telegram tap (Feed / Story / Reject / Hold) via scripts/send-telegram-approval-repost-choice.sh KL-2026-12-17-SCM-REPOST-ITEMB-FEED KL-2026-12-17-SCM-REPOST-ITEMB-STORY. This is separate from and does not resolve the same item's paid-ad TEST question already sent (Telegram message_id 641)."
-  },
-  "KL-2026-12-17-SCM-REPOST-ITEMB-STORY": {
-    "id": "KL-2026-12-17-SCM-REPOST-ITEMB-STORY",
-    "date": "2026-12-17",
-    "type": "decision",
-    "subject": "Organic repost of tagged UGC photo from @makeupbynikkisharma (royal-blue structured saree-gown) to Story - paired with a Feed alternative, Suraj's choice which (or both/neither)",
-    "follow_up": "Pending Suraj's Telegram tap (Feed / Story / Reject / Hold) via scripts/send-telegram-approval-repost-choice.sh KL-2026-12-17-SCM-REPOST-ITEMB-FEED KL-2026-12-17-SCM-REPOST-ITEMB-STORY. This is separate from and does not resolve the same item's paid-ad TEST question already sent (Telegram message_id 641)."
   }
 }
