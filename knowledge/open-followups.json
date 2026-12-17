@@ -447,6 +447,13 @@
     "subject": "Dashboard (live_server.py) had a ~4.5hr burst of Meta-call failures on 2026-12-14 (04:12-08:37 UTC) across several unrelated endpoints - not Meta API rate-limiting, cause not identified",
     "follow_up": "Next interactive session (not this headless run - live_server.py is out of this run's fix scope, not git-tracked): check what the real Meta Graph API error response body was during 2026-12-14 04:12-08:37 UTC for the failing calls (country_insights /insights?breakdowns=country, Funnel warm/targeting lookups) - the dashboard log only captures Python's generic HTTPError string, not Meta's own error code/subcode/message, so the actual cause (token issue, a transient Meta-side problem, something else running on the droplet at the time) is still unknown. Not urgent - self-resolved after ~4.5 hours, fallback-to-last-known-good handled it gracefully, and it has not recurred at this density since."
   },
+  "KL-2026-12-17-072945-MB-ELECTRICBLUE-FAIRCHANCE-CHECK": {
+    "id": "KL-2026-12-17-072945-MB-ELECTRICBLUE-FAIRCHANCE-CHECK",
+    "date": "2026-12-17",
+    "type": "decision",
+    "subject": "Electric Blue Victorian (Lower-Price Swap creative) - fair_chance pause-candidate gate check across all 4 placements, per campaign-strategist's conditional routing (KL-2026-12-17-CS-USCASWAP-DAY7-DISPOSITION)",
+    "follow_up": "Day-14 review due 2026-12-24: re-pull Electric Blue Victorian's fair_chance verdict (winners_report.py) in these same 4 placements before any pause/keep call."
+  },
   "KL-2026-12-17-CS-MEDIALIBRARY-ITEMA-DISPOSITION": {
     "id": "KL-2026-12-17-CS-MEDIALIBRARY-ITEMA-DISPOSITION",
     "date": "2026-12-17",
@@ -460,12 +467,5 @@
     "type": "decision",
     "subject": "Media Library Item B - tagged photo 20261216T184512Z_ig_tagged_Dg_xpebFI5C.jpg (@makeupbynikkisharma, royal-blue structured saree-gown) - split out from the bundled entry for its own single Telegram approval",
     "follow_up": "Pending Suraj's Telegram tap (Approve/Reject/Hold) via send-telegram-approval.sh. Approve authorizes creative-copywriter's interactive SKU-identification session only, not a live Meta change by itself. Organic-repost question for this item is separate and not covered by this approval."
-  },
-  "KL-2026-12-17-CS-USCASWAP-DAY7-DISPOSITION": {
-    "id": "KL-2026-12-17-CS-USCASWAP-DAY7-DISPOSITION",
-    "date": "2026-12-17",
-    "type": "decision",
-    "subject": "USA/Canada lower-price-swap (KL-2026-12-10-EXP-USCA-LOWERPRICE-SWAP) day-7 stop-rule review - KEEP RUNNING both countries as-is; Electric Blue Victorian flagged as a distinct watch item with a conditional next step, not yet a pause",
-    "follow_up": "Day-14 review due 2026-12-24 per the original experiment's cadence (unchanged). Named check item for that review: Electric Blue Victorian per-ad fair_chance verdict in all 4 ad sets - if media-buyer's conditional check (routed today) finds fair chance already used with 0-1 serious before then, act on it immediately rather than waiting for day-14; otherwise resolve it as part of the day-14 review."
   }
 }
