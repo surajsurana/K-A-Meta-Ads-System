@@ -467,5 +467,12 @@
     "type": "decision",
     "subject": "Organic repost of tagged UGC photo from @makeupbynikkisharma (royal-blue structured saree-gown) to Feed - paired with a Story alternative, Suraj's choice which (or both/neither)",
     "follow_up": "Pending Suraj's Telegram tap (Feed / Story / Reject / Hold) via scripts/send-telegram-approval-repost-choice.sh KL-2026-12-17-SCM-REPOST-ITEMB-FEED KL-2026-12-17-SCM-REPOST-ITEMB-STORY. This is separate from and does not resolve the same item's paid-ad TEST question already sent (Telegram message_id 641)."
+  },
+  "KL-2026-12-17-SCM-REPOST-ITEMB-STORY": {
+    "id": "KL-2026-12-17-SCM-REPOST-ITEMB-STORY",
+    "date": "2026-12-17",
+    "type": "decision",
+    "subject": "Organic repost of tagged UGC photo from @makeupbynikkisharma (royal-blue structured saree-gown) to Story - paired with a Feed alternative, Suraj's choice which (or both/neither)",
+    "follow_up": "Pending Suraj's Telegram tap (Feed / Story / Reject / Hold) via scripts/send-telegram-approval-repost-choice.sh KL-2026-12-17-SCM-REPOST-ITEMB-FEED KL-2026-12-17-SCM-REPOST-ITEMB-STORY. This is separate from and does not resolve the same item's paid-ad TEST question already sent (Telegram message_id 641)."
   }
 }
