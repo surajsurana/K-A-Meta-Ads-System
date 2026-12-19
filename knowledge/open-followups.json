@@ -370,13 +370,6 @@
     "subject": "Weekly full-account review (2026-11-30 to 2026-12-06) - First Love | Broad Advantage+ | India (52535906903180) is now a clean winners_report WINNER for the first time, +20% raise proposal sitting unactioned",
     "follow_up": "campaign-strategist to render the actual disposition this cycle: propose the +20% ad-set raise per Sec3f (Rs1,000 to Rs1,200/day), weigh it against the creative-staleness caution already on record for the same ad set, and factor the below-minimum flag into the standing fewer-bigger-ad-sets consideration."
   },
-  "KL-2026-12-09-015300-DISKSPACE-RESOLVED": {
-    "id": "KL-2026-12-09-015300-DISKSPACE-RESOLVED",
-    "date": "2026-12-09",
-    "type": "outcome",
-    "subject": "Disk-space collector blackout (KL-2026-12-02-SCM-DISKSPACE-ROOTCAUSE-MONTHLOSS, re-escalated KL-2026-12-08-015010) - RESOLVED, someone freed space on 2026-12-08",
-    "follow_up": "Still worth doing, not urgent: harden scripts/instagram_collect.py per the original 2026-12-02 recommendation (persist skipped ig_media_ids past the 3-day LOOKBACK window) so a future low-disk incident degrades to delayed instead of permanently lost. No further daily re-verification needed now that the collector has shown one clean run - revert to checking only if a future Media Library sweep finds low-disk skips again."
-  },
   "KL-2026-12-09-CS-FROZENBLUE-NEWADWATCH-KEEP": {
     "id": "KL-2026-12-09-CS-FROZENBLUE-NEWADWATCH-KEEP",
     "date": "2026-12-09",
@@ -467,5 +460,12 @@
     "type": "observation",
     "subject": "Daily heartbeat (2026-12-17) - account clean (account_status ACTIVE, 0 disapprovals, within budget ceiling, 100% female/22-55-compliant delivery except a trivial known Profile Visits bucket quirk); USCA swap day-7 reviewed (keep running both countries); Media Library 5 instagram_auto items triaged, 2 new Telegram approvals + 1 repost pair sent",
     "follow_up": "Next dated decision points, whichever comes first: USCA swap day-14 review (2026-12-24, both countries + Electric Blue Victorian fair_chance re-check); Frozen Blue 2-week stop-rule (~2026-12-21/22); Broad Advantage+ next raise-eligibility re-check (next weekly review, ~2026-12-21); Australia ad still blocked pending Suraj/Business Manager verification, re-check issues_info whenever that's done. Five Telegram approvals now pending from today (640 Item A TEST, 641 Item B TEST, 642 Item B Feed repost, 643 Item B Story repost) plus three carried from 2026-12-16 (636 Megha re-send, 637 kajolunfiltered, 638 simranrluthria) - re-raise any still unanswered at the next weekly review (~2026-12-21). scripts/send-telegram-approval-repost-choice.sh's BUTTON_DATA_INVALID bug (now confirmed twice live) still needs its actual fix at the next interactive session or weekly self-check."
+  },
+  "KL-2026-12-19-HEARTBEAT-DISKSPACE-RECURRED": {
+    "id": "KL-2026-12-19-HEARTBEAT-DISKSPACE-RECURRED",
+    "date": "2026-12-19",
+    "type": "observation",
+    "subject": "Disk-space low-disk skips have recurred (small scale) - trigger condition from KL-2026-12-09-015300-DISKSPACE-RESOLVED follow_up met, re-escalating per its own instruction",
+    "follow_up": "Re-check df -h and instagram-collect-cron.log on the next Media Library heartbeat; if the skip count or frequency grows (more than 1/night, or appears on 3+ consecutive nights), treat as a real re-escalation level finding (not just a repeat FYI) since the 3-day LOOKBACK window is what converts a delayed item into a permanently lost one. If disk stabilizes/clears, log a resolved outcome same as KL-2026-12-09-015300-DISKSPACE-RESOLVED."
   }
 }
