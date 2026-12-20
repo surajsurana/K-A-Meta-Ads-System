@@ -460,5 +460,12 @@
     "type": "observation",
     "subject": "Daily heartbeat (2026-12-19) - account clean (account_status ACTIVE, 0 disapprovals/WITH_ISSUES among anything spending, 0% male delivery and ages 22-55 compliant across all 12 active ad sets, within budget ceiling at Rs7,514/8,150 committed); due-now sweep found nothing dated due today; Media Library 0+0 unreviewed but surfaced a real recurrence (disk-space low-disk skips, small scale) already escalated and logged separately",
     "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Frozen Blue 2-week stop-rule (~2026-12-21/22), Broad Advantage+ raise-eligibility at the next weekly review (~2026-12-21), or USCA swap day-14 review incl. Electric Blue Victorian fair_chance re-check (2026-12-24). Disk-space: re-check next heartbeat regardless of whether Suraj has acted; treat as a real re-escalation (not just another FYI) if the skip count grows past 1/night or persists 3+ consecutive nights. Five-plus Telegram approvals remain pending from 2026-12-16/17 (kajolunfiltered held, simranrluthria needs_session, Item A/B dispositions, Item B reposts) - re-raise any still unanswered at the next weekly review (~2026-12-21)."
+  },
+  "KL-2026-12-20-HEARTBEAT-DISKSPACE-REESCALATED": {
+    "id": "KL-2026-12-20-HEARTBEAT-DISKSPACE-REESCALATED",
+    "date": "2026-12-20",
+    "type": "observation",
+    "subject": "Disk-space low-disk skips (KL-2026-12-19-HEARTBEAT-DISKSPACE-RECURRED) have now met the stated re-escalation threshold - both conditions, not just one",
+    "follow_up": "Needs a human (Suraj or an engineer) to free disk space on the droplet now - this is the 3rd distinct escalation of the same underlying issue (2026-12-02, 2026-12-08, 2026-12-19, now this one on 2026-12-20) with the issue still live and worsening in frequency/count even though not yet at the original month-long-outage scale. Re-check df -h and instagram-collect-cron.log on every subsequent Media Library heartbeat until resolved; if a run shows skipped for low disk: 0 and a normal saved-item count, log a resolved outcome same as KL-2026-12-09-015300-DISKSPACE-RESOLVED. The still-open hardening recommendation (persist skipped ig_media_ids past the 3-day LOOKBACK window so a future low-disk incident degrades to delayed instead of permanently lost) remains unimplemented and is now more clearly warranted given this is the second time the same failure mode has recurred."
   }
 }
