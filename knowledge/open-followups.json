@@ -440,25 +440,11 @@
     "subject": "Media Library Item A - own Story 20261216T184510Z_ig_own_story_4053330888946577637.mp4 (@karishmaashita, sage/olive hand-embellished off-shoulder blouse+dupatta) - split out from the bundled entry for its own single Telegram approval",
     "follow_up": "Pending Suraj's Telegram tap (Approve/Reject/Hold) via send-telegram-approval.sh. Approve authorizes creative-copywriter's interactive SKU-identification session only, not a live Meta change by itself."
   },
-  "KL-2026-12-19-HEARTBEAT-DAILYCHECK": {
-    "id": "KL-2026-12-19-HEARTBEAT-DAILYCHECK",
-    "date": "2026-12-19",
-    "type": "observation",
-    "subject": "Daily heartbeat (2026-12-19) - account clean (account_status ACTIVE, 0 disapprovals/WITH_ISSUES among anything spending, 0% male delivery and ages 22-55 compliant across all 12 active ad sets, within budget ceiling at Rs7,514/8,150 committed); due-now sweep found nothing dated due today; Media Library 0+0 unreviewed but surfaced a real recurrence (disk-space low-disk skips, small scale) already escalated and logged separately",
-    "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Frozen Blue 2-week stop-rule (~2026-12-21/22), Broad Advantage+ raise-eligibility at the next weekly review (~2026-12-21), or USCA swap day-14 review incl. Electric Blue Victorian fair_chance re-check (2026-12-24). Disk-space: re-check next heartbeat regardless of whether Suraj has acted; treat as a real re-escalation (not just another FYI) if the skip count grows past 1/night or persists 3+ consecutive nights. Five-plus Telegram approvals remain pending from 2026-12-16/17 (kajolunfiltered held, simranrluthria needs_session, Item A/B dispositions, Item B reposts) - re-raise any still unanswered at the next weekly review (~2026-12-21)."
-  },
-  "KL-2026-12-20-153912": {
-    "id": "KL-2026-12-20-153912",
-    "date": "2026-12-20",
-    "type": "decision",
-    "subject": "Loomière | IG Engaged 365D & Followers | WhatsApp | India (52564357579980) - restrict placements to Instagram-only, removing Facebook and WhatsApp Status; no budget/gender/age change (already compliant)",
-    "follow_up": "Day-3/4 watch (about 2026-12-23/24): performance-analyst re-checks delivery volume and cost per messaging conversation against the stated baseline (Rs50.88/conversation, ~Rs200/day delivery); lead-quality-analyst re-checks serious-or-better rate on this ad set's Instagram-only taps once labels mature. Roll back per the stated criteria if volume collapses or cost rises sharply without an offsetting quality gain; otherwise close the watch as a successful placement restriction, consistent with the rest of the account's 2026-10-28 standard."
-  },
-  "KL-2026-12-20-HEARTBEAT-DISKSPACE-REESCALATED": {
-    "id": "KL-2026-12-20-HEARTBEAT-DISKSPACE-REESCALATED",
+  "KL-2026-12-20-HEARTBEAT-DAILYCHECK": {
+    "id": "KL-2026-12-20-HEARTBEAT-DAILYCHECK",
     "date": "2026-12-20",
     "type": "observation",
-    "subject": "Disk-space low-disk skips (KL-2026-12-19-HEARTBEAT-DISKSPACE-RECURRED) have now met the stated re-escalation threshold - both conditions, not just one",
-    "follow_up": "Needs a human (Suraj or an engineer) to free disk space on the droplet now - this is the 3rd distinct escalation of the same underlying issue (2026-12-02, 2026-12-08, 2026-12-19, now this one on 2026-12-20) with the issue still live and worsening in frequency/count even though not yet at the original month-long-outage scale. Re-check df -h and instagram-collect-cron.log on every subsequent Media Library heartbeat until resolved; if a run shows skipped for low disk: 0 and a normal saved-item count, log a resolved outcome same as KL-2026-12-09-015300-DISKSPACE-RESOLVED. The still-open hardening recommendation (persist skipped ig_media_ids past the 3-day LOOKBACK window so a future low-disk incident degrades to delayed instead of permanently lost) remains unimplemented and is now more clearly warranted given this is the second time the same failure mode has recurred."
+    "subject": "Daily heartbeat (2026-12-20) - account clean on health/pacing/disapprovals/frequency/gender/age, within budget ceiling at Rs7,514/8,150; Media Library 0+0 unreviewed; disk-space re-escalated separately (grew past the threshold the prior heartbeat itself set); channel-analysis flagged 3 leftover non-Instagram-only ad sets, resulting in one real placement-restriction plan now sent for Telegram approval",
+    "follow_up": "Awaiting Surajs Telegram tap on KL-2026-12-20-153912 (Loomiere IG Engaged Instagram-only placement restriction, message_id 646) - if still unanswered, re-raise at the next weekly review (~2026-12-21). Continue each other named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Frozen Blue 2-week stop-rule (~2026-12-21/22), Broad Advantage+ raise-eligibility at the next weekly review (~2026-12-21), kajolunfiltered re-check (2026-12-21), or USCA swap day-14 review (2026-12-24). Disk-space: re-check next heartbeat regardless of whether Suraj has acted on the 2026-12-20 re-escalation."
   }
 }
