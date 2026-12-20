@@ -349,20 +349,6 @@
     "subject": "Geographic and demographic dispositions, weekly review 2026-12-07 - no new geo/demo change triggered; all MAINTAIN, two standing items reaffirmed with fresh numbers",
     "follow_up": "Re-check Langley/BC trigger (Cold Prospecting Canada/USA clearing the 10-serious-per-90d floor) at each weekly review; re-check DOB-coverage trend at the next monthly strategic review."
   },
-  "KL-2026-12-07-LQ-COLDPROSPECTINGCANADA-FBCHECK": {
-    "id": "KL-2026-12-07-LQ-COLDPROSPECTINGCANADA-FBCHECK",
-    "date": "2026-12-07",
-    "type": "observation",
-    "subject": "First Love | Cold Prospecting | Canada ad set (52558954063980) - answering the standing KL-2026-11-07-CS-COLDPROSPECTINGCANADA-WATCH follow-up: still zero Facebook-tap enquiry rows a month later, n grew only 4 to 5",
-    "follow_up": "Continue watching at the next weekly review - re-run this same tap-source check once enquiry volume is meaningfully higher (ideally once a Facebook-tap row actually appears) before attempting any placement comparison or edit."
-  },
-  "KL-2026-12-07-PA-PLACEMENTCHECK-FBSTATUSCOLLAPSE": {
-    "id": "KL-2026-12-07-PA-PLACEMENTCHECK-FBSTATUSCOLLAPSE",
-    "date": "2026-12-07",
-    "type": "observation",
-    "subject": "Weekly placement check vs KL-2026-10-21-PA-PLACEMENT-SPLIT baseline - Facebook and WhatsApp Status spend share collapsed to near-zero; Threads still shows 0% actual delivery despite the 2026-12-02 platform-intelligence flag",
-    "follow_up": "Re-check Threads delivery share again at the next monthly platform-intelligence review or whenever Threads spend first appears above a trace amount - no action needed until then."
-  },
   "KL-2026-12-07-PA-WEEKLYREVIEW-BROADADVWINNER": {
     "id": "KL-2026-12-07-PA-WEEKLYREVIEW-BROADADVWINNER",
     "date": "2026-12-07",
@@ -460,6 +446,13 @@
     "type": "observation",
     "subject": "Daily heartbeat (2026-12-19) - account clean (account_status ACTIVE, 0 disapprovals/WITH_ISSUES among anything spending, 0% male delivery and ages 22-55 compliant across all 12 active ad sets, within budget ceiling at Rs7,514/8,150 committed); due-now sweep found nothing dated due today; Media Library 0+0 unreviewed but surfaced a real recurrence (disk-space low-disk skips, small scale) already escalated and logged separately",
     "follow_up": "Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Frozen Blue 2-week stop-rule (~2026-12-21/22), Broad Advantage+ raise-eligibility at the next weekly review (~2026-12-21), or USCA swap day-14 review incl. Electric Blue Victorian fair_chance re-check (2026-12-24). Disk-space: re-check next heartbeat regardless of whether Suraj has acted; treat as a real re-escalation (not just another FYI) if the skip count grows past 1/night or persists 3+ consecutive nights. Five-plus Telegram approvals remain pending from 2026-12-16/17 (kajolunfiltered held, simranrluthria needs_session, Item A/B dispositions, Item B reposts) - re-raise any still unanswered at the next weekly review (~2026-12-21)."
+  },
+  "KL-2026-12-20-CS-FBSTATUSLEFTOVER3-DISPOSITION": {
+    "id": "KL-2026-12-20-CS-FBSTATUSLEFTOVER3-DISPOSITION",
+    "date": "2026-12-20",
+    "type": "decision",
+    "subject": "Guardrail-15/16 disposition on the 3 ad sets never brought under the 2026-10-28 Instagram-only restriction - MAINTAIN on Cold Prospecting Canada and USA, targeted Instagram-only edit proposed for Loomiere IG Engaged 365D and Followers India",
+    "follow_up": "media-buyer: prepare an exact execution plan for Loomiere | IG Engaged 365D and Followers | WhatsApp | India (52564357579980) - old placement value -> Instagram-only (publisher_platforms restricted to instagram, remove facebook and whatsapp from platform/placement config), re-verified live before building. Per guardrail 15 (fix everything wrong in the same edit), check gender and age-range compliance on this same ad set in the same pass since any targeting edit restarts learning anyway. State rollback criteria explicitly: watch 3-4 days post-edit for delivery volume, cost per conversation, and once enquiry labels mature, serious-or-better rate on this ad set; roll back to open placements if volume collapses or cost per conversation rises sharply without an offsetting quality gain. Cold Prospecting Canada: continue the existing watch, re-check once Facebook-tap enquiries actually accumulate (still zero after 2 prior checks). Cold Prospecting USA: continue watching at the next weekly review, no new trigger set - the n=2/n=1 Facebook sample simply needs more volume before any read is possible."
   },
   "KL-2026-12-20-HEARTBEAT-DISKSPACE-REESCALATED": {
     "id": "KL-2026-12-20-HEARTBEAT-DISKSPACE-REESCALATED",
