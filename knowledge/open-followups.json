@@ -419,12 +419,12 @@
     "subject": "Held-plan re-check: KL-2026-12-16-CS-MEDIALIBRARY-KAJOLUNFILTERED-TEST (held via Telegram 2026-12-16, KL-2026-12-16-035236) - nothing material changed, resent unchanged",
     "follow_up": "Plan KL-2026-12-16-CS-MEDIALIBRARY-KAJOLUNFILTERED-TEST now pending again (message_id 647). If still unresolved at the next weekly review (~2026-12-28), re-check and resend again under the same discipline."
   },
-  "KL-2026-12-21-LQ-FROZENBLUETEST-STRENGTHENED": {
-    "id": "KL-2026-12-21-LQ-FROZENBLUETEST-STRENGTHENED",
+  "KL-2026-12-21-CS-WEEKLYREVIEW-ADSETDISPOSITIONS": {
+    "id": "KL-2026-12-21-CS-WEEKLYREVIEW-ADSETDISPOSITIONS",
     "date": "2026-12-21",
-    "type": "observation",
-    "subject": "First Love | Frozen Blue (KAFL017) Test | India (ad set 52574501984980, ad 52574534857180) quality strengthened sharply since its day-7 fair_chance check: serious-or-better enquiries grew from 3 to 22 and cost per serious enquiry fell from Rs2,187 to Rs589",
-    "follow_up": "campaign-strategist: worth a fresh look given the strength of this signal (43.1% serious-or-better, Rs589/serious, n=51) even though 0 orders are trackable yet due to 30-day maturity - re-check again once this ad set passes 30 days old for the first order-conversion read."
+    "type": "decision",
+    "subject": "Weekly review 2026-12-21 - combined ad-set dispositions (performance + enquiry quality + placement + pre-committed rules together)",
+    "follow_up": "Frozen Blue 2-week stop-rule checkpoint (~2026-12-22) is CLOSED by this entry - keep running, no further dated check needed beyond the standard weekly cadence. USCA swap day-14 checkpoint remains due 2026-12-24 (unchanged). Loomiere IG Engaged placement-fix tap (message_id 646) and kajolunfiltered re-send (message_id 647) both remain pending - re-check at next review if still unanswered."
   },
   "KL-2026-12-21-PA-DOBCOVERAGE-AGEBRACKET": {
     "id": "KL-2026-12-21-PA-DOBCOVERAGE-AGEBRACKET",
@@ -460,13 +460,6 @@
     "type": "observation",
     "subject": "Weekly review 2026-12-21 - 30-day blended ROAS 4th consecutive increase (23.64x); December MTD and FY2026-27 YTD progress",
     "follow_up": "Next weekly review: re-read 30-day ROAS for a 5th consecutive increase and refresh December MTD once the 12-19/12-20 entry lag clears."
-  },
-  "KL-2026-12-21-PA-WINNERS-QUALITYFLAGS": {
-    "id": "KL-2026-12-21-PA-WINNERS-QUALITYFLAGS",
-    "date": "2026-12-21",
-    "type": "observation",
-    "subject": "winners_report.py (generated 2026-12-20T19:10 UTC) - Broad Advantage+ drops to 'no' verdict this week solely on a junk-rate spike (68.4%); Frozen Blue KAFL017 Test flagged 'check labels' (53.1% serious, ~9.7x the India normal) ahead of its 2-week stop-rule checkpoint",
-    "follow_up": "campaign-strategist: factor the junk-rate spike into any Broad Advantage+ disposition this cycle, and factor the check-labels caveat into the Frozen Blue 2-week stop-rule call due ~2026-12-22."
   },
   "KL-2026-12-21-comment-batch": {
     "id": "KL-2026-12-21-comment-batch",
