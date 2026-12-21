@@ -454,11 +454,11 @@
     "subject": "First Love | Frozen Blue (KAFL017) Test | India (ad set 52574501984980, ad 52574534857180) quality strengthened sharply since its day-7 fair_chance check: serious-or-better enquiries grew from 3 to 22 and cost per serious enquiry fell from Rs2,187 to Rs589",
     "follow_up": "campaign-strategist: worth a fresh look given the strength of this signal (43.1% serious-or-better, Rs589/serious, n=51) even though 0 orders are trackable yet due to 30-day maturity - re-check again once this ad set passes 30 days old for the first order-conversion read."
   },
-  "KL-2026-12-21-ugc-tags": {
-    "id": "KL-2026-12-21-ugc-tags",
+  "KL-2026-12-21-own-content": {
+    "id": "KL-2026-12-21-own-content",
     "date": "2026-12-21",
     "type": "observation",
-    "subject": "Weekly review (2026-12-21, window 2026-12-13 to today) - UGC tags sweep, 6 items newer than the 2026-12-13T07:59:29 boundary (malhaar_rathod 18111638594620620)",
-    "follow_up": "Next sweep boundary: nothing newer than 18123703882769175 (chahat_saraogi, 2026-12-20T12:38:44) found as of 2026-12-21."
+    "subject": "Weekly review (2026-12-21) - own-content ad-sourcing sweep, 2 new K&A posts since the 2026-12-12T16:32:33 boundary, both are already-published customer features, not studio-shot new product creative",
+    "follow_up": "Next sweep boundary: nothing newer than 17945107725404522 (2026-12-16T15:40:26) found as of 2026-12-21."
   }
 }
