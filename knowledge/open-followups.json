@@ -419,6 +419,13 @@
     "subject": "K&A own post 18083147234768269 (p/Dg-D1ZdiFzz/, Electric Blue Bandhani Corset customer feature) - independent five-way disposition: TEST",
     "follow_up": "If Approved: creative-copywriter drafts copy at next session (no SKU identification needed) and media-buyer prepares a PAUSED new-ad build plan inside the Loomiere IG Engaged ad set, which comes back for its own separate approval before anything is built or spent. If Rejected or Held: no further action."
   },
+  "KL-2026-12-21-CS-GEODEMO-DISPOSITIONS": {
+    "id": "KL-2026-12-21-CS-GEODEMO-DISPOSITIONS",
+    "date": "2026-12-21",
+    "type": "decision",
+    "subject": "Weekly review 2026-12-21 - geography and demographic dispositions (Thailand/UK reverse-signal, DOB/age-bracket divergence)",
+    "follow_up": "media-buyer: validate and prepare the Thailand test build (Rs500/day, WhatsApp, 21-28 days) - needs creative-copywriter to localize the lower-price-swap creative to THB first. performance-analyst: owes the UK methodology reconciliation (same window, same aggregation method, old vs new query) before UK is re-weighed again - flag plainly if still outstanding at the next review. DOB/age: continue standing weekly tracking, no dated re-check needed beyond that."
+  },
   "KL-2026-12-21-CS-KAJOLUNFILTERED-RECHECK": {
     "id": "KL-2026-12-21-CS-KAJOLUNFILTERED-RECHECK",
     "date": "2026-12-21",
@@ -433,26 +440,12 @@
     "subject": "Weekly review 2026-12-21 - combined ad-set dispositions (performance + enquiry quality + placement + pre-committed rules together)",
     "follow_up": "Frozen Blue 2-week stop-rule checkpoint (~2026-12-22) is CLOSED by this entry - keep running, no further dated check needed beyond the standard weekly cadence. USCA swap day-14 checkpoint remains due 2026-12-24 (unchanged). Loomiere IG Engaged placement-fix tap (message_id 646) and kajolunfiltered re-send (message_id 647) both remain pending - re-check at next review if still unanswered."
   },
-  "KL-2026-12-21-PA-DOBCOVERAGE-AGEBRACKET": {
-    "id": "KL-2026-12-21-PA-DOBCOVERAGE-AGEBRACKET",
-    "date": "2026-12-21",
-    "type": "observation",
-    "subject": "DOB coverage continues its unbroken growth streak - 11.88% (95/800), up from 11.15% (85/762) on 2026-12-07; known-DOB age profile and Meta's own age-bracket delivery continue to converge on 25-34 but diverge somewhat on the 35-44 tail",
-    "follow_up": "No action needed - continue the standing weekly re-check. Re-assess if/when coverage clears a materially higher share or the Meta/DOB 35-44 divergence widens further."
-  },
   "KL-2026-12-21-PA-FOLLOWERCOUNT-ANCHOR": {
     "id": "KL-2026-12-21-PA-FOLLOWERCOUNT-ANCHOR",
     "date": "2026-12-21",
     "type": "observation",
     "subject": "Instagram follower count - fresh anchor reading, 116,158 (+2,484 since the last logged baseline, 113,674 on 2026-10-22 - a 60-day gap with no reading logged)",
     "follow_up": "Compare against this reading (116,158, 2026-12-21) at the next weekly review."
-  },
-  "KL-2026-12-21-PA-GEO-THAILAND-UK-REVERSESIGNAL": {
-    "id": "KL-2026-12-21-PA-GEO-THAILAND-UK-REVERSESIGNAL",
-    "date": "2026-12-21",
-    "type": "observation",
-    "subject": "Geography both-directions check: Thailand and UK show real recurring Stitchflow revenue with zero current active Meta spend behind either geography",
-    "follow_up": "campaign-strategist: weigh whether Thailand and/or UK warrant a small prospecting geo-test per the eight geography dispositions, same treatment already given to Netherlands/Langley-BC."
   },
   "KL-2026-12-21-PA-INSTAENGAGED-FREQNEWHIGH": {
     "id": "KL-2026-12-21-PA-INSTAENGAGED-FREQNEWHIGH",
