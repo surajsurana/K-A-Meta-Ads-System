@@ -446,5 +446,12 @@
     "type": "observation",
     "subject": "Daily heartbeat (2026-12-20) - account clean on health/pacing/disapprovals/frequency/gender/age, within budget ceiling at Rs7,514/8,150; Media Library 0+0 unreviewed; disk-space re-escalated separately (grew past the threshold the prior heartbeat itself set); channel-analysis flagged 3 leftover non-Instagram-only ad sets, resulting in one real placement-restriction plan now sent for Telegram approval",
     "follow_up": "Awaiting Surajs Telegram tap on KL-2026-12-20-153912 (Loomiere IG Engaged Instagram-only placement restriction, message_id 646) - if still unanswered, re-raise at the next weekly review (~2026-12-21). Continue each other named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Frozen Blue 2-week stop-rule (~2026-12-21/22), Broad Advantage+ raise-eligibility at the next weekly review (~2026-12-21), kajolunfiltered re-check (2026-12-21), or USCA swap day-14 review (2026-12-24). Disk-space: re-check next heartbeat regardless of whether Suraj has acted on the 2026-12-20 re-escalation."
+  },
+  "KL-2026-12-21-LQ-FROZENBLUETEST-STRENGTHENED": {
+    "id": "KL-2026-12-21-LQ-FROZENBLUETEST-STRENGTHENED",
+    "date": "2026-12-21",
+    "type": "observation",
+    "subject": "First Love | Frozen Blue (KAFL017) Test | India (ad set 52574501984980, ad 52574534857180) quality strengthened sharply since its day-7 fair_chance check: serious-or-better enquiries grew from 3 to 22 and cost per serious enquiry fell from Rs2,187 to Rs589",
+    "follow_up": "campaign-strategist: worth a fresh look given the strength of this signal (43.1% serious-or-better, Rs589/serious, n=51) even though 0 orders are trackable yet due to 30-day maturity - re-check again once this ad set passes 30 days old for the first order-conversion read."
   }
 }
