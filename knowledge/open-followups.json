@@ -405,6 +405,13 @@
     "subject": "Daily heartbeat (2026-12-20) - account clean on health/pacing/disapprovals/frequency/gender/age, within budget ceiling at Rs7,514/8,150; Media Library 0+0 unreviewed; disk-space re-escalated separately (grew past the threshold the prior heartbeat itself set); channel-analysis flagged 3 leftover non-Instagram-only ad sets, resulting in one real placement-restriction plan now sent for Telegram approval",
     "follow_up": "Awaiting Surajs Telegram tap on KL-2026-12-20-153912 (Loomiere IG Engaged Instagram-only placement restriction, message_id 646) - if still unanswered, re-raise at the next weekly review (~2026-12-21). Continue each other named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Frozen Blue 2-week stop-rule (~2026-12-21/22), Broad Advantage+ raise-eligibility at the next weekly review (~2026-12-21), kajolunfiltered re-check (2026-12-21), or USCA swap day-14 review (2026-12-24). Disk-space: re-check next heartbeat regardless of whether Suraj has acted on the 2026-12-20 re-escalation."
   },
+  "KL-2026-12-21-CS-BUDGETCALL": {
+    "id": "KL-2026-12-21-CS-BUDGETCALL",
+    "date": "2026-12-21",
+    "type": "decision",
+    "subject": "Weekly review 2026-12-21 - portfolio budget allocation check, winners/fair-chance call, and S3e behind-target budget verdict",
+    "follow_up": "media-buyer: validate and prepare the Thailand build (Rs500/day, no ceiling change needed). Re-check USCA swap day-14 checkpoint 2026-12-24 (may add its own raise/pause signal independently). Re-check Broad Advantage+/Interest Stack/9th Dec at the next weekly review for whether this week's weaknesses persist or resolve."
+  },
   "KL-2026-12-21-CS-CONTENT-DISPOSITIONS": {
     "id": "KL-2026-12-21-CS-CONTENT-DISPOSITIONS",
     "date": "2026-12-21",
@@ -419,26 +426,12 @@
     "subject": "K&A own post 18083147234768269 (p/Dg-D1ZdiFzz/, Electric Blue Bandhani Corset customer feature) - independent five-way disposition: TEST",
     "follow_up": "If Approved: creative-copywriter drafts copy at next session (no SKU identification needed) and media-buyer prepares a PAUSED new-ad build plan inside the Loomiere IG Engaged ad set, which comes back for its own separate approval before anything is built or spent. If Rejected or Held: no further action."
   },
-  "KL-2026-12-21-CS-GEODEMO-DISPOSITIONS": {
-    "id": "KL-2026-12-21-CS-GEODEMO-DISPOSITIONS",
-    "date": "2026-12-21",
-    "type": "decision",
-    "subject": "Weekly review 2026-12-21 - geography and demographic dispositions (Thailand/UK reverse-signal, DOB/age-bracket divergence)",
-    "follow_up": "media-buyer: validate and prepare the Thailand test build (Rs500/day, WhatsApp, 21-28 days) - needs creative-copywriter to localize the lower-price-swap creative to THB first. performance-analyst: owes the UK methodology reconciliation (same window, same aggregation method, old vs new query) before UK is re-weighed again - flag plainly if still outstanding at the next review. DOB/age: continue standing weekly tracking, no dated re-check needed beyond that."
-  },
   "KL-2026-12-21-CS-KAJOLUNFILTERED-RECHECK": {
     "id": "KL-2026-12-21-CS-KAJOLUNFILTERED-RECHECK",
     "date": "2026-12-21",
     "type": "observation",
     "subject": "Held-plan re-check: KL-2026-12-16-CS-MEDIALIBRARY-KAJOLUNFILTERED-TEST (held via Telegram 2026-12-16, KL-2026-12-16-035236) - nothing material changed, resent unchanged",
     "follow_up": "Plan KL-2026-12-16-CS-MEDIALIBRARY-KAJOLUNFILTERED-TEST now pending again (message_id 647). If still unresolved at the next weekly review (~2026-12-28), re-check and resend again under the same discipline."
-  },
-  "KL-2026-12-21-CS-WEEKLYREVIEW-ADSETDISPOSITIONS": {
-    "id": "KL-2026-12-21-CS-WEEKLYREVIEW-ADSETDISPOSITIONS",
-    "date": "2026-12-21",
-    "type": "decision",
-    "subject": "Weekly review 2026-12-21 - combined ad-set dispositions (performance + enquiry quality + placement + pre-committed rules together)",
-    "follow_up": "Frozen Blue 2-week stop-rule checkpoint (~2026-12-22) is CLOSED by this entry - keep running, no further dated check needed beyond the standard weekly cadence. USCA swap day-14 checkpoint remains due 2026-12-24 (unchanged). Loomiere IG Engaged placement-fix tap (message_id 646) and kajolunfiltered re-send (message_id 647) both remain pending - re-check at next review if still unanswered."
   },
   "KL-2026-12-21-PA-FOLLOWERCOUNT-ANCHOR": {
     "id": "KL-2026-12-21-PA-FOLLOWERCOUNT-ANCHOR",
@@ -453,13 +446,6 @@
     "type": "observation",
     "subject": "India Insta Engaged 365D & Followers (adset 6538717752176) - 30-day frequency hits a new high (5.089), though the weekly contribution itself is flat/declining",
     "follow_up": "campaign-strategist: weigh whether this ad set's custom-audience pool needs expansion (new lookalike tier, broader engaged window) or a budget trim, given it is the account's largest single ad set by committed daily budget and its audience pool is fixed, not growing."
-  },
-  "KL-2026-12-21-PA-WEEKLYREVIEW-ROASTARGET": {
-    "id": "KL-2026-12-21-PA-WEEKLYREVIEW-ROASTARGET",
-    "date": "2026-12-21",
-    "type": "observation",
-    "subject": "Weekly review 2026-12-21 - 30-day blended ROAS 4th consecutive increase (23.64x); December MTD and FY2026-27 YTD progress",
-    "follow_up": "Next weekly review: re-read 30-day ROAS for a 5th consecutive increase and refresh December MTD once the 12-19/12-20 entry lag clears."
   },
   "KL-2026-12-21-comment-batch": {
     "id": "KL-2026-12-21-comment-batch",
