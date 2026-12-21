@@ -328,13 +328,6 @@
     "subject": "Weekly full-account review (2026-11-30 to 2026-12-06) - First Love | Broad Advantage+ | India (52535906903180) is now a clean winners_report WINNER for the first time, +20% raise proposal sitting unactioned",
     "follow_up": "campaign-strategist to render the actual disposition this cycle: propose the +20% ad-set raise per Sec3f (Rs1,000 to Rs1,200/day), weigh it against the creative-staleness caution already on record for the same ad set, and factor the below-minimum flag into the standing fewer-bigger-ad-sets consideration."
   },
-  "KL-2026-12-09-CS-FROZENBLUE-NEWADWATCH-KEEP": {
-    "id": "KL-2026-12-09-CS-FROZENBLUE-NEWADWATCH-KEEP",
-    "date": "2026-12-09",
-    "type": "outcome",
-    "subject": "First Love | Frozen Blue (KAFL017) Test | India (ad set 52574501984980) - day-1 new-ad watch - KEEP RUNNING, no pause",
-    "follow_up": "Next real checkpoint is the already-scheduled 2-week stop-rule (~2026-12-21, per KL-2026-12-08-033907/KL-2026-12-07-012503): pull cost per messaging conversation, junk%, serious-or-better% vs. the India Broad Advantage+ baseline, and separately the fair_chance gate will first become reachable at ~2026-12-15 (7 days active) if the account wants an earlier read than the 2-week stop-rule - do not pause before either checkpoint on day-count alone."
-  },
   "KL-2026-12-09-WEEKLYSELFCHECK-SELFCHECKMONTHLYCOLLISION-EXEC": {
     "id": "KL-2026-12-09-WEEKLYSELFCHECK-SELFCHECKMONTHLYCOLLISION-EXEC",
     "date": "2026-12-09",
@@ -460,6 +453,13 @@
     "type": "observation",
     "subject": "Weekly review 2026-12-21 - 30-day blended ROAS 4th consecutive increase (23.64x); December MTD and FY2026-27 YTD progress",
     "follow_up": "Next weekly review: re-read 30-day ROAS for a 5th consecutive increase and refresh December MTD once the 12-19/12-20 entry lag clears."
+  },
+  "KL-2026-12-21-PA-WINNERS-QUALITYFLAGS": {
+    "id": "KL-2026-12-21-PA-WINNERS-QUALITYFLAGS",
+    "date": "2026-12-21",
+    "type": "observation",
+    "subject": "winners_report.py (generated 2026-12-20T19:10 UTC) - Broad Advantage+ drops to 'no' verdict this week solely on a junk-rate spike (68.4%); Frozen Blue KAFL017 Test flagged 'check labels' (53.1% serious, ~9.7x the India normal) ahead of its 2-week stop-rule checkpoint",
+    "follow_up": "campaign-strategist: factor the junk-rate spike into any Broad Advantage+ disposition this cycle, and factor the check-labels caveat into the Frozen Blue 2-week stop-rule call due ~2026-12-22."
   },
   "KL-2026-12-21-comment-batch": {
     "id": "KL-2026-12-21-comment-batch",
