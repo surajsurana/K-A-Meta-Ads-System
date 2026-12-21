@@ -405,19 +405,12 @@
     "subject": "Daily heartbeat (2026-12-20) - account clean on health/pacing/disapprovals/frequency/gender/age, within budget ceiling at Rs7,514/8,150; Media Library 0+0 unreviewed; disk-space re-escalated separately (grew past the threshold the prior heartbeat itself set); channel-analysis flagged 3 leftover non-Instagram-only ad sets, resulting in one real placement-restriction plan now sent for Telegram approval",
     "follow_up": "Awaiting Surajs Telegram tap on KL-2026-12-20-153912 (Loomiere IG Engaged Instagram-only placement restriction, message_id 646) - if still unanswered, re-raise at the next weekly review (~2026-12-21). Continue each other named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Frozen Blue 2-week stop-rule (~2026-12-21/22), Broad Advantage+ raise-eligibility at the next weekly review (~2026-12-21), kajolunfiltered re-check (2026-12-21), or USCA swap day-14 review (2026-12-24). Disk-space: re-check next heartbeat regardless of whether Suraj has acted on the 2026-12-20 re-escalation."
   },
-  "KL-2026-12-21-CC-THAILAND-GEOTEST-COPY": {
-    "id": "KL-2026-12-21-CC-THAILAND-GEOTEST-COPY",
+  "KL-2026-12-21-064926": {
+    "id": "KL-2026-12-21-064926",
     "date": "2026-12-21",
     "type": "decision",
-    "subject": "THB lower-price-swap copy for proposed Thailand WhatsApp cold-prospecting geo-test, reusing the 4 USA/Canada lower-price-swap products (Purple Halter Ruched, Electric Blue Victorian, Mustard Jacquard, Red Jacquard Drape)",
-    "follow_up": "media-buyer: ready to build as a new standalone Thailand ad set once campaign-strategist's geo-test disposition is approved - all 4 video_id/SKU mappings already confirmed in creative-product-map.jsonl (no new product-ID needed). Build from the ads[] array above (title/primary_text/link_description/autofill_message into video_data/page_welcome_message), WHATSAPP_MESSAGE CTA, app_destination WHATSAPP, link https://api.whatsapp.com/send, same schema as the USA Cold Prospecting build (KL-2026-12-10-171749-MB-USCA-SWAP-USCOLD). Confirm image_hash values are still ACTIVE before reuse (all 4 already live elsewhere in the account). Rate drift: the THB figures are fixed in the ad while the live rate moves; if the INR-THB rate or the site's own displayed conversion for any of these 4 pieces drifts enough to move the rounded THB figure by 500+ during the test window, flag back to creative-copywriter for a refresh, same discipline as the USD/CAD/AUD builds. campaign-strategist: the WhatsApp-vs-LINE penetration gap in Thailand is a genuine channel-fit risk worth folding into this test's stop-rule interpretation (a weak response could mean channel mismatch, not product/price mismatch) - not a copy problem, flagging for the test design."
-  },
-  "KL-2026-12-21-CS-BUDGETCALL": {
-    "id": "KL-2026-12-21-CS-BUDGETCALL",
-    "date": "2026-12-21",
-    "type": "decision",
-    "subject": "Weekly review 2026-12-21 - portfolio budget allocation check, winners/fair-chance call, and S3e behind-target budget verdict",
-    "follow_up": "media-buyer: validate and prepare the Thailand build (Rs500/day, no ceiling change needed). Re-check USCA swap day-14 checkpoint 2026-12-24 (may add its own raise/pause signal independently). Re-check Broad Advantage+/Interest Stack/9th Dec at the next weekly review for whether this week's weaknesses persist or resolve."
+    "subject": "Thailand WhatsApp cold-prospecting geo-test - NEW ad set 'First Love | Cold Prospecting | Thailand' under campaign 52558954003380, Rs500/day, 4 THB lower-price-swap ads, build PAUSED then activate same run",
+    "follow_up": "marketing-lead: execute per the Execution Steps exactly, in one run, after Suraj's Telegram tap. Critical gate: check issues_info on the new ad set and all 4 new ads before activating - Thailand may hit the same 'universal regulation' identity-verification block that stopped the Australia build (KL-2026-12-15-MARKETING-LEAD-AUSTRALIA-GEOTEST-PARTIAL-BUILD); if it does, stop before activation, leave everything PAUSED, report exactly what failed, do not improvise a workaround. Day-14 soft check, day-21 decision checkpoint, day-28 fallback per the stop-rule above - campaign-strategist/performance-analyst/lead-quality-analyst own those checks when due, dates to be computed from the real launch date and recorded in the type:experiment entry at execution time."
   },
   "KL-2026-12-21-CS-CONTENT-DISPOSITIONS": {
     "id": "KL-2026-12-21-CS-CONTENT-DISPOSITIONS",
