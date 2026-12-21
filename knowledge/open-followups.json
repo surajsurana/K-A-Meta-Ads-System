@@ -356,13 +356,6 @@
     "subject": "Weekly review (2026-12-14) - comment sweep across the 25 most recent own posts since the 2026-12-07 boundary found 8 new unanswered routine price/availability comments, 1 new comment flagged individually (an IP/copying accusation, not routine), and confirmed the prior backlog of ~57 unanswered comments across these same 25 posts has still not been executed",
     "follow_up": "marketing-lead must re-GET each comment id + its replies edge immediately before executing (recurring staff-reply-race pattern on this account) and must show the batch to the user before executing per hard rule 3. The persistent non-execution of the comment-reply backlog (now 2 cycles running, 57 total unanswered) is worth a direct look at whatever is blocking it from actually running, separate from this cycles own 8 new items."
   },
-  "KL-2026-12-15-MARKETING-LEAD-AUSTRALIA-GEOTEST-PARTIAL-BUILD": {
-    "id": "KL-2026-12-15-MARKETING-LEAD-AUSTRALIA-GEOTEST-PARTIAL-BUILD",
-    "date": "2026-12-15",
-    "type": "change",
-    "subject": "Australia geo-test: ceiling raised + ad set rebudgeted + old ad paused + new ad built PAUSED; activation WITHHELD (AU identity-verification compliance flag)",
-    "follow_up": "This needs Suraj/Business Manager action, not another automated retry: resolve the 'Universal regulation ads targeting regulated country without verified identities' requirement (verify advertiser and payer in Meta Business Manager) before Australia ad 52575966397980 (or any replacement) can be activated. Once verification is complete, a fresh run should re-GET ad 52575966397980's issues_info to confirm it has cleared, then run Part J Step 4 (activate) and Step 5 (log + product-map + experiment baseline) - no need to rebuild the ad or redo Steps 1-3."
-  },
   "KL-2026-12-16-HEARTBEAT-DAILYCHECK": {
     "id": "KL-2026-12-16-HEARTBEAT-DAILYCHECK",
     "date": "2026-12-16",
@@ -411,13 +404,6 @@
     "type": "observation",
     "subject": "KL-2026-12-16-CS-MEDIALIBRARY-KAJOLUNFILTERED-TEST",
     "follow_up": "re-check 2026-12-28: if plan KL-2026-12-16-CS-MEDIALIBRARY-KAJOLUNFILTERED-TEST is still not approved/rejected (no later type:override or type:change linked to it), resend via scripts/send-telegram-approval.sh at that week's review and list it under the digest's Hold items section"
-  },
-  "KL-2026-12-21-064926": {
-    "id": "KL-2026-12-21-064926",
-    "date": "2026-12-21",
-    "type": "decision",
-    "subject": "Thailand WhatsApp cold-prospecting geo-test - NEW ad set 'First Love | Cold Prospecting | Thailand' under campaign 52558954003380, Rs500/day, 4 THB lower-price-swap ads, build PAUSED then activate same run",
-    "follow_up": "marketing-lead: execute per the Execution Steps exactly, in one run, after Suraj's Telegram tap. Critical gate: check issues_info on the new ad set and all 4 new ads before activating - Thailand may hit the same 'universal regulation' identity-verification block that stopped the Australia build (KL-2026-12-15-MARKETING-LEAD-AUSTRALIA-GEOTEST-PARTIAL-BUILD); if it does, stop before activation, leave everything PAUSED, report exactly what failed, do not improvise a workaround. Day-14 soft check, day-21 decision checkpoint, day-28 fallback per the stop-rule above - campaign-strategist/performance-analyst/lead-quality-analyst own those checks when due, dates to be computed from the real launch date and recorded in the type:experiment entry at execution time."
   },
   "KL-2026-12-21-153912-EXEC": {
     "id": "KL-2026-12-21-153912-EXEC",
