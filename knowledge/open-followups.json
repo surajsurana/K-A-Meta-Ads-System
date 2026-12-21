@@ -433,6 +433,13 @@
     "subject": "Daily heartbeat (2026-12-21) - account clean on health/pacing/disapprovals/frequency/gender/age; Media Library 0+0 unreviewed, no active launch budget; due-now, stalled-content, unsent-plan and rollback-window sweeps found nothing newly actionable; one real connective finding - Broad Advantage India quality test failed for the first time while its ready Teal Halter Corset creative refresh (briefed 2026-12-07) sits 14 days unbuilt, escalated to Suraj as a plain FYI",
     "follow_up": "Next interactive session: resolve the Teal Halter Corset block (upload real video to ad library for a video_id; Shopify search_products/get-product + Stitchflow cross-check for product ID) so media-buyer can finally build the queued refresh. Continue each other named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Loomiere IG Engaged Instagram-only restriction (msg 646, still awaiting Suraj, re-raise at next weekly review if unanswered), USCA swap day-14 review (2026-12-24), or Electric Blue Victorian fair_chance day-14 re-pull (2026-12-24)."
   },
+  "KL-2026-12-21-MB-THAILAND-IDVERIFY-DIAGNOSIS": {
+    "id": "KL-2026-12-21-MB-THAILAND-IDVERIFY-DIAGNOSIS",
+    "date": "2026-12-21",
+    "type": "observation",
+    "subject": "Thailand ad-set rejection (KL-2026-12-21-ML-THAILAND-ADSETFAIL) is the same unresolved advertiser/payer identity-verification gate that blocked Australia on 2026-12-15 - no corrected plan possible, needs Suraj/Business Manager action",
+    "follow_up": "Needs Suraj/Business Manager action, not another automated retry: complete advertiser and payer identity verification for K&A by Karishma and Ashita (business id 303867120412294) in Meta Business Manager. This single verification, once done, should unblock BOTH the paused Australia ad set (52562820202180, ad 52575966397980) and any future Thailand build - a fresh run should re-GET issues_info on Australia first (cheapest confirmation) before re-attempting the Thailand ad-set creation from this plan's exact spec (KL-2026-12-21-064926, nothing else needs to change)."
+  },
   "KL-2026-12-21-PA-FOLLOWERCOUNT-ANCHOR": {
     "id": "KL-2026-12-21-PA-FOLLOWERCOUNT-ANCHOR",
     "date": "2026-12-21",
