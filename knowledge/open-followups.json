@@ -405,6 +405,13 @@
     "subject": "Daily heartbeat (2026-12-20) - account clean on health/pacing/disapprovals/frequency/gender/age, within budget ceiling at Rs7,514/8,150; Media Library 0+0 unreviewed; disk-space re-escalated separately (grew past the threshold the prior heartbeat itself set); channel-analysis flagged 3 leftover non-Instagram-only ad sets, resulting in one real placement-restriction plan now sent for Telegram approval",
     "follow_up": "Awaiting Surajs Telegram tap on KL-2026-12-20-153912 (Loomiere IG Engaged Instagram-only placement restriction, message_id 646) - if still unanswered, re-raise at the next weekly review (~2026-12-21). Continue each other named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Frozen Blue 2-week stop-rule (~2026-12-21/22), Broad Advantage+ raise-eligibility at the next weekly review (~2026-12-21), kajolunfiltered re-check (2026-12-21), or USCA swap day-14 review (2026-12-24). Disk-space: re-check next heartbeat regardless of whether Suraj has acted on the 2026-12-20 re-escalation."
   },
+  "KL-2026-12-21-025301": {
+    "id": "KL-2026-12-21-025301",
+    "date": "2026-12-21",
+    "type": "observation",
+    "subject": "KL-2026-12-16-CS-MEDIALIBRARY-KAJOLUNFILTERED-TEST",
+    "follow_up": "re-check 2026-12-28: if plan KL-2026-12-16-CS-MEDIALIBRARY-KAJOLUNFILTERED-TEST is still not approved/rejected (no later type:override or type:change linked to it), resend via scripts/send-telegram-approval.sh at that week's review and list it under the digest's Hold items section"
+  },
   "KL-2026-12-21-064926": {
     "id": "KL-2026-12-21-064926",
     "date": "2026-12-21",
