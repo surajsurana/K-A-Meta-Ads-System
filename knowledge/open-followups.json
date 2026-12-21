@@ -363,13 +363,6 @@
     "subject": "Australia geo-test: ceiling raised + ad set rebudgeted + old ad paused + new ad built PAUSED; activation WITHHELD (AU identity-verification compliance flag)",
     "follow_up": "This needs Suraj/Business Manager action, not another automated retry: resolve the 'Universal regulation ads targeting regulated country without verified identities' requirement (verify advertiser and payer in Meta Business Manager) before Australia ad 52575966397980 (or any replacement) can be activated. Once verification is complete, a fresh run should re-GET ad 52575966397980's issues_info to confirm it has cleared, then run Part J Step 4 (activate) and Step 5 (log + product-map + experiment baseline) - no need to rebuild the ad or redo Steps 1-3."
   },
-  "KL-2026-12-16-035236": {
-    "id": "KL-2026-12-16-035236",
-    "date": "2026-12-16",
-    "type": "observation",
-    "subject": "KL-2026-12-16-CS-MEDIALIBRARY-KAJOLUNFILTERED-TEST",
-    "follow_up": "re-check 2026-12-21: if plan KL-2026-12-16-CS-MEDIALIBRARY-KAJOLUNFILTERED-TEST is still not approved/rejected (no later type:override or type:change linked to it), resend via scripts/send-telegram-approval.sh at that week's review and list it under the digest's Hold items section"
-  },
   "KL-2026-12-16-HEARTBEAT-DAILYCHECK": {
     "id": "KL-2026-12-16-HEARTBEAT-DAILYCHECK",
     "date": "2026-12-16",
@@ -418,6 +411,13 @@
     "type": "observation",
     "subject": "Handoff to campaign-strategist (weekly review, 2026-12-21) - 1 engagement-outlier own-content product + 2 UGC items worth a look; 3 items explicitly NOT being forwarded as independent candidates (duplicate-event or unattributable)",
     "follow_up": "Awaiting campaign-strategist five-way disposition call on items 1-3. This is a discovery/analysis-only run - no repost or ad-use plans were drafted or executed. Known limitation restated: discovery is limited to the /tags edge and comments on K&A's own posts - caption-text mentions of @karishmaashita on other people's posts are not reliably pollable without a mentions webhook (none exists)."
+  },
+  "KL-2026-12-21-CS-KAJOLUNFILTERED-RECHECK": {
+    "id": "KL-2026-12-21-CS-KAJOLUNFILTERED-RECHECK",
+    "date": "2026-12-21",
+    "type": "observation",
+    "subject": "Held-plan re-check: KL-2026-12-16-CS-MEDIALIBRARY-KAJOLUNFILTERED-TEST (held via Telegram 2026-12-16, KL-2026-12-16-035236) - nothing material changed, resent unchanged",
+    "follow_up": "Plan KL-2026-12-16-CS-MEDIALIBRARY-KAJOLUNFILTERED-TEST now pending again (message_id 647). If still unresolved at the next weekly review (~2026-12-28), re-check and resend again under the same discipline."
   },
   "KL-2026-12-21-LQ-FROZENBLUETEST-STRENGTHENED": {
     "id": "KL-2026-12-21-LQ-FROZENBLUETEST-STRENGTHENED",
