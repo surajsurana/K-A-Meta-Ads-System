@@ -188,13 +188,6 @@
     "subject": "Meta platform intelligence - Instant Forms qualification features (conditional logic, SMS OTP verification, work-email filter, in-form AI agent, new 'Website and Instant Forms' default) - new context for the still-open Lead Ads proposal KL-2026-08-20-063100, not re-proposed from scratch",
     "follow_up": "When KL-2026-08-20-063100 is next revisited with Suraj, surface conditional-logic/work-email-filter as a concrete answer to open question (b) on qualifying-question design, alongside last cycle's appointment-booking answer to question (a). Question (c) (who monitors/follows up) remains unanswered by any platform feature and still needs a direct decision."
   },
-  "KL-2026-11-05-CS-GEO-NETHERLANDS-WATCH": {
-    "id": "KL-2026-11-05-CS-GEO-NETHERLANDS-WATCH",
-    "date": "2026-11-05",
-    "type": "decision",
-    "subject": "Netherlands - new reverse-geo entrant (1 order, Rs380,000, zero Meta spend) - DISPOSITION: HOLD/watch, same bar already applied to Saudi Arabia/Malaysia/Nigeria, not yet a test case",
-    "follow_up": "Re-examine if a second Netherlands order appears, or if cumulative Netherlands lifetime revenue grows to a level comparable to the UK/USA-Canada cases before they were tested."
-  },
   "KL-2026-11-05-MKT-16THMAYTARGETINGFIX-EXEC": {
     "id": "KL-2026-11-05-MKT-16THMAYTARGETINGFIX-EXEC",
     "date": "2026-11-05",
@@ -453,6 +446,13 @@
     "type": "observation",
     "subject": "First Love | Frozen Blue (KAFL017) Test | India (ad set 52574501984980, ad 52574534857180) quality strengthened sharply since its day-7 fair_chance check: serious-or-better enquiries grew from 3 to 22 and cost per serious enquiry fell from Rs2,187 to Rs589",
     "follow_up": "campaign-strategist: worth a fresh look given the strength of this signal (43.1% serious-or-better, Rs589/serious, n=51) even though 0 orders are trackable yet due to 30-day maturity - re-check again once this ad set passes 30 days old for the first order-conversion read."
+  },
+  "KL-2026-12-21-PA-GEO-THAILAND-UK-REVERSESIGNAL": {
+    "id": "KL-2026-12-21-PA-GEO-THAILAND-UK-REVERSESIGNAL",
+    "date": "2026-12-21",
+    "type": "observation",
+    "subject": "Geography both-directions check: Thailand and UK show real recurring Stitchflow revenue with zero current active Meta spend behind either geography",
+    "follow_up": "campaign-strategist: weigh whether Thailand and/or UK warrant a small prospecting geo-test per the eight geography dispositions, same treatment already given to Netherlands/Langley-BC."
   },
   "KL-2026-12-21-PA-INSTAENGAGED-FREQNEWHIGH": {
     "id": "KL-2026-12-21-PA-INSTAENGAGED-FREQNEWHIGH",
