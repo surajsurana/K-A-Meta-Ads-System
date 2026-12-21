@@ -405,12 +405,12 @@
     "subject": "Daily heartbeat (2026-12-20) - account clean on health/pacing/disapprovals/frequency/gender/age, within budget ceiling at Rs7,514/8,150; Media Library 0+0 unreviewed; disk-space re-escalated separately (grew past the threshold the prior heartbeat itself set); channel-analysis flagged 3 leftover non-Instagram-only ad sets, resulting in one real placement-restriction plan now sent for Telegram approval",
     "follow_up": "Awaiting Surajs Telegram tap on KL-2026-12-20-153912 (Loomiere IG Engaged Instagram-only placement restriction, message_id 646) - if still unanswered, re-raise at the next weekly review (~2026-12-21). Continue each other named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Frozen Blue 2-week stop-rule (~2026-12-21/22), Broad Advantage+ raise-eligibility at the next weekly review (~2026-12-21), kajolunfiltered re-check (2026-12-21), or USCA swap day-14 review (2026-12-24). Disk-space: re-check next heartbeat regardless of whether Suraj has acted on the 2026-12-20 re-escalation."
   },
-  "KL-2026-12-21-CS-HANDOFF": {
-    "id": "KL-2026-12-21-CS-HANDOFF",
+  "KL-2026-12-21-CS-CONTENT-DISPOSITIONS": {
+    "id": "KL-2026-12-21-CS-CONTENT-DISPOSITIONS",
     "date": "2026-12-21",
-    "type": "observation",
-    "subject": "Handoff to campaign-strategist (weekly review, 2026-12-21) - 1 engagement-outlier own-content product + 2 UGC items worth a look; 3 items explicitly NOT being forwarded as independent candidates (duplicate-event or unattributable)",
-    "follow_up": "Awaiting campaign-strategist five-way disposition call on items 1-3. This is a discovery/analysis-only run - no repost or ad-use plans were drafted or executed. Known limitation restated: discovery is limited to the /tags edge and comments on K&A's own posts - caption-text mentions of @karishmaashita on other people's posts are not reliably pollable without a mentions webhook (none exists)."
+    "type": "decision",
+    "subject": "Weekly review 2026-12-21 - content dispositions on social-community-manager's 3-item handoff (KL-2026-12-21-CS-HANDOFF)",
+    "follow_up": "If Approved (Electric Blue Bandhani TEST): creative-copywriter can draft copy immediately next session (no new SKU identification needed, already confirmed) and media-buyer prepares a PAUSED new-ad build plan inside the Loomiere IG Engaged ad set, which comes back for its own separate approval before anything is built or spent. jazzbedi and zaaria06 items: no follow-up action needed unless new information arrives (video file becomes fetchable; or a direct SKU/garment confirmation resolves the zaaria06 duplicate question definitively)."
   },
   "KL-2026-12-21-CS-KAJOLUNFILTERED-RECHECK": {
     "id": "KL-2026-12-21-CS-KAJOLUNFILTERED-RECHECK",
