@@ -433,6 +433,13 @@
     "subject": "DOB coverage continues its unbroken growth streak - 11.88% (95/800), up from 11.15% (85/762) on 2026-12-07; known-DOB age profile and Meta's own age-bracket delivery continue to converge on 25-34 but diverge somewhat on the 35-44 tail",
     "follow_up": "No action needed - continue the standing weekly re-check. Re-assess if/when coverage clears a materially higher share or the Meta/DOB 35-44 divergence widens further."
   },
+  "KL-2026-12-21-PA-FOLLOWERCOUNT-ANCHOR": {
+    "id": "KL-2026-12-21-PA-FOLLOWERCOUNT-ANCHOR",
+    "date": "2026-12-21",
+    "type": "observation",
+    "subject": "Instagram follower count - fresh anchor reading, 116,158 (+2,484 since the last logged baseline, 113,674 on 2026-10-22 - a 60-day gap with no reading logged)",
+    "follow_up": "Compare against this reading (116,158, 2026-12-21) at the next weekly review."
+  },
   "KL-2026-12-21-PA-GEO-THAILAND-UK-REVERSESIGNAL": {
     "id": "KL-2026-12-21-PA-GEO-THAILAND-UK-REVERSESIGNAL",
     "date": "2026-12-21",
