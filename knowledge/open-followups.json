@@ -412,6 +412,13 @@
     "subject": "Thailand WhatsApp cold-prospecting geo-test - NEW ad set 'First Love | Cold Prospecting | Thailand' under campaign 52558954003380, Rs500/day, 4 THB lower-price-swap ads, build PAUSED then activate same run",
     "follow_up": "marketing-lead: execute per the Execution Steps exactly, in one run, after Suraj's Telegram tap. Critical gate: check issues_info on the new ad set and all 4 new ads before activating - Thailand may hit the same 'universal regulation' identity-verification block that stopped the Australia build (KL-2026-12-15-MARKETING-LEAD-AUSTRALIA-GEOTEST-PARTIAL-BUILD); if it does, stop before activation, leave everything PAUSED, report exactly what failed, do not improvise a workaround. Day-14 soft check, day-21 decision checkpoint, day-28 fallback per the stop-rule above - campaign-strategist/performance-analyst/lead-quality-analyst own those checks when due, dates to be computed from the real launch date and recorded in the type:experiment entry at execution time."
   },
+  "KL-2026-12-21-CS-BROADADVPLUS-TEALHALTER-URGENCY": {
+    "id": "KL-2026-12-21-CS-BROADADVPLUS-TEALHALTER-URGENCY",
+    "date": "2026-12-21",
+    "type": "decision",
+    "subject": "Connective read: Broad Advantage+ India's first-ever junk-test failure (today's weekly review) and the still-unbuilt Teal Halter Corset refresh (briefed 2026-12-07, now 14 days overdue, silently dropped from today's review narrative) - does this change the HOLD/watch verdict, and is escalation warranted",
+    "follow_up": "Recommend the orchestrating run notify Suraj (plain FYI, not an approval-required decision since no Meta write is being proposed) that an interactive creative-copywriter session is needed soon for the Teal Halter Corset video upload + SKU cross-check, given it is now 14 days overdue on the account's biggest ad set which just failed a quality test for the first time. Next weekly review: explicitly re-check Teal Halter build status again regardless of that week's junk reading - do not let it drop silently a second time."
+  },
   "KL-2026-12-21-CS-CONTENT-DISPOSITIONS": {
     "id": "KL-2026-12-21-CS-CONTENT-DISPOSITIONS",
     "date": "2026-12-21",
