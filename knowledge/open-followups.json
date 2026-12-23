@@ -391,13 +391,6 @@
     "subject": "Media Library Item A - own Story 20261216T184510Z_ig_own_story_4053330888946577637.mp4 (@karishmaashita, sage/olive hand-embellished off-shoulder blouse+dupatta) - split out from the bundled entry for its own single Telegram approval",
     "follow_up": "Pending Suraj's Telegram tap (Approve/Reject/Hold) via send-telegram-approval.sh. Approve authorizes creative-copywriter's interactive SKU-identification session only, not a live Meta change by itself."
   },
-  "KL-2026-12-20-HEARTBEAT-DAILYCHECK": {
-    "id": "KL-2026-12-20-HEARTBEAT-DAILYCHECK",
-    "date": "2026-12-20",
-    "type": "observation",
-    "subject": "Daily heartbeat (2026-12-20) - account clean on health/pacing/disapprovals/frequency/gender/age, within budget ceiling at Rs7,514/8,150; Media Library 0+0 unreviewed; disk-space re-escalated separately (grew past the threshold the prior heartbeat itself set); channel-analysis flagged 3 leftover non-Instagram-only ad sets, resulting in one real placement-restriction plan now sent for Telegram approval",
-    "follow_up": "Awaiting Surajs Telegram tap on KL-2026-12-20-153912 (Loomiere IG Engaged Instagram-only placement restriction, message_id 646) - if still unanswered, re-raise at the next weekly review (~2026-12-21). Continue each other named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Frozen Blue 2-week stop-rule (~2026-12-21/22), Broad Advantage+ raise-eligibility at the next weekly review (~2026-12-21), kajolunfiltered re-check (2026-12-21), or USCA swap day-14 review (2026-12-24). Disk-space: re-check next heartbeat regardless of whether Suraj has acted on the 2026-12-20 re-escalation."
-  },
   "KL-2026-12-21-025301": {
     "id": "KL-2026-12-21-025301",
     "date": "2026-12-21",
@@ -460,5 +453,12 @@
     "type": "observation",
     "subject": "Weekly review (2026-12-21) - comment sweep across the 15 most recent own posts since the 2026-12-14 boundary found 2 routine unanswered comments and 2 flagged individually (1 recurring ambiguous-account pattern, 1 new ambiguous)",
     "follow_up": "marketing-lead must re-GET each comment id + its replies edge immediately before executing and must show the batch to the user before executing per hard rule 3. The aesana0710 pattern remains open from prior cycles (last checked 43+ days unanswered as of 2026-11-30) - continue monitoring, do not re-escalate identically unless Suraj has not acted by the next natural check."
+  },
+  "KL-2026-12-23-WEEKLYSELFCHECK-DISKSPACE-DUENOWSWEEP-SILENTDROP": {
+    "id": "KL-2026-12-23-WEEKLYSELFCHECK-DISKSPACE-DUENOWSWEEP-SILENTDROP",
+    "date": "2026-12-23",
+    "type": "observation",
+    "subject": "Due-now sweep (recipe 8) silently dropped the active disk-space re-escalation watch the same day it was created - re-check lapsed for 2 days while real data loss continued/worsened",
+    "follow_up": "Monthly self-audit: decide how open-followups.json should distinguish a resolving linked_to from a referencing one (e.g. restrict scripts/update-open-followups.py's removal step to entries whose own type is outcome or change, or give consolidated digest entries a separate non-resolving reference field) - until fixed, any still-open item referenced by a same-cycle or later digest entry's linked_to will keep silently vanishing from the due-now sweep. Immediate/separate: disk space still needs direct Suraj action now - re-verify df -h and instagram-collect-cron.log at tomorrow's heartbeat regardless of the index gap, and treat this as a live, manually-tracked watch until the index-level problem is actually fixed."
   }
 }
