@@ -454,18 +454,18 @@
     "subject": "Weekly review (2026-12-21) - comment sweep across the 15 most recent own posts since the 2026-12-14 boundary found 2 routine unanswered comments and 2 flagged individually (1 recurring ambiguous-account pattern, 1 new ambiguous)",
     "follow_up": "marketing-lead must re-GET each comment id + its replies edge immediately before executing and must show the batch to the user before executing per hard rule 3. The aesana0710 pattern remains open from prior cycles (last checked 43+ days unanswered as of 2026-11-30) - continue monitoring, do not re-escalate identically unless Suraj has not acted by the next natural check."
   },
+  "KL-2026-12-23-DISKSPACE-RESOLVED-GITGC": {
+    "id": "KL-2026-12-23-DISKSPACE-RESOLVED-GITGC",
+    "date": "2026-12-23",
+    "type": "change",
+    "subject": "Disk space freed: repo .git packed (git gc) + weekly cron added",
+    "follow_up": "Next heartbeat: confirm instagram-collect-cron.log shows skipped for low disk: 0 on the 2026-12-24 00:15 run. Hardening instagram_collect.py (persist skipped ids past 3-day lookback) still worth doing, not urgent."
+  },
   "KL-2026-12-23-HEARTBEAT-DAILYCHECK": {
     "id": "KL-2026-12-23-HEARTBEAT-DAILYCHECK",
     "date": "2026-12-23",
     "type": "observation",
     "subject": "Daily heartbeat (2026-12-23) - account clean on health/pacing/disapprovals/frequency/gender/age/channel/new-ad-watch; Media Library 0+0 unreviewed; due-now, stalled-content, unsent-plan and rollback-window bookkeeping sweeps found nothing newly actionable; Loomiere IG Engaged placement-restriction day-2 rollback-watch trending positive but still data-thin; disk-space data-loss watch reconfirmed unchanged (already escalated to Suraj earlier today by the weekly self-check)",
     "follow_up": "Day-3/4 final check tomorrow (2026-12-24): performance-analyst + lead-quality-analyst re-pull Loomiere IG Engaged (52564357579980) with one more full days data, then campaign-strategist renders the actual keep/close-the-watch call (expected: close as a successful placement restriction per KL-2026-12-20-153912s own criteria, given nothing adverse has shown so far) - do not let this lapse past 12-24 unchecked. Separately: re-verify df -h and instagram-collect-cron.log again at tomorrows heartbeat regardless of the open-followups index gap - this is a live, manually-tracked watch until Suraj frees disk space or the index-level bug is fixed; re-notify Suraj only if the condition materially worsens again (not for an unchanged reading)."
-  },
-  "KL-2026-12-23-WEEKLYSELFCHECK-DISKSPACE-DUENOWSWEEP-SILENTDROP": {
-    "id": "KL-2026-12-23-WEEKLYSELFCHECK-DISKSPACE-DUENOWSWEEP-SILENTDROP",
-    "date": "2026-12-23",
-    "type": "observation",
-    "subject": "Due-now sweep (recipe 8) silently dropped the active disk-space re-escalation watch the same day it was created - re-check lapsed for 2 days while real data loss continued/worsened",
-    "follow_up": "Monthly self-audit: decide how open-followups.json should distinguish a resolving linked_to from a referencing one (e.g. restrict scripts/update-open-followups.py's removal step to entries whose own type is outcome or change, or give consolidated digest entries a separate non-resolving reference field) - until fixed, any still-open item referenced by a same-cycle or later digest entry's linked_to will keep silently vanishing from the due-now sweep. Immediate/separate: disk space still needs direct Suraj action now - re-verify df -h and instagram-collect-cron.log at tomorrow's heartbeat regardless of the index gap, and treat this as a live, manually-tracked watch until the index-level problem is actually fixed."
   }
 }
