@@ -454,6 +454,13 @@
     "subject": "Weekly review (2026-12-21) - comment sweep across the 15 most recent own posts since the 2026-12-14 boundary found 2 routine unanswered comments and 2 flagged individually (1 recurring ambiguous-account pattern, 1 new ambiguous)",
     "follow_up": "marketing-lead must re-GET each comment id + its replies edge immediately before executing and must show the batch to the user before executing per hard rule 3. The aesana0710 pattern remains open from prior cycles (last checked 43+ days unanswered as of 2026-11-30) - continue monitoring, do not re-escalate identically unless Suraj has not acted by the next natural check."
   },
+  "KL-2026-12-23-HEARTBEAT-DAILYCHECK": {
+    "id": "KL-2026-12-23-HEARTBEAT-DAILYCHECK",
+    "date": "2026-12-23",
+    "type": "observation",
+    "subject": "Daily heartbeat (2026-12-23) - account clean on health/pacing/disapprovals/frequency/gender/age/channel/new-ad-watch; Media Library 0+0 unreviewed; due-now, stalled-content, unsent-plan and rollback-window bookkeeping sweeps found nothing newly actionable; Loomiere IG Engaged placement-restriction day-2 rollback-watch trending positive but still data-thin; disk-space data-loss watch reconfirmed unchanged (already escalated to Suraj earlier today by the weekly self-check)",
+    "follow_up": "Day-3/4 final check tomorrow (2026-12-24): performance-analyst + lead-quality-analyst re-pull Loomiere IG Engaged (52564357579980) with one more full days data, then campaign-strategist renders the actual keep/close-the-watch call (expected: close as a successful placement restriction per KL-2026-12-20-153912s own criteria, given nothing adverse has shown so far) - do not let this lapse past 12-24 unchecked. Separately: re-verify df -h and instagram-collect-cron.log again at tomorrows heartbeat regardless of the open-followups index gap - this is a live, manually-tracked watch until Suraj frees disk space or the index-level bug is fixed; re-notify Suraj only if the condition materially worsens again (not for an unchanged reading)."
+  },
   "KL-2026-12-23-WEEKLYSELFCHECK-DISKSPACE-DUENOWSWEEP-SILENTDROP": {
     "id": "KL-2026-12-23-WEEKLYSELFCHECK-DISKSPACE-DUENOWSWEEP-SILENTDROP",
     "date": "2026-12-23",
