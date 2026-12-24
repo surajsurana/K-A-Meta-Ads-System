@@ -447,11 +447,11 @@
     "subject": "Disk space freed: repo .git packed (git gc) + weekly cron added",
     "follow_up": "Next heartbeat: confirm instagram-collect-cron.log shows skipped for low disk: 0 on the 2026-12-24 00:15 run. Hardening instagram_collect.py (persist skipped ids past 3-day lookback) still worth doing, not urgent."
   },
-  "KL-2026-12-24-HEARTBEAT-DAILYCHECK": {
-    "id": "KL-2026-12-24-HEARTBEAT-DAILYCHECK",
+  "KL-2026-12-24-015153-CS-LOOMIEREROLLBACKWATCH-CLOSE": {
+    "id": "KL-2026-12-24-015153-CS-LOOMIEREROLLBACKWATCH-CLOSE",
     "date": "2026-12-24",
-    "type": "observation",
-    "subject": "Daily heartbeat (2026-12-24) account clean on health/disapprovals/gender/age/new-ads; Loomiere IG Engaged 365D & Followers (52564357579980) day-3/4 FINAL placement-restriction rollback-watch check (deadline today per KL-2026-12-23-HEARTBEAT-DAILYCHECKs follow_up) - cost per conversation trend is now at the edge of rollback trigger (b)",
-    "follow_up": "campaign-strategist renders the keep/rollback-or-close-the-watch call today (2026-12-24), combining this data with lead-quality-analysts parallel enquiry-quality read for the same days. Given 12/24 is only a partial day so far, if the call is close, a same-day re-check of the full 12/24 figures (once the day completes) is reasonable before finalizing, rather than deciding on 12/23 alone."
+    "type": "outcome",
+    "subject": "Loomiere | IG Engaged 365D & Followers | WhatsApp | India (52564357579980) Instagram-only placement-restriction rollback watch - CLOSED as successful, keep running (no rollback)",
+    "follow_up": "No special daily watch continues - the plan's own 3-4 day window is now closed. Fold this ad set's cost-per-conversation and serious-or-better rate into the normal weekly review cadence. Only revisit rollback if a future reading shows cost-per-conversation sustained above ~Rs76-100 for 2+ consecutive days (not one thin day) together with a larger-sample junk/serious-or-better read confirming no offsetting quality gain - that would be new evidence, not a reconfirmation of today's thin signal."
   }
 }
