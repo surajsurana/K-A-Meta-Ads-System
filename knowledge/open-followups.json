@@ -391,13 +391,6 @@
     "subject": "KL-2026-12-16-CS-MEDIALIBRARY-KAJOLUNFILTERED-TEST",
     "follow_up": "re-check 2026-12-28: if plan KL-2026-12-16-CS-MEDIALIBRARY-KAJOLUNFILTERED-TEST is still not approved/rejected (no later type:override or type:change linked to it), resend via scripts/send-telegram-approval.sh at that week's review and list it under the digest's Hold items section"
   },
-  "KL-2026-12-21-153912-EXEC": {
-    "id": "KL-2026-12-21-153912-EXEC",
-    "date": "2026-12-21",
-    "type": "change",
-    "subject": "Loomiere | IG Engaged 365D & Followers | WhatsApp | India (52564357579980) - placements restricted to Instagram-only, executed per KL-2026-12-20-153912",
-    "follow_up": "3-4 day rollback watch through about 2026-12-23/24 per the plan's stated criteria (baseline Rs50.88/conversation, ~55 conversations/14d, ~Rs200/day delivery). performance-analyst and lead-quality-analyst to re-check per the plan's own follow_up."
-  },
   "KL-2026-12-21-CS-CONTENT-DISPOSITIONS": {
     "id": "KL-2026-12-21-CS-CONTENT-DISPOSITIONS",
     "date": "2026-12-21",
@@ -454,11 +447,11 @@
     "subject": "Disk space freed: repo .git packed (git gc) + weekly cron added",
     "follow_up": "Next heartbeat: confirm instagram-collect-cron.log shows skipped for low disk: 0 on the 2026-12-24 00:15 run. Hardening instagram_collect.py (persist skipped ids past 3-day lookback) still worth doing, not urgent."
   },
-  "KL-2026-12-23-HEARTBEAT-DAILYCHECK": {
-    "id": "KL-2026-12-23-HEARTBEAT-DAILYCHECK",
-    "date": "2026-12-23",
+  "KL-2026-12-24-HEARTBEAT-DAILYCHECK": {
+    "id": "KL-2026-12-24-HEARTBEAT-DAILYCHECK",
+    "date": "2026-12-24",
     "type": "observation",
-    "subject": "Daily heartbeat (2026-12-23) - account clean on health/pacing/disapprovals/frequency/gender/age/channel/new-ad-watch; Media Library 0+0 unreviewed; due-now, stalled-content, unsent-plan and rollback-window bookkeeping sweeps found nothing newly actionable; Loomiere IG Engaged placement-restriction day-2 rollback-watch trending positive but still data-thin; disk-space data-loss watch reconfirmed unchanged (already escalated to Suraj earlier today by the weekly self-check)",
-    "follow_up": "Day-3/4 final check tomorrow (2026-12-24): performance-analyst + lead-quality-analyst re-pull Loomiere IG Engaged (52564357579980) with one more full days data, then campaign-strategist renders the actual keep/close-the-watch call (expected: close as a successful placement restriction per KL-2026-12-20-153912s own criteria, given nothing adverse has shown so far) - do not let this lapse past 12-24 unchecked. Separately: re-verify df -h and instagram-collect-cron.log again at tomorrows heartbeat regardless of the open-followups index gap - this is a live, manually-tracked watch until Suraj frees disk space or the index-level bug is fixed; re-notify Suraj only if the condition materially worsens again (not for an unchanged reading)."
+    "subject": "Daily heartbeat (2026-12-24) account clean on health/disapprovals/gender/age/new-ads; Loomiere IG Engaged 365D & Followers (52564357579980) day-3/4 FINAL placement-restriction rollback-watch check (deadline today per KL-2026-12-23-HEARTBEAT-DAILYCHECKs follow_up) - cost per conversation trend is now at the edge of rollback trigger (b)",
+    "follow_up": "campaign-strategist renders the keep/rollback-or-close-the-watch call today (2026-12-24), combining this data with lead-quality-analysts parallel enquiry-quality read for the same days. Given 12/24 is only a partial day so far, if the call is close, a same-day re-check of the full 12/24 figures (once the day completes) is reasonable before finalizing, rather than deciding on 12/23 alone."
   }
 }
