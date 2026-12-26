@@ -439,12 +439,5 @@
     "type": "observation",
     "subject": "Weekly review (2026-12-21) - comment sweep across the 15 most recent own posts since the 2026-12-14 boundary found 2 routine unanswered comments and 2 flagged individually (1 recurring ambiguous-account pattern, 1 new ambiguous)",
     "follow_up": "marketing-lead must re-GET each comment id + its replies edge immediately before executing and must show the batch to the user before executing per hard rule 3. The aesana0710 pattern remains open from prior cycles (last checked 43+ days unanswered as of 2026-11-30) - continue monitoring, do not re-escalate identically unless Suraj has not acted by the next natural check."
-  },
-  "KL-2026-12-26-CS-THEUNTOLDSTORIES-DISPOSITION": {
-    "id": "KL-2026-12-26-CS-THEUNTOLDSTORIES-DISPOSITION",
-    "date": "2026-12-26",
-    "type": "decision",
-    "subject": "Media Library own-Story clips from @theuntoldstories.in shoot, 2 items (ivory caped lehenga kneeling w/ rose; B&W cape-swirl same look) - disposition HOLD pending raw-footage sourcing question to Suraj/production",
-    "follow_up": "Awaiting Suraj answer via Telegram (Approve = ask @theuntoldstories.in/production whether raw shoot files exist outside Instagram and can be shared; Reject = do not pursue, let it close; Hold = decide later). If raw files are sourced, re-open as a new TEST disposition (item a primary, item b secondary-at-best) once files are actually in hand - this entry does not self-resolve without that action."
   }
 }
