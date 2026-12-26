@@ -439,5 +439,12 @@
     "type": "observation",
     "subject": "Weekly review (2026-12-21) - comment sweep across the 15 most recent own posts since the 2026-12-14 boundary found 2 routine unanswered comments and 2 flagged individually (1 recurring ambiguous-account pattern, 1 new ambiguous)",
     "follow_up": "marketing-lead must re-GET each comment id + its replies edge immediately before executing and must show the batch to the user before executing per hard rule 3. The aesana0710 pattern remains open from prior cycles (last checked 43+ days unanswered as of 2026-11-30) - continue monitoring, do not re-escalate identically unless Suraj has not acted by the next natural check."
+  },
+  "KL-2026-12-26-HEARTBEAT-DAILYCHECK-SUMMARY": {
+    "id": "KL-2026-12-26-HEARTBEAT-DAILYCHECK-SUMMARY",
+    "date": "2026-12-26",
+    "type": "observation",
+    "subject": "Daily heartbeat (2026-12-26) - account fully clean on health/pacing/disapprovals/frequency/gender/age/channel; no active launch budget; due-now, stalled-content, unsent-plan, catch-up and rollback-window sweeps all clean; Media Library found 3 new own-Story items, 2 held pending a real question to Suraj (raw footage sourcing), 1 rejected and closed",
+    "follow_up": "No live action pending beyond the Telegram question already sent (message_id 661, likely needs re-sending if unanswered by next weekly review since the Story permalinks referenced have likely expired past 24h). Continue each other named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: held plan KL-2026-12-16-CS-MEDIALIBRARY-KAJOLUNFILTERED-TEST re-check due 2026-12-28, or needs_session content items (Ruby Red, Rich Maroon, Priyaas Makeover, Kajolrpaswwanteam, Simran Luthria) getting a Suraj-provided product ID."
   }
 }
