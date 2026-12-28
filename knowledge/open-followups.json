@@ -426,13 +426,6 @@
     "subject": "Own post 18119746661628426 (@shivani_bafna feature, instagram.com/p/DhX_FI_kW6g/) - PROVISIONAL lean TEST, final disposition deferred to next interactive session (headless vision constraint)",
     "follow_up": "Next interactive campaign-strategist session: pull 2-3 frames/thumbnails from instagram.com/p/DhX_FI_kW6g/ (media_id 18119746661628426), form an independent visual read against the brand brief, then finalize TEST/HOLD/REJECT. If TEST is confirmed, send Suraj a tappable Approve/Reject/Hold via scripts/send-telegram-approval.sh with the direct permalink in the telegram_summary before briefing creative-copywriter - APPROVE there authorizes briefing/build only, not go-live, per the standing two-step discipline."
   },
-  "KL-2026-12-28-011447-BUG-BUTTONDATA": {
-    "id": "KL-2026-12-28-011447-BUG-BUTTONDATA",
-    "date": "2026-12-28",
-    "type": "observation",
-    "subject": "scripts/send-telegram-approval.sh BUTTON_DATA_INVALID - new variant, single-plan id (not paired) overflows Telegrams 64-byte callback_data limit",
-    "follow_up": "Next interactive session or weekly self-check: build the actual fix proposed back on 2026-10-29 (short opaque token mapped server-side instead of encoding full plan ids in callback_data) so this stops recurring in new variants - now confirmed in both the paired-button and single-plan-button code paths. Also worth a quiet convention going forward: keep learning-log ids used as Telegram plan ids under ~55 chars so this class of bug cannot recur regardless of the underlying script fix."
-  },
   "KL-2026-12-28-CS-KAJOLUNFILTERED-RECHECK2": {
     "id": "KL-2026-12-28-CS-KAJOLUNFILTERED-RECHECK2",
     "date": "2026-12-28",
