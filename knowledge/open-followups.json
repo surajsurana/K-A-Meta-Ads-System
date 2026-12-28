@@ -432,5 +432,12 @@
     "type": "observation",
     "subject": "Held-plan re-check (weekly review step 0): KL-2026-12-26-CS-THEUNTOLDSTORIES-DISPOSITION (held via Telegram 2026-12-26 KL-2026-12-26-174630) - nothing material changed, resent unchanged",
     "follow_up": "Plan KL-2026-12-26-CS-THEUNTOLDSTORIES-DISPOSITION now pending again (message_id 663). If still unresolved at the next weekly review (~2027-01-04), re-check and resend again under the same discipline - this is only its first recheck so no escalation flag yet."
+  },
+  "KL-2026-12-28-LQ-WEEKLYPOLARIZATION-BROADADV-9THDEC": {
+    "id": "KL-2026-12-28-LQ-WEEKLYPOLARIZATION-BROADADV-9THDEC",
+    "date": "2026-12-28",
+    "type": "observation",
+    "subject": "Weekly review 2026-12-28 (window 2026-12-21 to 2026-12-27) - quality mix polarized account-wide (more junk AND more serious, less browsing) rather than uniformly degrading; answers two open watches from KL-2026-12-21-CS-WEEKLYREVIEW-ADSETDISPOSITIONS",
+    "follow_up": "Broad Advantage+ junk-watch: this is now the 2nd consecutive week above the 51.9% normal (68.4% then 63.1%) - if a 3rd review also shows elevated junk alongside any cost deterioration (not seen yet - cost fell this week), that is the point campaign-strategist flagged as crossing into the rollback-criteria conversation. 9th Dec 25: weak-week follow-up is answered and can be closed - no repeat, quality and cost both improved."
   }
 }
