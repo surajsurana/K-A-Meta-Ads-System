@@ -405,13 +405,6 @@
     "subject": "Daily heartbeat (2026-12-26) - account fully clean on health/pacing/disapprovals/frequency/gender/age/channel; no active launch budget; due-now, stalled-content, unsent-plan, catch-up and rollback-window sweeps all clean; Media Library found 3 new own-Story items, 2 held pending a real question to Suraj (raw footage sourcing), 1 rejected and closed",
     "follow_up": "No live action pending beyond the Telegram question already sent (message_id 661, likely needs re-sending if unanswered by next weekly review since the Story permalinks referenced have likely expired past 24h). Continue each other named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: held plan KL-2026-12-16-CS-MEDIALIBRARY-KAJOLUNFILTERED-TEST re-check due 2026-12-28, or needs_session content items (Ruby Red, Rich Maroon, Priyaas Makeover, Kajolrpaswwanteam, Simran Luthria) getting a Suraj-provided product ID."
   },
-  "KL-2026-12-28-010504-CS-WEEKLYREVIEW-ADSETDISPOSITIONS": {
-    "id": "KL-2026-12-28-010504-CS-WEEKLYREVIEW-ADSETDISPOSITIONS",
-    "date": "2026-12-28",
-    "type": "decision",
-    "subject": "Weekly review 2026-12-28 - combined ad-set dispositions (performance + enquiry quality + placement + pre-committed rules together)",
-    "follow_up": "media-buyer: build a pause plan for ad 52547120579980 (India Whatsapp 9th Dec 25) and ad 52558970562980 (Cold Prospecting USA), and a winner-raise plan for Cold Prospecting USA (Rs500->Rs600) and Canada (Rs450->Rs540), both as separate Telegram approvals. creative-copywriter: (1) next interactive session, re-identify the real product on ad 52547120416180's current video for the stale-map correction; (2) new creative angle for India Insta Engaged 365D (Sargun Mehta pool); (3) KAFL018 refresh (see per-product entry). Suraj: footage-sourcing gap on both Interest Stack (Red Quilted Shawl-Collar, no video exists) and Profile Visits (no atelier/process footage) needs fresh raw content, not another build attempt - flagging together since both are the same root cause. Re-check Frozen Blue's quality dip and Golden Muse's volume/order progress at next review."
-  },
   "KL-2026-12-28-010542-CS-GEODEMO-DISPOSITIONS": {
     "id": "KL-2026-12-28-010542-CS-GEODEMO-DISPOSITIONS",
     "date": "2026-12-28",
@@ -425,6 +418,13 @@
     "type": "decision",
     "subject": "Weekly review 2026-12-28 - per-product zero-order dispositions (Sec3d): differentiated calls on KAFL019/018/004/017 and the remaining 9, not a uniform response",
     "follow_up": "creative-copywriter: (1) identify the ad set carrying KAFL019's 2 ads (not stated in this cycle's handoff) and brief a fresh creative angle; (2) brief a genuinely different KAFL018 creative treatment (not another same-pool swap) for the Delhi/Mumbai ad set 6862975169176. Re-check KAFL019/018 order status and KAFL004's shared-ad siblings at next per-product sweep."
+  },
+  "KL-2026-12-28-010648-CS-WINNERSBUDGET-ALLOCATION": {
+    "id": "KL-2026-12-28-010648-CS-WINNERSBUDGET-ALLOCATION",
+    "date": "2026-12-28",
+    "type": "decision",
+    "subject": "Weekly review 2026-12-28 - portfolio budget allocation check, Sec3f winner-raise (Cold Prospecting USA/Canada), and the one-line Budget verdict",
+    "follow_up": "media-buyer: build and send for Telegram approval (1) the winner-raise plan (USA Rs500->Rs600, Canada Rs450->Rs540, fresh live re-verification of the Rs7,514 base first) and (2) the two fair-chance pause plans, sequenced with the pause(s) first or alongside the raise. Re-check whether the 30-day ROAS decline continues for a 2nd consecutive review next cycle (Sec3e's actual cut-trigger threshold) and whether Thailand/Australia's identity-verification block has cleared."
   },
   "KL-2026-12-28-CS-KAJOLUNFILTERED-RECHECK2": {
     "id": "KL-2026-12-28-CS-KAJOLUNFILTERED-RECHECK2",
