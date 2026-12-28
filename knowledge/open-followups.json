@@ -398,13 +398,6 @@
     "subject": "India Insta Engaged 365D & Followers (adset 6538717752176) - 30-day frequency hits a new high (5.089), though the weekly contribution itself is flat/declining",
     "follow_up": "campaign-strategist: weigh whether this ad set's custom-audience pool needs expansion (new lookalike tier, broader engaged window) or a budget trim, given it is the account's largest single ad set by committed daily budget and its audience pool is fixed, not growing."
   },
-  "KL-2026-12-26-HEARTBEAT-DAILYCHECK-SUMMARY": {
-    "id": "KL-2026-12-26-HEARTBEAT-DAILYCHECK-SUMMARY",
-    "date": "2026-12-26",
-    "type": "observation",
-    "subject": "Daily heartbeat (2026-12-26) - account fully clean on health/pacing/disapprovals/frequency/gender/age/channel; no active launch budget; due-now, stalled-content, unsent-plan, catch-up and rollback-window sweeps all clean; Media Library found 3 new own-Story items, 2 held pending a real question to Suraj (raw footage sourcing), 1 rejected and closed",
-    "follow_up": "No live action pending beyond the Telegram question already sent (message_id 661, likely needs re-sending if unanswered by next weekly review since the Story permalinks referenced have likely expired past 24h). Continue each other named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: held plan KL-2026-12-16-CS-MEDIALIBRARY-KAJOLUNFILTERED-TEST re-check due 2026-12-28, or needs_session content items (Ruby Red, Rich Maroon, Priyaas Makeover, Kajolrpaswwanteam, Simran Luthria) getting a Suraj-provided product ID."
-  },
   "KL-2026-12-28-010542-CS-GEODEMO-DISPOSITIONS": {
     "id": "KL-2026-12-28-010542-CS-GEODEMO-DISPOSITIONS",
     "date": "2026-12-28",
@@ -439,5 +432,12 @@
     "type": "observation",
     "subject": "Held-plan re-check (weekly review step 0): KL-2026-12-26-CS-THEUNTOLDSTORIES-DISPOSITION (held via Telegram 2026-12-26 KL-2026-12-26-174630) - nothing material changed, resent unchanged",
     "follow_up": "Plan KL-2026-12-26-CS-THEUNTOLDSTORIES-DISPOSITION now pending again (message_id 663). If still unresolved at the next weekly review (~2027-01-04), re-check and resend again under the same discipline - this is only its first recheck so no escalation flag yet."
+  },
+  "KL-2026-12-28-HEARTBEAT-DAILYCHECK": {
+    "id": "KL-2026-12-28-HEARTBEAT-DAILYCHECK",
+    "date": "2026-12-28",
+    "type": "observation",
+    "subject": "Daily heartbeat (2026-12-28) - account fully clean on health/pacing/disapprovals/frequency/gender/age/channel; no active launch budget; due-now, stalled-content, unsent-plan and rollback-window sweeps all clean (today's weekly review, which ran ~01:05-01:15 UTC, already resolved everything that would otherwise surface here); Media Library found 1 new instagram_auto item, already a near-duplicate match to an existing in-rotation ad creative, no new disposition",
+    "follow_up": "No live action pending. Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Cold Prospecting Canada's Facebook placement share (8.2% 3-day) if it keeps climbing, the pending Telegram approvals awaiting Suraj (Kajolunfiltered msg 662, TheUntoldStories msg 663, winner-raise USA/CA msg 664, fair-chance pause Crimson Red Bustier msg 666 - re-raise at the next weekly review (~2027-01-04) if still unanswered), or the still-blocked Teal Halter Corset creative refresh and Profile Visits atelier-footage gap, both needing an interactive session to resolve."
   }
 }
