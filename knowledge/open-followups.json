@@ -426,6 +426,13 @@
     "subject": "Weekly review 2026-12-28 - portfolio budget allocation check, Sec3f winner-raise (Cold Prospecting USA/Canada), and the one-line Budget verdict",
     "follow_up": "media-buyer: build and send for Telegram approval (1) the winner-raise plan (USA Rs500->Rs600, Canada Rs450->Rs540, fresh live re-verification of the Rs7,514 base first) and (2) the two fair-chance pause plans, sequenced with the pause(s) first or alongside the raise. Re-check whether the 30-day ROAS decline continues for a 2nd consecutive review next cycle (Sec3e's actual cut-trigger threshold) and whether Thailand/Australia's identity-verification block has cleared."
   },
+  "KL-2026-12-28-010722-CS-UGC-SHIVANIBAFNA-DISPOSITION": {
+    "id": "KL-2026-12-28-010722-CS-UGC-SHIVANIBAFNA-DISPOSITION",
+    "date": "2026-12-28",
+    "type": "decision",
+    "subject": "Own post 18119746661628426 (@shivani_bafna feature, instagram.com/p/DhX_FI_kW6g/) - PROVISIONAL lean TEST, final disposition deferred to next interactive session (headless vision constraint)",
+    "follow_up": "Next interactive campaign-strategist session: pull 2-3 frames/thumbnails from instagram.com/p/DhX_FI_kW6g/ (media_id 18119746661628426), form an independent visual read against the brand brief, then finalize TEST/HOLD/REJECT. If TEST is confirmed, send Suraj a tappable Approve/Reject/Hold via scripts/send-telegram-approval.sh with the direct permalink in the telegram_summary before briefing creative-copywriter - APPROVE there authorizes briefing/build only, not go-live, per the standing two-step discipline."
+  },
   "KL-2026-12-28-CS-KAJOLUNFILTERED-RECHECK2": {
     "id": "KL-2026-12-28-CS-KAJOLUNFILTERED-RECHECK2",
     "date": "2026-12-28",
