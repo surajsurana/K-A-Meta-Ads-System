@@ -412,6 +412,13 @@
     "subject": "Weekly review 2026-12-28 - combined ad-set dispositions (performance + enquiry quality + placement + pre-committed rules together)",
     "follow_up": "media-buyer: build a pause plan for ad 52547120579980 (India Whatsapp 9th Dec 25) and ad 52558970562980 (Cold Prospecting USA), and a winner-raise plan for Cold Prospecting USA (Rs500->Rs600) and Canada (Rs450->Rs540), both as separate Telegram approvals. creative-copywriter: (1) next interactive session, re-identify the real product on ad 52547120416180's current video for the stale-map correction; (2) new creative angle for India Insta Engaged 365D (Sargun Mehta pool); (3) KAFL018 refresh (see per-product entry). Suraj: footage-sourcing gap on both Interest Stack (Red Quilted Shawl-Collar, no video exists) and Profile Visits (no atelier/process footage) needs fresh raw content, not another build attempt - flagging together since both are the same root cause. Re-check Frozen Blue's quality dip and Golden Muse's volume/order progress at next review."
   },
+  "KL-2026-12-28-010542-CS-GEODEMO-DISPOSITIONS": {
+    "id": "KL-2026-12-28-010542-CS-GEODEMO-DISPOSITIONS",
+    "date": "2026-12-28",
+    "type": "decision",
+    "subject": "Weekly review 2026-12-28 - geographic/demographic dispositions: UP/MP/Rajasthan waste pattern (exclusion-gap flagged), UK reactivation (REJECTED - wrong ad set identified in the handoff), DOB coverage (no action)",
+    "follow_up": "performance-analyst owes two outstanding reconciliations before either geography is re-weighed again: (1) is the 2026-11-26 UP exclusion still live, and were MP/Rajasthan ever actually included in any exclusion build (vs. only discussed); (2) the same-window/same-method UK figure reconciliation first asked on 2026-12-14, still outstanding after 2 further cycles. No live UK or MP/Rajasthan targeting change proposed until those land. DOB: continue standing weekly tracking, no dated re-check needed."
+  },
   "KL-2026-12-28-CS-KAJOLUNFILTERED-RECHECK2": {
     "id": "KL-2026-12-28-CS-KAJOLUNFILTERED-RECHECK2",
     "date": "2026-12-28",
@@ -425,12 +432,5 @@
     "type": "observation",
     "subject": "Held-plan re-check (weekly review step 0): KL-2026-12-26-CS-THEUNTOLDSTORIES-DISPOSITION (held via Telegram 2026-12-26 KL-2026-12-26-174630) - nothing material changed, resent unchanged",
     "follow_up": "Plan KL-2026-12-26-CS-THEUNTOLDSTORIES-DISPOSITION now pending again (message_id 663). If still unresolved at the next weekly review (~2027-01-04), re-check and resend again under the same discipline - this is only its first recheck so no escalation flag yet."
-  },
-  "KL-2026-12-28-PA-GEODEMO-SWEEP": {
-    "id": "KL-2026-12-28-PA-GEODEMO-SWEEP",
-    "date": "2026-12-28",
-    "type": "observation",
-    "subject": "Geography (both directions) and DOB-coverage sweep (S3c) - UK revenue continues against a currently-dormant/paused UK test ad set; known UP/Rajasthan/MP underperformance pattern confirmed still thin; DOB coverage 817 customers/99 known (12.1%, +0.22pp vs last review)",
-    "follow_up": "campaign-strategist to decide whether the dormant UK ad set (6737601153976) is worth reactivating given continuing UK revenue, and whether the UP/Rajasthan/MP pattern now warrants a targeting change beyond continued monitoring - neither decided here."
   }
 }
