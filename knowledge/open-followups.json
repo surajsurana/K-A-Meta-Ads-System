@@ -433,6 +433,13 @@
     "subject": "Held-plan re-check (weekly review step 0): KL-2026-12-26-CS-THEUNTOLDSTORIES-DISPOSITION (held via Telegram 2026-12-26 KL-2026-12-26-174630) - nothing material changed, resent unchanged",
     "follow_up": "Plan KL-2026-12-26-CS-THEUNTOLDSTORIES-DISPOSITION now pending again (message_id 663). If still unresolved at the next weekly review (~2027-01-04), re-check and resend again under the same discipline - this is only its first recheck so no escalation flag yet."
   },
+  "KL-2026-12-28-LQ-FROZENBLUE-WEEKDIP": {
+    "id": "KL-2026-12-28-LQ-FROZENBLUE-WEEKDIP",
+    "date": "2026-12-28",
+    "type": "observation",
+    "subject": "First Love | Frozen Blue (KAFL017) Test | India (ad set 52574501984980, ad 52574534857180) - this week's own-week serious-or-better rate dropped sharply from the strength cited when KL-2026-12-21-LQ-FROZENBLUETEST-STRENGTHENED closed the 2-week stop-rule checkpoint",
+    "follow_up": "Watch whether this week's dip (16.3% serious-or-better, n=49) is a one-off or the start of a reversion toward the account's ~6.7% norm - re-check at next weekly review with another full week of fresh data. Also watch for this ad set's first order-conversion read once its earliest enquiries clear the 30-day maturity window."
+  },
   "KL-2026-12-28-LQ-WEEKLYPOLARIZATION-BROADADV-9THDEC": {
     "id": "KL-2026-12-28-LQ-WEEKLYPOLARIZATION-BROADADV-9THDEC",
     "date": "2026-12-28",
