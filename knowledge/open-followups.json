@@ -405,6 +405,13 @@
     "subject": "Daily heartbeat (2026-12-26) - account fully clean on health/pacing/disapprovals/frequency/gender/age/channel; no active launch budget; due-now, stalled-content, unsent-plan, catch-up and rollback-window sweeps all clean; Media Library found 3 new own-Story items, 2 held pending a real question to Suraj (raw footage sourcing), 1 rejected and closed",
     "follow_up": "No live action pending beyond the Telegram question already sent (message_id 661, likely needs re-sending if unanswered by next weekly review since the Story permalinks referenced have likely expired past 24h). Continue each other named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: held plan KL-2026-12-16-CS-MEDIALIBRARY-KAJOLUNFILTERED-TEST re-check due 2026-12-28, or needs_session content items (Ruby Red, Rich Maroon, Priyaas Makeover, Kajolrpaswwanteam, Simran Luthria) getting a Suraj-provided product ID."
   },
+  "KL-2026-12-28-010504-CS-WEEKLYREVIEW-ADSETDISPOSITIONS": {
+    "id": "KL-2026-12-28-010504-CS-WEEKLYREVIEW-ADSETDISPOSITIONS",
+    "date": "2026-12-28",
+    "type": "decision",
+    "subject": "Weekly review 2026-12-28 - combined ad-set dispositions (performance + enquiry quality + placement + pre-committed rules together)",
+    "follow_up": "media-buyer: build a pause plan for ad 52547120579980 (India Whatsapp 9th Dec 25) and ad 52558970562980 (Cold Prospecting USA), and a winner-raise plan for Cold Prospecting USA (Rs500->Rs600) and Canada (Rs450->Rs540), both as separate Telegram approvals. creative-copywriter: (1) next interactive session, re-identify the real product on ad 52547120416180's current video for the stale-map correction; (2) new creative angle for India Insta Engaged 365D (Sargun Mehta pool); (3) KAFL018 refresh (see per-product entry). Suraj: footage-sourcing gap on both Interest Stack (Red Quilted Shawl-Collar, no video exists) and Profile Visits (no atelier/process footage) needs fresh raw content, not another build attempt - flagging together since both are the same root cause. Re-check Frozen Blue's quality dip and Golden Muse's volume/order progress at next review."
+  },
   "KL-2026-12-28-CS-KAJOLUNFILTERED-RECHECK2": {
     "id": "KL-2026-12-28-CS-KAJOLUNFILTERED-RECHECK2",
     "date": "2026-12-28",
@@ -419,39 +426,11 @@
     "subject": "Held-plan re-check (weekly review step 0): KL-2026-12-26-CS-THEUNTOLDSTORIES-DISPOSITION (held via Telegram 2026-12-26 KL-2026-12-26-174630) - nothing material changed, resent unchanged",
     "follow_up": "Plan KL-2026-12-26-CS-THEUNTOLDSTORIES-DISPOSITION now pending again (message_id 663). If still unresolved at the next weekly review (~2027-01-04), re-check and resend again under the same discipline - this is only its first recheck so no escalation flag yet."
   },
-  "KL-2026-12-28-LQ-FROZENBLUE-WEEKDIP": {
-    "id": "KL-2026-12-28-LQ-FROZENBLUE-WEEKDIP",
-    "date": "2026-12-28",
-    "type": "observation",
-    "subject": "First Love | Frozen Blue (KAFL017) Test | India (ad set 52574501984980, ad 52574534857180) - this week's own-week serious-or-better rate dropped sharply from the strength cited when KL-2026-12-21-LQ-FROZENBLUETEST-STRENGTHENED closed the 2-week stop-rule checkpoint",
-    "follow_up": "Watch whether this week's dip (16.3% serious-or-better, n=49) is a one-off or the start of a reversion toward the account's ~6.7% norm - re-check at next weekly review with another full week of fresh data. Also watch for this ad set's first order-conversion read once its earliest enquiries clear the 30-day maturity window."
-  },
-  "KL-2026-12-28-LQ-WEEKLYPOLARIZATION-BROADADV-9THDEC": {
-    "id": "KL-2026-12-28-LQ-WEEKLYPOLARIZATION-BROADADV-9THDEC",
-    "date": "2026-12-28",
-    "type": "observation",
-    "subject": "Weekly review 2026-12-28 (window 2026-12-21 to 2026-12-27) - quality mix polarized account-wide (more junk AND more serious, less browsing) rather than uniformly degrading; answers two open watches from KL-2026-12-21-CS-WEEKLYREVIEW-ADSETDISPOSITIONS",
-    "follow_up": "Broad Advantage+ junk-watch: this is now the 2nd consecutive week above the 51.9% normal (68.4% then 63.1%) - if a 3rd review also shows elevated junk alongside any cost deterioration (not seen yet - cost fell this week), that is the point campaign-strategist flagged as crossing into the rollback-criteria conversation. 9th Dec 25: weak-week follow-up is answered and can be closed - no repeat, quality and cost both improved."
-  },
   "KL-2026-12-28-PA-GEODEMO-SWEEP": {
     "id": "KL-2026-12-28-PA-GEODEMO-SWEEP",
     "date": "2026-12-28",
     "type": "observation",
     "subject": "Geography (both directions) and DOB-coverage sweep (S3c) - UK revenue continues against a currently-dormant/paused UK test ad set; known UP/Rajasthan/MP underperformance pattern confirmed still thin; DOB coverage 817 customers/99 known (12.1%, +0.22pp vs last review)",
     "follow_up": "campaign-strategist to decide whether the dormant UK ad set (6737601153976) is worth reactivating given continuing UK revenue, and whether the UP/Rajasthan/MP pattern now warrants a targeting change beyond continued monitoring - neither decided here."
-  },
-  "KL-2026-12-28-PA-PERPRODUCT-ZEROORDER": {
-    "id": "KL-2026-12-28-PA-PERPRODUCT-ZEROORDER",
-    "date": "2026-12-28",
-    "type": "observation",
-    "subject": "Per-product spend-vs-orders sweep (S3d) - 13 of 34 currently-active confirmed SKUs show zero Stitchflow orders FY-to-date despite real, sustained Meta spend; one ad (52547120416180) carries both a winners-report 'check labels' flag and a stale creative-product-map entry",
-    "follow_up": "campaign-strategist to weigh each of the 13 zero-order SKUs (refresh creative, reduce spend share, or hold given launch-recency caveats) - not decided here, same standing S3d handoff. media-buyer/creative-copywriter to re-send the 2 stale pending_telegram_confirmation checks (Gold Peplum/Gold Sweetheart Bandhani Solo) against the current live creative. The KAFL025/52547120416180 case (check-labels + stale map) should be looked at as one combined item, not two separate ones."
-  },
-  "KL-2026-12-28-PA-WEEKLYREVIEW-HEADLINE": {
-    "id": "KL-2026-12-28-PA-WEEKLYREVIEW-HEADLINE",
-    "date": "2026-12-28",
-    "type": "observation",
-    "subject": "Weekly full account review (2026-12-21 to 2026-12-27) - headline blended numbers, 30-day ROAS trend, sales target/forecast, placement, gender/age, scale-readiness",
-    "follow_up": "campaign-strategist to weigh the declining 30-day ROAS (20.05x, down from 23.64x, below its own 90-day level) against the scale-readiness headroom signal (flat/declining frequency+CPM on all 12 active ad sets) and December running behind target for this cycle's budget-ceiling call - not decided here. Next review: re-check whether the 30-day ROAS decline continues for a second consecutive review (S3e's actual cut-trigger bar)."
   }
 }
