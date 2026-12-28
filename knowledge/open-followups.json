@@ -446,5 +446,12 @@
     "type": "observation",
     "subject": "Weekly review 2026-12-28 (window 2026-12-21 to 2026-12-27) - quality mix polarized account-wide (more junk AND more serious, less browsing) rather than uniformly degrading; answers two open watches from KL-2026-12-21-CS-WEEKLYREVIEW-ADSETDISPOSITIONS",
     "follow_up": "Broad Advantage+ junk-watch: this is now the 2nd consecutive week above the 51.9% normal (68.4% then 63.1%) - if a 3rd review also shows elevated junk alongside any cost deterioration (not seen yet - cost fell this week), that is the point campaign-strategist flagged as crossing into the rollback-criteria conversation. 9th Dec 25: weak-week follow-up is answered and can be closed - no repeat, quality and cost both improved."
+  },
+  "KL-2026-12-28-PA-WEEKLYREVIEW-HEADLINE": {
+    "id": "KL-2026-12-28-PA-WEEKLYREVIEW-HEADLINE",
+    "date": "2026-12-28",
+    "type": "observation",
+    "subject": "Weekly full account review (2026-12-21 to 2026-12-27) - headline blended numbers, 30-day ROAS trend, sales target/forecast, placement, gender/age, scale-readiness",
+    "follow_up": "campaign-strategist to weigh the declining 30-day ROAS (20.05x, down from 23.64x, below its own 90-day level) against the scale-readiness headroom signal (flat/declining frequency+CPM on all 12 active ad sets) and December running behind target for this cycle's budget-ceiling call - not decided here. Next review: re-check whether the 30-day ROAS decline continues for a second consecutive review (S3e's actual cut-trigger bar)."
   }
 }
