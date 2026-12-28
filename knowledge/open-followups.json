@@ -27,13 +27,6 @@
     "subject": "Stitchflow 0-2 day order-entry lag re-check (KL-2026-08-31-005500) - 2026-08-24 to 2026-08-30 window",
     "follow_up": "Apply the same 2-day provisional caveat to every future weekly review's most recent 2 days as standing practice - no new dated check needed, this is now a confirmed recurring pattern rather than an open question."
   },
-  "KL-2026-09-18-014634": {
-    "id": "KL-2026-09-18-014634",
-    "date": "2026-09-18",
-    "type": "observation",
-    "subject": "Midnight Blue Drape Saree ad (52547120416180) - naming discrepancy found during daily heartbeat spend-threshold check",
-    "follow_up": "Next interactive session: creative-copywriter to check whether the creative under this ad ID was swapped without the learning-log/product-map being updated, or whether this is a mapping mix-up between two different ad IDs, before any real disposition review of the Saree ad spend threshold happens."
-  },
   "KL-2026-09-21-CS-BUDGET-CHECK": {
     "id": "KL-2026-09-21-CS-BUDGET-CHECK",
     "date": "2026-09-21",
@@ -446,6 +439,13 @@
     "type": "observation",
     "subject": "Weekly review 2026-12-28 (window 2026-12-21 to 2026-12-27) - quality mix polarized account-wide (more junk AND more serious, less browsing) rather than uniformly degrading; answers two open watches from KL-2026-12-21-CS-WEEKLYREVIEW-ADSETDISPOSITIONS",
     "follow_up": "Broad Advantage+ junk-watch: this is now the 2nd consecutive week above the 51.9% normal (68.4% then 63.1%) - if a 3rd review also shows elevated junk alongside any cost deterioration (not seen yet - cost fell this week), that is the point campaign-strategist flagged as crossing into the rollback-criteria conversation. 9th Dec 25: weak-week follow-up is answered and can be closed - no repeat, quality and cost both improved."
+  },
+  "KL-2026-12-28-PA-PERPRODUCT-ZEROORDER": {
+    "id": "KL-2026-12-28-PA-PERPRODUCT-ZEROORDER",
+    "date": "2026-12-28",
+    "type": "observation",
+    "subject": "Per-product spend-vs-orders sweep (S3d) - 13 of 34 currently-active confirmed SKUs show zero Stitchflow orders FY-to-date despite real, sustained Meta spend; one ad (52547120416180) carries both a winners-report 'check labels' flag and a stale creative-product-map entry",
+    "follow_up": "campaign-strategist to weigh each of the 13 zero-order SKUs (refresh creative, reduce spend share, or hold given launch-recency caveats) - not decided here, same standing S3d handoff. media-buyer/creative-copywriter to re-send the 2 stale pending_telegram_confirmation checks (Gold Peplum/Gold Sweetheart Bandhani Solo) against the current live creative. The KAFL025/52547120416180 case (check-labels + stale map) should be looked at as one combined item, not two separate ones."
   },
   "KL-2026-12-28-PA-WEEKLYREVIEW-HEADLINE": {
     "id": "KL-2026-12-28-PA-WEEKLYREVIEW-HEADLINE",
