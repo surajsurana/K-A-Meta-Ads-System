@@ -265,13 +265,6 @@
     "subject": "Daily heartbeat (2026-11-23) - account clean, no disapprovals/budget breach/gender-age-platform breach; Media Library 0+0 unreviewed; due-today Red Fishcut Corset recheck window resolved CLEAN (no pause) on both cost and quality sides; one side-finding (Cut Out to Reveal apparent post-pause spend) investigated and confirmed false alarm; stalled-content, rollback-window, and new-launch-content sweeps turn up nothing new",
     "follow_up": "No live action pending. Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Uttar Pradesh geo-exclusion rollback window close (2026-11-26), Bottle Green Solo/Burgundy Scalloped exception window (2026-11-27), or Burgundy Scalloped Solo's own fair-chance spend gate being cleared (currently Rs211 of Rs7,029 needed)."
   },
-  "KL-2026-11-25-WEEKLYSELFCHECK-LISTENERNOTRESTARTED": {
-    "id": "KL-2026-11-25-WEEKLYSELFCHECK-LISTENERNOTRESTARTED",
-    "date": "2026-11-25",
-    "type": "observation",
-    "subject": "Both the Nov-11 approved heartbeat-timeout fix and the Nov-18 approved stuck-claim-requeue fix are still not live 13 and 7 days later respectively - the running telegram_approval_listener.py process has not restarted since before either commit, and nobody has been told since Nov 18",
-    "follow_up": "Needs a manual restart of telegram_approval_listener.py on the droplet (or any other event that causes the watchdog to restart it) to pick up the already-committed Nov-18 fix - that restart will then automatically re-queue and finally apply the still-pending Nov-11 heartbeat-timeout fix too. No new Telegram approval needed for either; escalated to Suraj via plain FYI this cycle. Separately worth raising at the next monthly self-audit: should a deploy to telegram_approval_listener.py auto-trigger its own restart, given this is now the second time a real approved fix has sat invisibly undeployed for a week-plus."
-  },
   "KL-2026-11-30-LQ-LOOMIEREIGENGAGED-POSTPAUSE-WEEKLYREAD": {
     "id": "KL-2026-11-30-LQ-LOOMIEREIGENGAGED-POSTPAUSE-WEEKLYREAD",
     "date": "2026-11-30",
@@ -439,5 +432,12 @@
     "type": "observation",
     "subject": "Daily heartbeat (2026-12-29) - account fully clean on health/pacing/disapprovals/frequency/gender/age/channel; no active launch budget; due-now, stalled-content, unsent-plan and rollback-window sweeps all clean; Media Library found 4 new instagram_auto items (2 near-duplicates of existing ad creative, 2 holds pending a human look at fuller carousels), no new disposition",
     "follow_up": "No live action pending. Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Cold Prospecting Canada Facebook placement share if it keeps climbing past a 3rd consecutive day, a recurrence of a one-day account underspend, the pending Telegram approvals awaiting Suraj (Kajolunfiltered msg 662, TheUntoldStories msg 663, winner-raise USA/CA msg 664, fair-chance pause Crimson Red Bustier msg 666 - re-raise at the next weekly review ~2027-01-04 if still unanswered), the Simran Luthria Media Library item once a product is linked, or the still-blocked Teal Halter Corset creative refresh and Profile Visits atelier-footage gap, both needing an interactive session to resolve."
+  },
+  "KL-2026-12-30-WEEKLYSELFCHECK-STUCKCLAIM-STILLOPEN": {
+    "id": "KL-2026-12-30-WEEKLYSELFCHECK-STUCKCLAIM-STILLOPEN",
+    "date": "2026-12-30",
+    "type": "observation",
+    "subject": "KL-2026-11-11-WEEKLYSELFCHECK-HEARTBEATBGCEILING still stuck at claimed_approve 49 days later - telegram_approval_listener.py process has still not restarted since Nov 17, 35 days of silence since the last FYI (Nov 25)",
+    "follow_up": "Still needs a manual restart of telegram_approval_listener.py on the droplet (or any other event that makes the watchdog restart it) - that single restart will pick up the already-committed Nov-18 fix AND automatically re-queue/apply the still-pending Nov-11 heartbeat-timeout fix. No new Telegram approval needed for either. Escalated via plain FYI this cycle."
   }
 }
