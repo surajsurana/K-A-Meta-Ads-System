@@ -426,12 +426,12 @@
     "subject": "Held-plan re-check (weekly review step 0): KL-2026-12-26-CS-THEUNTOLDSTORIES-DISPOSITION (held via Telegram 2026-12-26 KL-2026-12-26-174630) - nothing material changed, resent unchanged",
     "follow_up": "Plan KL-2026-12-26-CS-THEUNTOLDSTORIES-DISPOSITION now pending again (message_id 663). If still unresolved at the next weekly review (~2027-01-04), re-check and resend again under the same discipline - this is only its first recheck so no escalation flag yet."
   },
-  "KL-2026-12-29-HEARTBEAT-DAILYCHECK": {
-    "id": "KL-2026-12-29-HEARTBEAT-DAILYCHECK",
-    "date": "2026-12-29",
+  "KL-2026-12-30-HEARTBEAT-DAILYCHECK": {
+    "id": "KL-2026-12-30-HEARTBEAT-DAILYCHECK",
+    "date": "2026-12-30",
     "type": "observation",
-    "subject": "Daily heartbeat (2026-12-29) - account fully clean on health/pacing/disapprovals/frequency/gender/age/channel; no active launch budget; due-now, stalled-content, unsent-plan and rollback-window sweeps all clean; Media Library found 4 new instagram_auto items (2 near-duplicates of existing ad creative, 2 holds pending a human look at fuller carousels), no new disposition",
-    "follow_up": "No live action pending. Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: Cold Prospecting Canada Facebook placement share if it keeps climbing past a 3rd consecutive day, a recurrence of a one-day account underspend, the pending Telegram approvals awaiting Suraj (Kajolunfiltered msg 662, TheUntoldStories msg 663, winner-raise USA/CA msg 664, fair-chance pause Crimson Red Bustier msg 666 - re-raise at the next weekly review ~2027-01-04 if still unanswered), the Simran Luthria Media Library item once a product is linked, or the still-blocked Teal Halter Corset creative refresh and Profile Visits atelier-footage gap, both needing an interactive session to resolve."
+    "subject": "Daily heartbeat (2026-12-30) - account fully clean on health/disapprovals/frequency/gender/age; no active launch budget; due-now, stalled-content, unsent-plan and rollback-window sweeps all clean; Media Library 0+0 unreviewed; one standing watch closed - Cold Prospecting Canada's Facebook placement share reversed after 2 days of climbing, no longer an open concern",
+    "follow_up": "No live action pending. Continue each other named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: the pending Telegram approvals awaiting Suraj (Kajolunfiltered msg 662, TheUntoldStories msg 663, winner-raise USA/CA msg 664, fair-chance pauses msg 665/666 - re-raise at the next weekly review ~2027-01-04 if still unanswered), the Simran Luthria Media Library item once a product is linked, the still-blocked Teal Halter Corset creative refresh and Profile Visits atelier-footage gap (both needing an interactive session), or a recurrence of an underspend/overspend day outside the normal 7-10% tolerance band worth a second look if it repeats."
   },
   "KL-2026-12-30-WEEKLYSELFCHECK-STUCKCLAIM-STILLOPEN": {
     "id": "KL-2026-12-30-WEEKLYSELFCHECK-STUCKCLAIM-STILLOPEN",
