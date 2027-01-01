@@ -439,5 +439,12 @@
     "type": "observation",
     "subject": "KL-2026-11-11-WEEKLYSELFCHECK-HEARTBEATBGCEILING still stuck at claimed_approve 49 days later - telegram_approval_listener.py process has still not restarted since Nov 17, 35 days of silence since the last FYI (Nov 25)",
     "follow_up": "Still needs a manual restart of telegram_approval_listener.py on the droplet (or any other event that makes the watchdog restart it) - that single restart will pick up the already-committed Nov-18 fix AND automatically re-queue/apply the still-pending Nov-11 heartbeat-timeout fix. No new Telegram approval needed for either. Escalated via plain FYI this cycle."
+  },
+  "KL-2027-01-01-CS-HEARTBEAT-FROZENBLUE-OVERSPEND-DISPOSITION": {
+    "id": "KL-2027-01-01-CS-HEARTBEAT-FROZENBLUE-OVERSPEND-DISPOSITION",
+    "date": "2027-01-01",
+    "type": "observation",
+    "subject": "First Love | Frozen Blue (KAFL017) Test | India (52574501984980) - daily heartbeat review of sustained 3-day overspend (performance-analyst handoff) plus follow-up on the 2026-12-28 quality-dip watch",
+    "follow_up": "2027-01-08: re-check overspend persistence and cost-per-serious-or-better trend at next weekly review; act only if both overspend AND cost deterioration persist together, or if the winner tests (junk/orders) clear for a raise case."
   }
 }
