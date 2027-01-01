@@ -426,13 +426,6 @@
     "subject": "Held-plan re-check (weekly review step 0): KL-2026-12-26-CS-THEUNTOLDSTORIES-DISPOSITION (held via Telegram 2026-12-26 KL-2026-12-26-174630) - nothing material changed, resent unchanged",
     "follow_up": "Plan KL-2026-12-26-CS-THEUNTOLDSTORIES-DISPOSITION now pending again (message_id 663). If still unresolved at the next weekly review (~2027-01-04), re-check and resend again under the same discipline - this is only its first recheck so no escalation flag yet."
   },
-  "KL-2026-12-30-HEARTBEAT-DAILYCHECK": {
-    "id": "KL-2026-12-30-HEARTBEAT-DAILYCHECK",
-    "date": "2026-12-30",
-    "type": "observation",
-    "subject": "Daily heartbeat (2026-12-30) - account fully clean on health/disapprovals/frequency/gender/age; no active launch budget; due-now, stalled-content, unsent-plan and rollback-window sweeps all clean; Media Library 0+0 unreviewed; one standing watch closed - Cold Prospecting Canada's Facebook placement share reversed after 2 days of climbing, no longer an open concern",
-    "follow_up": "No live action pending. Continue each other named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: the pending Telegram approvals awaiting Suraj (Kajolunfiltered msg 662, TheUntoldStories msg 663, winner-raise USA/CA msg 664, fair-chance pauses msg 665/666 - re-raise at the next weekly review ~2027-01-04 if still unanswered), the Simran Luthria Media Library item once a product is linked, the still-blocked Teal Halter Corset creative refresh and Profile Visits atelier-footage gap (both needing an interactive session), or a recurrence of an underspend/overspend day outside the normal 7-10% tolerance band worth a second look if it repeats."
-  },
   "KL-2026-12-30-WEEKLYSELFCHECK-STUCKCLAIM-STILLOPEN": {
     "id": "KL-2026-12-30-WEEKLYSELFCHECK-STUCKCLAIM-STILLOPEN",
     "date": "2026-12-30",
@@ -440,18 +433,11 @@
     "subject": "KL-2026-11-11-WEEKLYSELFCHECK-HEARTBEATBGCEILING still stuck at claimed_approve 49 days later - telegram_approval_listener.py process has still not restarted since Nov 17, 35 days of silence since the last FYI (Nov 25)",
     "follow_up": "Still needs a manual restart of telegram_approval_listener.py on the droplet (or any other event that makes the watchdog restart it) - that single restart will pick up the already-committed Nov-18 fix AND automatically re-queue/apply the still-pending Nov-11 heartbeat-timeout fix. No new Telegram approval needed for either. Escalated via plain FYI this cycle."
   },
-  "KL-2027-01-01-CS-COLDPROSPECTINGUSA-PLATFORMSHARE-WATCH-OPENED": {
-    "id": "KL-2027-01-01-CS-COLDPROSPECTINGUSA-PLATFORMSHARE-WATCH-OPENED",
+  "KL-2027-01-01-HEARTBEAT-DAILYCHECK": {
+    "id": "KL-2027-01-01-HEARTBEAT-DAILYCHECK",
     "date": "2027-01-01",
     "type": "observation",
-    "subject": "First Love | Cold Prospecting | USA (52558954056780) - new named watch on publisher_platform share shift, mirroring the Canada sibling ad set guardrail-16 watch",
-    "follow_up": "2027-01-04: re-pull equal-window publisher_platform breakdown for Cold Prospecting USA (52558954056780); act only if the WhatsApp/Facebook share shift persists a 2nd consecutive check AND a usable Facebook-tap/WhatsApp-tap enquiry-quality sample now exists."
-  },
-  "KL-2027-01-01-CS-HEARTBEAT-FROZENBLUE-OVERSPEND-DISPOSITION": {
-    "id": "KL-2027-01-01-CS-HEARTBEAT-FROZENBLUE-OVERSPEND-DISPOSITION",
-    "date": "2027-01-01",
-    "type": "observation",
-    "subject": "First Love | Frozen Blue (KAFL017) Test | India (52574501984980) - daily heartbeat review of sustained 3-day overspend (performance-analyst handoff) plus follow-up on the 2026-12-28 quality-dip watch",
-    "follow_up": "2027-01-08: re-check overspend persistence and cost-per-serious-or-better trend at next weekly review; act only if both overspend AND cost deterioration persist together, or if the winner tests (junk/orders) clear for a raise case."
+    "subject": "Daily heartbeat (2027-01-01) - account clean on health/pacing/disapprovals/frequency/gender/age/new-ads; two live-pull findings (Frozen Blue sustained 3-day overspend layered on a quality dip, Cold Prospecting USA thin-sample platform-share shift) independently dispositioned by campaign-strategist - both KEEP/WATCH, no live change; Media Library found 1 new instagram_auto item, held with no handoff",
+    "follow_up": "No live action pending. Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: the pending Telegram approvals awaiting Suraj, all now showing expired in telegram_approvals_state.json (Kajolunfiltered msg 662, TheUntoldStories msg 663, winner-raise USA/CA msg 664, fair-chance pauses msg 665/666 - per the 2026-12-30 heartbeats own deferral, re-raise at the next weekly review ~2027-01-04, not before), the new Cold Prospecting USA platform-share watch (re-pull at ~2027-01-04 or once 3-day impressions clear ~2,000-3,000, act only on a 2nd consecutive persistent check plus a usable quality sample), the Simran Luthria Media Library item once a product is linked, or the still-blocked Teal Halter Corset creative refresh and Profile Visits atelier-footage gap (both needing an interactive session)."
   }
 }
