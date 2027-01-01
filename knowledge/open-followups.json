@@ -440,6 +440,13 @@
     "subject": "KL-2026-11-11-WEEKLYSELFCHECK-HEARTBEATBGCEILING still stuck at claimed_approve 49 days later - telegram_approval_listener.py process has still not restarted since Nov 17, 35 days of silence since the last FYI (Nov 25)",
     "follow_up": "Still needs a manual restart of telegram_approval_listener.py on the droplet (or any other event that makes the watchdog restart it) - that single restart will pick up the already-committed Nov-18 fix AND automatically re-queue/apply the still-pending Nov-11 heartbeat-timeout fix. No new Telegram approval needed for either. Escalated via plain FYI this cycle."
   },
+  "KL-2027-01-01-CS-COLDPROSPECTINGUSA-PLATFORMSHARE-WATCH-OPENED": {
+    "id": "KL-2027-01-01-CS-COLDPROSPECTINGUSA-PLATFORMSHARE-WATCH-OPENED",
+    "date": "2027-01-01",
+    "type": "observation",
+    "subject": "First Love | Cold Prospecting | USA (52558954056780) - new named watch on publisher_platform share shift, mirroring the Canada sibling ad set guardrail-16 watch",
+    "follow_up": "2027-01-04: re-pull equal-window publisher_platform breakdown for Cold Prospecting USA (52558954056780); act only if the WhatsApp/Facebook share shift persists a 2nd consecutive check AND a usable Facebook-tap/WhatsApp-tap enquiry-quality sample now exists."
+  },
   "KL-2027-01-01-CS-HEARTBEAT-FROZENBLUE-OVERSPEND-DISPOSITION": {
     "id": "KL-2027-01-01-CS-HEARTBEAT-FROZENBLUE-OVERSPEND-DISPOSITION",
     "date": "2027-01-01",
