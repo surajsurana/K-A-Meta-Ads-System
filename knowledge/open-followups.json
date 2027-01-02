@@ -440,12 +440,12 @@
     "subject": "Daily heartbeat (2027-01-01) - account clean on health/pacing/disapprovals/frequency/gender/age/new-ads; two live-pull findings (Frozen Blue sustained 3-day overspend layered on a quality dip, Cold Prospecting USA thin-sample platform-share shift) independently dispositioned by campaign-strategist - both KEEP/WATCH, no live change; Media Library found 1 new instagram_auto item, held with no handoff",
     "follow_up": "No live action pending. Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: the pending Telegram approvals awaiting Suraj, all now showing expired in telegram_approvals_state.json (Kajolunfiltered msg 662, TheUntoldStories msg 663, winner-raise USA/CA msg 664, fair-chance pauses msg 665/666 - per the 2026-12-30 heartbeats own deferral, re-raise at the next weekly review ~2027-01-04, not before), the new Cold Prospecting USA platform-share watch (re-pull at ~2027-01-04 or once 3-day impressions clear ~2,000-3,000, act only on a 2nd consecutive persistent check plus a usable quality sample), the Simran Luthria Media Library item once a product is linked, or the still-blocked Teal Halter Corset creative refresh and Profile Visits atelier-footage gap (both needing an interactive session)."
   },
-  "KL-2027-01-02-010658-PA-MONTHLYRECAP-2026-12": {
-    "id": "KL-2027-01-02-010658-PA-MONTHLYRECAP-2026-12",
+  "KL-2027-01-02-010658-PA-FEBBUDGET-HANDOFF": {
+    "id": "KL-2027-01-02-010658-PA-FEBBUDGET-HANDOFF",
     "date": "2027-01-02",
     "type": "observation",
-    "subject": "Monthly Strategic Intelligence Review - December 2026 spend/orders/ROAS recap: large miss vs target, 30-day ROAS 2nd consecutive decline, FY2026-27 YTD behind pace",
-    "follow_up": "campaign-strategist: weigh the 2nd consecutive 30-day ROAS decline (13.93x, below even the slipping 90-day level of 21.92x) against cost-per-order/enquiry-quality corroboration for the Sec3e cut trigger - not decided here. Separately, this months large miss (volume-specific, AOV healthy) plus February approaching as one of the accounts own consistently softest months (Sec3e seasonality table) is handed off below (see companion entry) for an explicit too-early-or-warranted budget-reduction call ahead of February - not decided here either. Next monthly review: re-check whether the 30-day ROAS decline continues a 3rd time or reverses."
+    "subject": "Handoff to campaign-strategist: does Decembers large miss + approaching soft February warrant proposing a budget reduction ahead of February (Sec3e), or is it too early/offset by other signals",
+    "follow_up": "campaign-strategist to render the explicit too-early-or-warranted disposition on a February budget reduction, combining this handoff with a fresh scale-readiness (frequency/CPM) re-check if one has not already happened this cycle."
   },
   "KL-2027-01-02-LQ-DECEMBER-MONTHLYREVIEW": {
     "id": "KL-2027-01-02-LQ-DECEMBER-MONTHLYREVIEW",
