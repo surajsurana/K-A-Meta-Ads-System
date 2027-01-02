@@ -447,6 +447,13 @@
     "subject": "Monthly hour-of-day re-check (backlog #10) vs KL-2026-10-21-PA-HOUR-OF-DAY baseline - India WhatsApp cost-per-conversation up across every block in line with the known account-wide softening, relative shape still flat; international still too thin to rank",
     "follow_up": "Next monthly review: re-pull the India 6-9am block specifically - if the 30-day outlier (Rs101.6 vs Rs72.3 on the longer window) persists a second consecutive month, treat it as a real shift worth reporting as actionable rather than noise. Re-check international total conversations against the ~394/90d threshold each month; still far short as of today."
   },
+  "KL-2027-01-02-CS-9THDEC-GUNMETAL-DISPOSITION-HOLD": {
+    "id": "KL-2027-01-02-CS-9THDEC-GUNMETAL-DISPOSITION-HOLD",
+    "date": "2027-01-02",
+    "type": "decision",
+    "subject": "'Not Every Bride Goes Gold / Gun Metal' ad (52547120592180, inside India | Whatsapp | 9th Dec 25) - HOLD, does not yet clear the fair-chance pause bar; fold into the ad set's existing junk watch with this specific ad named as the resolution focus",
+    "follow_up": "At the junk watch's close (~2027-01-11), re-pull this ad's cost per serious enquiry and the then-current India 90-day normal fresh - if the ratio has reached or exceeded 1.5x, or serious enquiries have fallen to 0-1, route a fair-chance-pause plan for this specific ad (52547120592180) to media-buyer ahead of any other ad in the ad set. No live Meta Ads change proposed by this entry."
+  },
   "KL-2027-01-02-CS-COLDPROSPECTING-OLDUGC-DISPOSITION-MAINTAIN": {
     "id": "KL-2027-01-02-CS-COLDPROSPECTING-OLDUGC-DISPOSITION-MAINTAIN",
     "date": "2027-01-02",
