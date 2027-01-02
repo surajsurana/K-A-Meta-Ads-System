@@ -447,6 +447,13 @@
     "subject": "Monthly hour-of-day re-check (backlog #10) vs KL-2026-10-21-PA-HOUR-OF-DAY baseline - India WhatsApp cost-per-conversation up across every block in line with the known account-wide softening, relative shape still flat; international still too thin to rank",
     "follow_up": "Next monthly review: re-pull the India 6-9am block specifically - if the 30-day outlier (Rs101.6 vs Rs72.3 on the longer window) persists a second consecutive month, treat it as a real shift worth reporting as actionable rather than noise. Re-check international total conversations against the ~394/90d threshold each month; still far short as of today."
   },
+  "KL-2027-01-02-014857-HEARTBEAT-WHATSAPP-BILLING-CONFIRM": {
+    "id": "KL-2027-01-02-014857-HEARTBEAT-WHATSAPP-BILLING-CONFIRM",
+    "date": "2027-01-02",
+    "type": "decision",
+    "subject": "Confirm-the-fact check (guardrail Sec8b pattern): WhatsApp Business Platform non-INR/Sold-To billing risk (KL-2027-01-02-CS-PLATFORMINTEL-WHATSAPP-INDIA-NONINR-DELIVERY-RISK) - needs Suraj to check WABA billing settings today, this run cannot verify or fix it",
+    "follow_up": "On APPROVE: log a type:human_knowledge entry confirming WABA billing is correctly INR/India-Sold-To, linked_to this entry and the original finding - closes the item, no further action. On REJECT: log a type:observation entry recording the confirmed misconfiguration as an active/recent outage risk on the primary lead-gen channel, flagged for Suraj's direct fix via Meta's WhatsApp Business Platform billing settings (not something this system can execute) - do not silently treat as resolved. On HOLD: re-ask at the next daily heartbeat, same as any other held confirmation."
+  },
   "KL-2027-01-02-CS-9THDEC-GUNMETAL-DISPOSITION-HOLD": {
     "id": "KL-2027-01-02-CS-9THDEC-GUNMETAL-DISPOSITION-HOLD",
     "date": "2027-01-02",
@@ -495,13 +502,6 @@
     "type": "observation",
     "subject": "Monthly platform-intelligence review - low-key bundle, none individually actionable for K&A this cycle",
     "follow_up": "No action. Re-check item (1) if guardrail 15's explicit build-time override is ever found to have lapsed on a new ad set build; re-check item (3) only if the catalog/DPA campaign structure is ever rebuilt."
-  },
-  "KL-2027-01-02-CS-PLATFORMINTEL-WHATSAPP-INDIA-NONINR-DELIVERY-RISK": {
-    "id": "KL-2027-01-02-CS-PLATFORMINTEL-WHATSAPP-INDIA-NONINR-DELIVERY-RISK",
-    "date": "2027-01-02",
-    "type": "observation",
-    "subject": "URGENT, needs verification today - WhatsApp Business Platform rate-card change effective 2027-01-01: Meta stops delivering messages for non-INR-billed accounts whose Sold-To country is India - unknown whether this applies to K&A's WATI/WhatsApp Business setup",
-    "follow_up": "Needs Suraj (or whoever administers the WATI/WhatsApp Business Platform account) to check WABA billing currency and Sold-To country TODAY, not at the next scheduled review - if genuinely non-INR-billed with India as Sold-To, this is an active outage on the primary lead-gen channel requiring immediate correction via Meta's own WhatsApp Business Platform billing settings. If already INR-billed/correctly configured, this entry can be closed with an outcome entry confirming so, and no further action is needed."
   },
   "KL-2027-01-02-SELFAUDIT-INTERACTIVEBLOCKED-STALENESS": {
     "id": "KL-2027-01-02-SELFAUDIT-INTERACTIVEBLOCKED-STALENESS",
