@@ -502,5 +502,12 @@
     "type": "observation",
     "subject": "URGENT, needs verification today - WhatsApp Business Platform rate-card change effective 2027-01-01: Meta stops delivering messages for non-INR-billed accounts whose Sold-To country is India - unknown whether this applies to K&A's WATI/WhatsApp Business setup",
     "follow_up": "Needs Suraj (or whoever administers the WATI/WhatsApp Business Platform account) to check WABA billing currency and Sold-To country TODAY, not at the next scheduled review - if genuinely non-INR-billed with India as Sold-To, this is an active outage on the primary lead-gen channel requiring immediate correction via Meta's own WhatsApp Business Platform billing settings. If already INR-billed/correctly configured, this entry can be closed with an outcome entry confirming so, and no further action is needed."
+  },
+  "KL-2027-01-02-SELFAUDIT-INTERACTIVEBLOCKED-STALENESS": {
+    "id": "KL-2027-01-02-SELFAUDIT-INTERACTIVEBLOCKED-STALENESS",
+    "date": "2027-01-02",
+    "type": "decision",
+    "subject": "System self-audit (monthly) - no standing staleness escalation for learning-log items blocked on an interactive-only step; proposes a concrete fix to knowledge/RETRIEVAL.md recipe 8 and prompts/daily-heartbeat.md step 1 - NOT edited yet, proposal only",
+    "follow_up": "On approval, make the two documented edits (knowledge/RETRIEVAL.md recipe 8; prompts/daily-heartbeat.md step 1) in the next interactive session - this headless run does not edit either file itself."
   }
 }
