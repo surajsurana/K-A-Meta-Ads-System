@@ -433,13 +433,6 @@
     "subject": "KL-2026-11-11-WEEKLYSELFCHECK-HEARTBEATBGCEILING still stuck at claimed_approve 49 days later - telegram_approval_listener.py process has still not restarted since Nov 17, 35 days of silence since the last FYI (Nov 25)",
     "follow_up": "Still needs a manual restart of telegram_approval_listener.py on the droplet (or any other event that makes the watchdog restart it) - that single restart will pick up the already-committed Nov-18 fix AND automatically re-queue/apply the still-pending Nov-11 heartbeat-timeout fix. No new Telegram approval needed for either. Escalated via plain FYI this cycle."
   },
-  "KL-2027-01-01-HEARTBEAT-DAILYCHECK": {
-    "id": "KL-2027-01-01-HEARTBEAT-DAILYCHECK",
-    "date": "2027-01-01",
-    "type": "observation",
-    "subject": "Daily heartbeat (2027-01-01) - account clean on health/pacing/disapprovals/frequency/gender/age/new-ads; two live-pull findings (Frozen Blue sustained 3-day overspend layered on a quality dip, Cold Prospecting USA thin-sample platform-share shift) independently dispositioned by campaign-strategist - both KEEP/WATCH, no live change; Media Library found 1 new instagram_auto item, held with no handoff",
-    "follow_up": "No live action pending. Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: the pending Telegram approvals awaiting Suraj, all now showing expired in telegram_approvals_state.json (Kajolunfiltered msg 662, TheUntoldStories msg 663, winner-raise USA/CA msg 664, fair-chance pauses msg 665/666 - per the 2026-12-30 heartbeats own deferral, re-raise at the next weekly review ~2027-01-04, not before), the new Cold Prospecting USA platform-share watch (re-pull at ~2027-01-04 or once 3-day impressions clear ~2,000-3,000, act only on a 2nd consecutive persistent check plus a usable quality sample), the Simran Luthria Media Library item once a product is linked, or the still-blocked Teal Halter Corset creative refresh and Profile Visits atelier-footage gap (both needing an interactive session)."
-  },
   "KL-2027-01-02-010658-PA-HOUR-OF-DAY-RECHECK": {
     "id": "KL-2027-01-02-010658-PA-HOUR-OF-DAY-RECHECK",
     "date": "2027-01-02",
@@ -447,19 +440,12 @@
     "subject": "Monthly hour-of-day re-check (backlog #10) vs KL-2026-10-21-PA-HOUR-OF-DAY baseline - India WhatsApp cost-per-conversation up across every block in line with the known account-wide softening, relative shape still flat; international still too thin to rank",
     "follow_up": "Next monthly review: re-pull the India 6-9am block specifically - if the 30-day outlier (Rs101.6 vs Rs72.3 on the longer window) persists a second consecutive month, treat it as a real shift worth reporting as actionable rather than noise. Re-check international total conversations against the ~394/90d threshold each month; still far short as of today."
   },
-  "KL-2027-01-02-014857-HEARTBEAT-WHATSAPP-BILLING-CONFIRM": {
-    "id": "KL-2027-01-02-014857-HEARTBEAT-WHATSAPP-BILLING-CONFIRM",
+  "KL-2027-01-02-015529-HEARTBEAT-DAILYCHECK": {
+    "id": "KL-2027-01-02-015529-HEARTBEAT-DAILYCHECK",
     "date": "2027-01-02",
-    "type": "decision",
-    "subject": "Confirm-the-fact check (guardrail Sec8b pattern): WhatsApp Business Platform non-INR/Sold-To billing risk (KL-2027-01-02-CS-PLATFORMINTEL-WHATSAPP-INDIA-NONINR-DELIVERY-RISK) - needs Suraj to check WABA billing settings today, this run cannot verify or fix it",
-    "follow_up": "On APPROVE: log a type:human_knowledge entry confirming WABA billing is correctly INR/India-Sold-To, linked_to this entry and the original finding - closes the item, no further action. On REJECT: log a type:observation entry recording the confirmed misconfiguration as an active/recent outage risk on the primary lead-gen channel, flagged for Suraj's direct fix via Meta's WhatsApp Business Platform billing settings (not something this system can execute) - do not silently treat as resolved. On HOLD: re-ask at the next daily heartbeat, same as any other held confirmation."
-  },
-  "KL-2027-01-02-015459-CS-PACINGSWING-DISPOSITION-MAINTAIN": {
-    "id": "KL-2027-01-02-015459-CS-PACINGSWING-DISPOSITION-MAINTAIN",
-    "date": "2027-01-02",
-    "type": "decision",
-    "subject": "Daily heartbeat account-wide spend-pacing swing (2026-12-29 overspend 115-146% -> 2026-12-31/01-01 underspend 57-104%, synchronized across all 12 active ad sets) - DISPOSITION: MAINTAIN/WATCH, no live-account action",
-    "follow_up": "Re-check at the next daily heartbeat (2027-01-03): pull full-day 2027-01-02 and 2027-01-03 spend-vs-budget at level=adset, time_increment=1 (combine with that day's own scheduled pull, no extra call needed). If pacing has returned to the normal ~90-110% band across the portfolio, close as a resolved holiday blip, no further action. If broad under/overspend outside the normal 7-10% band is still present across multiple ad sets, or if any single ad set is underspending in isolation while its siblings have normalized, escalate that specific ad set to media-buyer for a pacing/delivery check. Also re-check cost-per-serious-enquiry for 12-31/01-02 once enquiry volume is sufficient to read, as secondary corroboration."
+    "type": "observation",
+    "subject": "Daily heartbeat (2027-01-02) - account healthy/clean on disapprovals, frequency, gender/age/channel; one urgent non-Meta item (WhatsApp billing risk) escalated and confirmed-decision sent; one account-wide spend-pacing swing found and dispositioned MAINTAIN/WATCH; Media Library 0+0 unreviewed; Australia geo-test re-check still blocked (no change); due-now, stalled-content, unsent-plan and rollback-window sweeps found nothing newly actionable",
+    "follow_up": "Next genuinely new decision point is whichever comes first: Suraj's tap on the WhatsApp billing confirm-decision (message 673), the pacing-swing re-check on 2027-01-03 (full-day 01-02/01-03 spend-vs-budget), the three expired 12-28 media-buyer plans' deferred re-raise at the next weekly review (~2027-01-04), or the Australia/Thailand identity-verification block clearing in Meta Business Manager. Continue each other named watch item (Cold Prospecting USA platform-share, Teal Halter Corset interactive-session block, Simran Luthria no-product block) on its own already-stated recheck condition."
   },
   "KL-2027-01-02-CS-9THDEC-GUNMETAL-DISPOSITION-HOLD": {
     "id": "KL-2027-01-02-CS-9THDEC-GUNMETAL-DISPOSITION-HOLD",
