@@ -461,6 +461,13 @@
     "subject": "WhatsApp creative-currency sweep (monthly, Sec3c) - 8 active WHATSAPP ad sets, 34 active ads. Loomiere remains freshest; First Love evergreen ad sets continue aging (now 137-166 days); Cold Prospecting Canada/USA now deliberately run on confirmed but very old (191-446 day) reused UGC; no new collection mismatches",
     "follow_up": "campaign-strategist: (1) the Teal Halter Corset build remains blocked on an interactive-only session, now over 3 weeks overdue on the accounts biggest ad set - same standing ask as 2026-12-21, repeating since it keeps dropping out of weekly cadence coverage. (2) New-to-this-sweep: decide whether the Cold Prospecting Canada/USA 191-446 day reused-UGC creative (though confirmed/cross-checked, not mislabeled) needs any disposition beyond note-and-monitor, given it is now the oldest active creative in the account by a wide margin - not decided here."
   },
+  "KL-2027-01-02-CS-PLATFORMINTEL-CTWA-LEADGOAL-OPTIMIZATION": {
+    "id": "KL-2027-01-02-CS-PLATFORMINTEL-CTWA-LEADGOAL-OPTIMIZATION",
+    "date": "2027-01-02",
+    "type": "observation",
+    "subject": "Monthly platform-intelligence review - Click-to-WhatsApp ads now support Lead-goal optimization (not just Conversations) with a low 1-event/30-day unlock - a genuine quality-over-volume lever, same family as last month's WhatsApp-automated-sequences finding",
+    "follow_up": "Pending Suraj's direction on whether to pursue - if yes, next step is a joint scoping conversation with AISI/WATI on translating a 'serious' enquiry label into a CAPI Lead event, before any campaign-strategist build plan is drafted. Not proposing a specific ad set or budget yet."
+  },
   "KL-2027-01-02-CS-PLATFORMINTEL-GRAPHAPI-V21-RETIREMENT": {
     "id": "KL-2027-01-02-CS-PLATFORMINTEL-GRAPHAPI-V21-RETIREMENT",
     "date": "2027-01-02",
@@ -474,12 +481,5 @@
     "type": "observation",
     "subject": "URGENT, needs verification today - WhatsApp Business Platform rate-card change effective 2027-01-01: Meta stops delivering messages for non-INR-billed accounts whose Sold-To country is India - unknown whether this applies to K&A's WATI/WhatsApp Business setup",
     "follow_up": "Needs Suraj (or whoever administers the WATI/WhatsApp Business Platform account) to check WABA billing currency and Sold-To country TODAY, not at the next scheduled review - if genuinely non-INR-billed with India as Sold-To, this is an active outage on the primary lead-gen channel requiring immediate correction via Meta's own WhatsApp Business Platform billing settings. If already INR-billed/correctly configured, this entry can be closed with an outcome entry confirming so, and no further action is needed."
-  },
-  "KL-2027-01-02-LQ-DECEMBER-MONTHLYREVIEW": {
-    "id": "KL-2027-01-02-LQ-DECEMBER-MONTHLYREVIEW",
-    "date": "2027-01-02",
-    "type": "observation",
-    "subject": "December 2026 monthly enquiry-quality review (backlog #10) - account headline, per-campaign/ad-set/creative breakdown, placement, new vs returning, and the not-answered-serious bucket; two findings handed to campaign-strategist (Gun Metal dominant ad inside 9th Dec 25, Sage Green Silhouette inside Broad Advantage+)",
-    "follow_up": "campaign-strategist: two findings await your decision, not mine - (1) ad 52547120592180 ('Not Every Bride Goes Gold / Gun Metal', 9th Dec 25 ad set) is the dominant-spend ad inside an already-junk-watched ad set and is itself below the ad set's own average quality (5.0% serious+ vs 7.1% ad-set-wide, cost/ser Rs1,946 vs Rs1,453 ad-set-wide) - worth deciding whether this changes the existing 9th Dec 25 watch or the rollback-criteria conversation already open on Broad Advantage+'s sibling pattern. (2) ad 52547120457180 ('Four Techniques / Sage Green Silhouette', Broad Advantage+) is this month's highest-junk, highest-prefill-only ad at meaningful spend (Rs11,255, n=94) - a refresh-or-reallocate call is yours to make. No action taken or proposed here."
   }
 }
