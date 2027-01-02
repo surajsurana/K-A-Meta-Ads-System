@@ -454,6 +454,13 @@
     "subject": "Confirm-the-fact check (guardrail Sec8b pattern): WhatsApp Business Platform non-INR/Sold-To billing risk (KL-2027-01-02-CS-PLATFORMINTEL-WHATSAPP-INDIA-NONINR-DELIVERY-RISK) - needs Suraj to check WABA billing settings today, this run cannot verify or fix it",
     "follow_up": "On APPROVE: log a type:human_knowledge entry confirming WABA billing is correctly INR/India-Sold-To, linked_to this entry and the original finding - closes the item, no further action. On REJECT: log a type:observation entry recording the confirmed misconfiguration as an active/recent outage risk on the primary lead-gen channel, flagged for Suraj's direct fix via Meta's WhatsApp Business Platform billing settings (not something this system can execute) - do not silently treat as resolved. On HOLD: re-ask at the next daily heartbeat, same as any other held confirmation."
   },
+  "KL-2027-01-02-015459-CS-PACINGSWING-DISPOSITION-MAINTAIN": {
+    "id": "KL-2027-01-02-015459-CS-PACINGSWING-DISPOSITION-MAINTAIN",
+    "date": "2027-01-02",
+    "type": "decision",
+    "subject": "Daily heartbeat account-wide spend-pacing swing (2026-12-29 overspend 115-146% -> 2026-12-31/01-01 underspend 57-104%, synchronized across all 12 active ad sets) - DISPOSITION: MAINTAIN/WATCH, no live-account action",
+    "follow_up": "Re-check at the next daily heartbeat (2027-01-03): pull full-day 2027-01-02 and 2027-01-03 spend-vs-budget at level=adset, time_increment=1 (combine with that day's own scheduled pull, no extra call needed). If pacing has returned to the normal ~90-110% band across the portfolio, close as a resolved holiday blip, no further action. If broad under/overspend outside the normal 7-10% band is still present across multiple ad sets, or if any single ad set is underspending in isolation while its siblings have normalized, escalate that specific ad set to media-buyer for a pacing/delivery check. Also re-check cost-per-serious-enquiry for 12-31/01-02 once enquiry volume is sufficient to read, as secondary corroboration."
+  },
   "KL-2027-01-02-CS-9THDEC-GUNMETAL-DISPOSITION-HOLD": {
     "id": "KL-2027-01-02-CS-9THDEC-GUNMETAL-DISPOSITION-HOLD",
     "date": "2027-01-02",
@@ -474,13 +481,6 @@
     "type": "decision",
     "subject": "Cold Prospecting Canada/USA old-UGC-reuse disposition (responding to KL-2027-01-02-010658-PA-WHATSAPP-CREATIVECURRENCY-SWEEP) - MAINTAIN, no creative swap now; queue a fresh parallel creative test once the pending winner-raise's 7-day watch closes",
     "follow_up": "Once the pending winner-raise plan executes and its 7-day Sec3f watch window closes (~2027-01-04 or later depending on when Suraj taps approve), brief creative-copywriter for a fresh Cold Prospecting USA/Canada creative variant to add alongside the current ads, not replace them. Re-check this ad set in the next monthly creative-currency sweep regardless of whether the briefing has happened."
-  },
-  "KL-2027-01-02-CS-FEBBUDGET-DISPOSITION-HOLD": {
-    "id": "KL-2027-01-02-CS-FEBBUDGET-DISPOSITION-HOLD",
-    "date": "2027-01-02",
-    "type": "decision",
-    "subject": "February 2027 budget readiness call (responding to KL-2027-01-02-010658-PA-FEBBUDGET-HANDOFF) - HOLD the ceiling, no pre-emptive reduction and no increase, both legs of Sec3e's safety checks point away from a change right now",
-    "follow_up": "Re-check at the next weekly/monthly review: if 30-day blended ROAS declines a 3rd consecutive time AND enquiry-quality (cost per serious enquiry or junk%%) also turns genuinely worse than the India 90-day normal (not just the ROAS figure alone), that combination would clear Sec3e's cut bar properly and should be re-raised as a real reduction proposal at that point. If enquiry quality stays healthy and ROAS stabilizes or recovers, no cut is warranted at all. No live Meta Ads change is proposed by this entry - nothing for media-buyer to validate."
   },
   "KL-2027-01-02-CS-PLATFORMINTEL-CTWA-LEADGOAL-OPTIMIZATION": {
     "id": "KL-2027-01-02-CS-PLATFORMINTEL-CTWA-LEADGOAL-OPTIMIZATION",
