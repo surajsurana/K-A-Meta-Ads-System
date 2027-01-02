@@ -468,6 +468,13 @@
     "subject": "Monthly platform-intelligence review - Meta Graph API v21.0 retires 2027-01-21 and this account's own scripts are pinned to v21.0 - needs an engineering fix, 19 days runway",
     "follow_up": "Next interactive session: update the API version string in all six named scripts to a current supported Graph API version before 2027-01-21, and spot-check each script's output fields are unchanged post-bump. Re-verify this is done at the next monthly review regardless."
   },
+  "KL-2027-01-02-CS-PLATFORMINTEL-WHATSAPP-INDIA-NONINR-DELIVERY-RISK": {
+    "id": "KL-2027-01-02-CS-PLATFORMINTEL-WHATSAPP-INDIA-NONINR-DELIVERY-RISK",
+    "date": "2027-01-02",
+    "type": "observation",
+    "subject": "URGENT, needs verification today - WhatsApp Business Platform rate-card change effective 2027-01-01: Meta stops delivering messages for non-INR-billed accounts whose Sold-To country is India - unknown whether this applies to K&A's WATI/WhatsApp Business setup",
+    "follow_up": "Needs Suraj (or whoever administers the WATI/WhatsApp Business Platform account) to check WABA billing currency and Sold-To country TODAY, not at the next scheduled review - if genuinely non-INR-billed with India as Sold-To, this is an active outage on the primary lead-gen channel requiring immediate correction via Meta's own WhatsApp Business Platform billing settings. If already INR-billed/correctly configured, this entry can be closed with an outcome entry confirming so, and no further action is needed."
+  },
   "KL-2027-01-02-LQ-DECEMBER-MONTHLYREVIEW": {
     "id": "KL-2027-01-02-LQ-DECEMBER-MONTHLYREVIEW",
     "date": "2027-01-02",
