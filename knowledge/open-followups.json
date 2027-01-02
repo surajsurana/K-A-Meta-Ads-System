@@ -475,6 +475,13 @@
     "subject": "Monthly platform-intelligence review - Meta Graph API v21.0 retires 2027-01-21 and this account's own scripts are pinned to v21.0 - needs an engineering fix, 19 days runway",
     "follow_up": "Next interactive session: update the API version string in all six named scripts to a current supported Graph API version before 2027-01-21, and spot-check each script's output fields are unchanged post-bump. Re-verify this is done at the next monthly review regardless."
   },
+  "KL-2027-01-02-CS-PLATFORMINTEL-LOWKEYBUNDLE": {
+    "id": "KL-2027-01-02-CS-PLATFORMINTEL-LOWKEYBUNDLE",
+    "date": "2027-01-02",
+    "type": "observation",
+    "subject": "Monthly platform-intelligence review - low-key bundle, none individually actionable for K&A this cycle",
+    "follow_up": "No action. Re-check item (1) if guardrail 15's explicit build-time override is ever found to have lapsed on a new ad set build; re-check item (3) only if the catalog/DPA campaign structure is ever rebuilt."
+  },
   "KL-2027-01-02-CS-PLATFORMINTEL-WHATSAPP-INDIA-NONINR-DELIVERY-RISK": {
     "id": "KL-2027-01-02-CS-PLATFORMINTEL-WHATSAPP-INDIA-NONINR-DELIVERY-RISK",
     "date": "2027-01-02",
