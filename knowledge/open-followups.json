@@ -447,19 +447,19 @@
     "subject": "Monthly hour-of-day re-check (backlog #10) vs KL-2026-10-21-PA-HOUR-OF-DAY baseline - India WhatsApp cost-per-conversation up across every block in line with the known account-wide softening, relative shape still flat; international still too thin to rank",
     "follow_up": "Next monthly review: re-pull the India 6-9am block specifically - if the 30-day outlier (Rs101.6 vs Rs72.3 on the longer window) persists a second consecutive month, treat it as a real shift worth reporting as actionable rather than noise. Re-check international total conversations against the ~394/90d threshold each month; still far short as of today."
   },
-  "KL-2027-01-02-010658-PA-SALESTARGET-2027-01-02": {
-    "id": "KL-2027-01-02-010658-PA-SALESTARGET-2027-01-02",
-    "date": "2027-01-02",
-    "type": "decision",
-    "subject": "Suggested January 2027 (re-ask, expired unresolved) and February 2027 sales targets - combined into one Telegram approval; re-spread math clears the noise-band bar for the first time, revision proposed for both months",
-    "follow_up": "On APPROVE: executor appends ONE type:human_knowledge entry tagged sales-target, linked_to this entry, carrying targets=[{period:2027-01,orders_target:95,value_target:8500000},{period:2027-02,orders_target:69,value_target:5500000}], changing nothing in Meta. On REJECT: log the suggestion as declined; Suraj gives his own numbers in the live session; both months stay unconfirmed placeholders. Next monthly review: compare Januarys actual against whichever target lands, re-run this respread check with Januarys final actual, and give March its own standalone confirmation at that point."
-  },
   "KL-2027-01-02-010658-PA-WHATSAPP-CREATIVECURRENCY-SWEEP": {
     "id": "KL-2027-01-02-010658-PA-WHATSAPP-CREATIVECURRENCY-SWEEP",
     "date": "2027-01-02",
     "type": "observation",
     "subject": "WhatsApp creative-currency sweep (monthly, Sec3c) - 8 active WHATSAPP ad sets, 34 active ads. Loomiere remains freshest; First Love evergreen ad sets continue aging (now 137-166 days); Cold Prospecting Canada/USA now deliberately run on confirmed but very old (191-446 day) reused UGC; no new collection mismatches",
     "follow_up": "campaign-strategist: (1) the Teal Halter Corset build remains blocked on an interactive-only session, now over 3 weeks overdue on the accounts biggest ad set - same standing ask as 2026-12-21, repeating since it keeps dropping out of weekly cadence coverage. (2) New-to-this-sweep: decide whether the Cold Prospecting Canada/USA 191-446 day reused-UGC creative (though confirmed/cross-checked, not mislabeled) needs any disposition beyond note-and-monitor, given it is now the oldest active creative in the account by a wide margin - not decided here."
+  },
+  "KL-2027-01-02-CS-FEBBUDGET-DISPOSITION-HOLD": {
+    "id": "KL-2027-01-02-CS-FEBBUDGET-DISPOSITION-HOLD",
+    "date": "2027-01-02",
+    "type": "decision",
+    "subject": "February 2027 budget readiness call (responding to KL-2027-01-02-010658-PA-FEBBUDGET-HANDOFF) - HOLD the ceiling, no pre-emptive reduction and no increase, both legs of Sec3e's safety checks point away from a change right now",
+    "follow_up": "Re-check at the next weekly/monthly review: if 30-day blended ROAS declines a 3rd consecutive time AND enquiry-quality (cost per serious enquiry or junk%%) also turns genuinely worse than the India 90-day normal (not just the ROAS figure alone), that combination would clear Sec3e's cut bar properly and should be re-raised as a real reduction proposal at that point. If enquiry quality stays healthy and ROAS stabilizes or recovers, no cut is warranted at all. No live Meta Ads change is proposed by this entry - nothing for media-buyer to validate."
   },
   "KL-2027-01-02-CS-PLATFORMINTEL-CTWA-LEADGOAL-OPTIMIZATION": {
     "id": "KL-2027-01-02-CS-PLATFORMINTEL-CTWA-LEADGOAL-OPTIMIZATION",
