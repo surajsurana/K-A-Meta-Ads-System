@@ -440,12 +440,12 @@
     "subject": "Daily heartbeat (2027-01-01) - account clean on health/pacing/disapprovals/frequency/gender/age/new-ads; two live-pull findings (Frozen Blue sustained 3-day overspend layered on a quality dip, Cold Prospecting USA thin-sample platform-share shift) independently dispositioned by campaign-strategist - both KEEP/WATCH, no live change; Media Library found 1 new instagram_auto item, held with no handoff",
     "follow_up": "No live action pending. Continue each named watch item on its own already-stated recheck condition/date - next genuinely new decision point is whichever comes first: the pending Telegram approvals awaiting Suraj, all now showing expired in telegram_approvals_state.json (Kajolunfiltered msg 662, TheUntoldStories msg 663, winner-raise USA/CA msg 664, fair-chance pauses msg 665/666 - per the 2026-12-30 heartbeats own deferral, re-raise at the next weekly review ~2027-01-04, not before), the new Cold Prospecting USA platform-share watch (re-pull at ~2027-01-04 or once 3-day impressions clear ~2,000-3,000, act only on a 2nd consecutive persistent check plus a usable quality sample), the Simran Luthria Media Library item once a product is linked, or the still-blocked Teal Halter Corset creative refresh and Profile Visits atelier-footage gap (both needing an interactive session)."
   },
-  "KL-2027-01-02-010658-PA-FEBBUDGET-HANDOFF": {
-    "id": "KL-2027-01-02-010658-PA-FEBBUDGET-HANDOFF",
+  "KL-2027-01-02-010658-PA-SALESTARGET-2027-01-02": {
+    "id": "KL-2027-01-02-010658-PA-SALESTARGET-2027-01-02",
     "date": "2027-01-02",
-    "type": "observation",
-    "subject": "Handoff to campaign-strategist: does Decembers large miss + approaching soft February warrant proposing a budget reduction ahead of February (Sec3e), or is it too early/offset by other signals",
-    "follow_up": "campaign-strategist to render the explicit too-early-or-warranted disposition on a February budget reduction, combining this handoff with a fresh scale-readiness (frequency/CPM) re-check if one has not already happened this cycle."
+    "type": "decision",
+    "subject": "Suggested January 2027 (re-ask, expired unresolved) and February 2027 sales targets - combined into one Telegram approval; re-spread math clears the noise-band bar for the first time, revision proposed for both months",
+    "follow_up": "On APPROVE: executor appends ONE type:human_knowledge entry tagged sales-target, linked_to this entry, carrying targets=[{period:2027-01,orders_target:95,value_target:8500000},{period:2027-02,orders_target:69,value_target:5500000}], changing nothing in Meta. On REJECT: log the suggestion as declined; Suraj gives his own numbers in the live session; both months stay unconfirmed placeholders. Next monthly review: compare Januarys actual against whichever target lands, re-run this respread check with Januarys final actual, and give March its own standalone confirmation at that point."
   },
   "KL-2027-01-02-LQ-DECEMBER-MONTHLYREVIEW": {
     "id": "KL-2027-01-02-LQ-DECEMBER-MONTHLYREVIEW",
